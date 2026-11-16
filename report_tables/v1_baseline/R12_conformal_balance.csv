@@ -1,0 +1,7 @@
+dataset,model,overall_cov_mean,cov_class0_mean,cov_class0_min,cov_class0_max,cov_class1_mean,cov_class1_min,cov_class1_max,empty_rate_mean,both_rate_mean,set_size_mean,n_test_class0,n_test_class1,n_calibration
+synthetic_balanced,LogReg,0.912,0.923,0.888,0.964,0.901,0.898,0.902,0.045,0.0,0.955,500,500,750
+synthetic_balanced,RaFFLE,0.905,0.916,0.886,0.944,0.895,0.884,0.912,0.071,0.0,0.929,500,500,750
+synthetic_balanced,RandomForest,0.907,0.917,0.902,0.932,0.898,0.882,0.916,0.067,0.0,0.933,500,500,750
+synthetic_imbalanced,LogReg,0.892,0.931,0.918,0.94,0.547,0.5,0.59,0.098,0.0,0.902,900,100,750
+synthetic_imbalanced,RaFFLE,0.889,0.931,0.914,0.95,0.51,0.47,0.53,0.102,0.0,0.898,900,100,750
+synthetic_imbalanced,RandomForest,0.89,0.941,0.937,0.947,0.43,0.38,0.53,0.102,0.0,0.898,900,100,750

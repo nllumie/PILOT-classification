@@ -1,0 +1,15 @@
+model,mean,std,count
+"CPF - df alpha = 0.01, no blin - max_depth = 6 - max_node_features = 0.7 - n_estimators = 100",0.944,0.102,118
+"CPF - df alpha = 0.01, no blin - max_depth = 6 - max_node_features = 1.0 - n_estimators = 100",0.944,0.109,118
+"CPF - df alpha = 0.5, no blin - max_depth = 6 - max_node_features = 0.7 - n_estimators = 100",0.953,0.079,118
+"CPF - df alpha = 0.5, no blin - max_depth = 6 - max_node_features = 1.0 - n_estimators = 100",0.965,0.066,118
+CPF - df no blin - max_depth = 6 - max_node_features = 0.7 - n_estimators = 100,0.942,0.114,118
+CPF - df no blin - max_depth = 6 - max_node_features = 1.0 - n_estimators = 100,0.971,0.074,118
+RF - max_depth = 20 - max_features = 0.7 - n_estimators = 100,0.908,0.115,118
+RF - max_depth = 20 - max_features = 1.0 - n_estimators = 100,0.9,0.118,118
+RF - max_depth = 6 - max_features = 0.7 - n_estimators = 100,0.899,0.102,118
+RF - max_depth = 6 - max_features = 1.0 - n_estimators = 100,0.894,0.095,118
+XGB - max_depth = 20 - max_features = 0.7 - n_estimators = 100,0.872,0.155,118
+XGB - max_depth = 20 - max_features = 1.0 - n_estimators = 100,0.846,0.174,118
+XGB - max_depth = 6 - max_features = 0.7 - n_estimators = 100,0.886,0.164,118
+XGB - max_depth = 6 - max_features = 1.0 - n_estimators = 100,0.88,0.159,118

@@ -1,0 +1,5 @@
+model,LogReg,LogReg,DecisionTree,DecisionTree,RandomForest,RandomForest,PILOT,PILOT,RaFFLE,RaFFLE
+,mean,count,mean,count,mean,count,mean,count,mean,count
+type,,,,,,,,,,
+continuous,0.977,22,0.929,22,0.981,22,0.942,22,0.984,22
+discrete,0.833,21,0.892,21,0.939,21,0.84,21,0.877,21

@@ -1,0 +1,16 @@
+model,metric,relative_mean,relative_std,mean_rank,wins_or_ties,raffle_wins,raffle_losses,wilcoxon_p,holm_p
+LogReg,ROC-AUC,0.9064,0.1581,3.0233,8,27.0,16.0,0.028,0.0839
+DecisionTree,ROC-AUC,0.9107,0.1002,3.7326,3,31.0,10.0,0.0341,0.0839
+RandomForest,ROC-AUC,0.9605,0.1365,2.093,19,16.0,25.0,0.2257,0.2257
+PILOT,ROC-AUC,0.8926,0.1257,3.6512,5,30.0,10.0,0.0003,0.0014
+RaFFLE,ROC-AUC,0.932,0.1425,2.5,7,,,,
+LogReg,Accuracy,0.9099,0.1279,3.0814,10,25.0,15.0,0.0599,0.0639
+DecisionTree,Accuracy,0.9164,0.1038,3.7209,2,30.0,9.0,0.0213,0.0639
+RandomForest,Accuracy,0.9697,0.1038,2.2674,18,15.0,22.0,0.0223,0.0639
+PILOT,Accuracy,0.9232,0.0933,3.4186,1,24.0,6.0,0.0041,0.0165
+RaFFLE,Accuracy,0.9398,0.0992,2.5116,4,,,,
+LogReg,F1 (positive),0.8529,0.1992,2.9302,12,19.0,22.0,0.6362,0.6573
+DecisionTree,F1 (positive),0.8808,0.1664,3.0349,7,18.0,21.0,0.3286,0.6573
+RandomForest,F1 (positive),0.8864,0.2488,2.4302,16,14.0,24.0,0.002,0.0078
+PILOT,F1 (positive),0.7345,0.314,3.6047,2,24.0,8.0,0.0038,0.0113
+RaFFLE,F1 (positive),0.791,0.2917,3.0,2,,,,

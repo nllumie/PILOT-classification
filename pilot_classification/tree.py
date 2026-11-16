@@ -10,6 +10,7 @@ from typing import Optional
 import numpy as np
 from scipy.optimize import minimize
 from scipy.special import expit
+from sklearn.base import BaseEstimator, ClassifierMixin
 
 
 _BASE_COMPLEXITY = {
@@ -44,12 +45,21 @@ class _Candidate:
     scale: Optional[float] = None
 
 
-class PILOTClassifier:
+_SPLIT_SEARCH_MODES = ("exact", "newton")
+
+
+class PILOTClassifier(ClassifierMixin, BaseEstimator):
     """Greedy binary classification tree using additive logistic corrections.
 
     The implementation supports numerical features only. Its local complexity
     penalties are experimental heuristics and do not inherit regression PILOT
     or RaFFLE theoretical guarantees.
+
+    ``split_search="exact"`` (default, the original behaviour) fits every
+    piecewise candidate with L-BFGS-B. ``split_search="newton"`` ranks all
+    piecewise candidates with a closed-form second-order (Newton) approximation
+    of the penalised log loss and refits only the ``newton_top_k`` best of each
+    kind exactly; the acceptance rule and stored coefficients are unchanged.
     """
 
     def __init__(
@@ -63,6 +73,8 @@ class PILOTClassifier:
         min_samples_leaf: int = 5,
         max_features_node: Optional[int] = None,
         random_state: Optional[int] = None,
+        split_search: str = "exact",
+        newton_top_k: int = 3,
     ) -> None:
         self.lambda_0 = lambda_0
         self.lambda_1 = lambda_1
@@ -73,6 +85,8 @@ class PILOTClassifier:
         self.min_samples_leaf = min_samples_leaf
         self.max_features_node = max_features_node
         self.random_state = random_state
+        self.split_search = split_search
+        self.newton_top_k = newton_top_k
         self._validate_parameters()
 
     @staticmethod
@@ -122,6 +136,12 @@ class PILOTClassifier:
             or not isinstance(self.random_state, (int, np.integer))
         ):
             raise TypeError("random_state must be an integer or None")
+
+        if self.split_search not in _SPLIT_SEARCH_MODES:
+            raise ValueError(
+                f"split_search must be one of {_SPLIT_SEARCH_MODES}"
+            )
+        self._positive_integer("newton_top_k", self.newton_top_k)
 
     @staticmethod
     def _validate_X(
@@ -253,6 +273,8 @@ class PILOTClassifier:
         penalties: np.ndarray,
     ) -> Optional[tuple[np.ndarray, float]]:
         """Fit one correction. Return None if the candidate is not admissible."""
+
+        self._n_exact_fits += 1
 
         def objective(
             coefficients: np.ndarray,
@@ -408,6 +430,12 @@ class PILOTClassifier:
 
         can_split = split_depth < self.max_depth
 
+        if self.split_search == "newton":
+            probabilities = expit(scores)
+            gradients = probabilities - labels
+            hessians = probabilities * (1.0 - probabilities)
+            approx_pool: list[tuple[float, str, int, float]] = []
+
         for feature in considered:
 
             values = self._X[indices, feature]
@@ -440,6 +468,14 @@ class PILOTClassifier:
                     best = candidate
 
             if not can_split:
+                continue
+
+            if self.split_search == "newton":
+                approx_pool.extend(
+                    self._approx_split_candidates(
+                        values, standardized, gradients, hessians, int(feature)
+                    )
+                )
                 continue
 
             order = np.argsort(values, kind="mergesort")
@@ -523,11 +559,155 @@ class PILOTClassifier:
                     ):
                         best = candidate
 
+        if self.split_search == "newton" and can_split:
+            for candidate in self._refit_top_candidates(
+                approx_pool, indices, scores, labels, baseline_loss
+            ):
+                if candidate.delta < (
+                    best.delta if best is not None else 0.0
+                ):
+                    best = candidate
+
         return (
             best
             if best is not None and best.delta < 0.0
             else None
         )
+
+    # ------------------------------------------------------------------
+    # Newton (second-order) candidate screening
+    # ------------------------------------------------------------------
+    def _approx_split_candidates(
+        self,
+        values: np.ndarray,
+        standardized: Optional[np.ndarray],
+        gradients: np.ndarray,
+        hessians: np.ndarray,
+        feature: int,
+    ) -> list[tuple[float, str, int, float]]:
+        """Score every admissible threshold of one feature in closed form.
+
+        With g = p - y and h = p(1 - p) at the current scores, the penalised
+        objective 2*NLL(s + D b) + b' L b is approximated to second order by
+        2*NLL(s) + 2 g'D b + b'(D'HD + L) b, whose minimum lies
+        g'D (D'HD + L)^-1 D'g below 2*NLL(s). The approximate delta is minus
+        that gain plus the usual complexity penalty.
+        """
+        n_samples = values.size
+        order = np.argsort(values, kind="mergesort")
+        sorted_values = values[order]
+        boundaries = np.flatnonzero(sorted_values[:-1] < sorted_values[1:]) + 1
+        keep = (boundaries >= self.min_samples_leaf) & (
+            n_samples - boundaries >= self.min_samples_leaf
+        )
+        left_counts = boundaries[keep]
+        if left_counts.size == 0:
+            return []
+
+        g = gradients[order]
+        h = hessians[order]
+        last = left_counts - 1
+        G_left = np.cumsum(g)[last]
+        H_left = np.cumsum(h)[last]
+        G_right = g.sum() - G_left
+        H_right = h.sum() - H_left
+        thresholds = sorted_values[last]
+
+        lam0, lam1 = float(self.lambda_0), float(self.lambda_1)
+        out: list[tuple[float, str, int, float]] = []
+
+        pcon_gain = G_left ** 2 / (H_left + lam0) + G_right ** 2 / (H_right + lam0)
+        pcon_delta = -pcon_gain + self._complexity_penalty("pcon", n_samples)
+        out.extend(
+            (float(d), "pcon", feature, float(t))
+            for d, t in zip(pcon_delta, thresholds)
+        )
+
+        if standardized is not None:
+            z = standardized[order]
+            Gz_cum, Hz_cum, Hzz_cum = (
+                np.cumsum(g * z), np.cumsum(h * z), np.cumsum(h * z * z)
+            )
+            Gz_left, Hz_left, Hzz_left = Gz_cum[last], Hz_cum[last], Hzz_cum[last]
+            sides = (
+                (G_left, H_left, Gz_left, Hz_left, Hzz_left),
+                (G_right, H_right, Gz_cum[-1] - Gz_left,
+                 Hz_cum[-1] - Hz_left, Hzz_cum[-1] - Hzz_left),
+            )
+            plogit_gain = np.zeros_like(pcon_gain)
+            for G, H, Gz, Hz, Hzz in sides:
+                a = H + lam0
+                b = Hz
+                d = Hzz + lam1
+                det = a * d - b * b
+                plogit_gain += (d * G * G - 2.0 * b * G * Gz + a * Gz * Gz) / det
+            plogit_delta = -plogit_gain + self._complexity_penalty(
+                "plogit", n_samples
+            )
+            out.extend(
+                (float(d), "plogit", feature, float(t))
+                for d, t in zip(plogit_delta, thresholds)
+            )
+
+        self._n_approx_candidates += len(out)
+        return out
+
+    def _refit_top_candidates(
+        self,
+        approx_pool: list[tuple[float, str, int, float]],
+        indices: np.ndarray,
+        scores: np.ndarray,
+        labels: np.ndarray,
+        baseline_loss: float,
+    ) -> list[_Candidate]:
+        """Refit exactly the ``newton_top_k`` best approximations per kind."""
+        refitted: list[_Candidate] = []
+        for kind in ("pcon", "plogit"):
+            pool = [entry for entry in approx_pool if entry[1] == kind]
+            # Stable sort keeps feature/threshold order for exact ties.
+            pool.sort(key=lambda entry: entry[0])
+            for _, _, feature, threshold in pool[: self.newton_top_k]:
+                values = self._X[indices, feature]
+                left_mask = values <= threshold
+                right_mask = ~left_mask
+                if kind == "pcon":
+                    candidate = self._make_candidate(
+                        "pcon",
+                        np.column_stack((left_mask, right_mask)).astype(np.float64),
+                        scores,
+                        labels,
+                        np.array([self.lambda_0, self.lambda_0]),
+                        baseline_loss,
+                        feature=feature,
+                        threshold=threshold,
+                    )
+                else:
+                    mean, scale, standardized = self._standardize(values)
+                    candidate = self._make_candidate(
+                        "plogit",
+                        np.column_stack(
+                            (
+                                left_mask,
+                                left_mask * standardized,
+                                right_mask,
+                                right_mask * standardized,
+                            )
+                        ).astype(np.float64),
+                        scores,
+                        labels,
+                        np.array(
+                            [self.lambda_0, self.lambda_1,
+                             self.lambda_0, self.lambda_1]
+                        ),
+                        baseline_loss,
+                        feature=feature,
+                        threshold=threshold,
+                        mean=mean,
+                        scale=scale,
+                    )
+                if candidate is not None:
+                    refitted.append(candidate)
+        return refitted
 
     def _grow(
         self,
@@ -679,6 +859,9 @@ class PILOTClassifier:
 
         # Count candidates whose logistic fits are discarded.
         self._nonconverged_candidates = 0
+        # Diagnostics: number of L-BFGS fits and of Newton-scored candidates.
+        self._n_exact_fits = 0
+        self._n_approx_candidates = 0
 
         self._rng = np.random.default_rng(self.random_state)
 

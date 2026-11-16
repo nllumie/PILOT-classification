@@ -31,6 +31,8 @@ class RaFFLEClassifier(ClassifierMixin, BaseEstimator):
         max_model_depth: int = 10,
         min_samples_fit: int = 10,
         min_samples_leaf: int = 5,
+        split_search: str = "exact",
+        newton_top_k: int = 3,
     ) -> None:
         self.n_estimators = n_estimators
         self.random_state = random_state
@@ -43,6 +45,8 @@ class RaFFLEClassifier(ClassifierMixin, BaseEstimator):
         self.max_model_depth = max_model_depth
         self.min_samples_fit = min_samples_fit
         self.min_samples_leaf = min_samples_leaf
+        self.split_search = split_search
+        self.newton_top_k = newton_top_k
 
     @staticmethod
     def _validate_count(name: str, value: object) -> int:
@@ -73,6 +77,8 @@ class RaFFLEClassifier(ClassifierMixin, BaseEstimator):
             max_model_depth=self.max_model_depth,
             min_samples_fit=self.min_samples_fit,
             min_samples_leaf=self.min_samples_leaf,
+            split_search=self.split_search,
+            newton_top_k=self.newton_top_k,
         )._validate_parameters()
 
     def fit(self, X: object, y: object) -> "RaFFLEClassifier":
@@ -126,6 +132,8 @@ class RaFFLEClassifier(ClassifierMixin, BaseEstimator):
                 min_samples_leaf=self.min_samples_leaf,
                 max_features_node=node_feature_count,
                 random_state=int(rng.integers(0, np.iinfo(np.int32).max)),
+                split_search=self.split_search,
+                newton_top_k=self.newton_top_k,
             )
             estimator._fit_with_global_classes(
                 values[np.ix_(bootstrap_indices, feature_indices)],

@@ -1,0 +1,8 @@
+dataset,accuracy,precision,recall,f1_positive,roc_auc,log_loss
+banknote,RaFFLE (0.998),RaFFLE (0.995),RaFFLE (1.000),RaFFLE (0.997),RaFFLE (1.000),PILOT (0.044)
+breast_cancer,PILOT (0.977),LogReg (0.984),PILOT (0.952),PILOT (0.967),LogReg (0.998),LogReg (0.063)
+ionosphere,RaFFLE (0.948),RandomForest (0.951),RaFFLE (0.978),RaFFLE (0.961),RandomForest (0.980),RandomForest (0.204)
+pima,DecisionTree (0.745),RandomForest (0.685),DecisionTree (0.673),DecisionTree (0.645),RaFFLE (0.823),RandomForest (0.499)
+spambase,RandomForest (0.941),RandomForest (0.946),RandomForest (0.903),RandomForest (0.924),RandomForest (0.983),RandomForest (0.186)
+synthetic_linear,RaFFLE (0.919),RaFFLE (0.926),PILOT (0.908),RaFFLE (0.916),RaFFLE (0.956),RaFFLE (0.254)
+synthetic_moons,RaFFLE (0.947),DecisionTree (0.939),RaFFLE (0.961),RaFFLE (0.948),RaFFLE (0.981),RaFFLE (0.190)

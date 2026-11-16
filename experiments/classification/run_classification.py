@@ -45,7 +45,12 @@ DATASET_NAMES = [
     "banknote",
     "ionosphere",
     "pima",
+    "spambase",
 ]
+
+# Features considered per node by PILOT/RaFFLE (None = all).
+# Spambase is capped at 7 for runtime only (57 features, 4,601 rows).
+NODE_FEATURES = {"spambase": 7}
 
 
 
@@ -150,10 +155,20 @@ def load_datasets(seed, selected=None):
 
         data["pima"] = (X, y)
 
+    # UCI Spambase, ID 94.
+    if "spambase" in selected:
+        spambase = fetch_ucirepo(id=94)
+        X = spambase.data.features.to_numpy(dtype=float)
+        # Positive class = spam (label 1).
+        y = pd.to_numeric(
+            spambase.data.targets.iloc[:, 0]
+        ).to_numpy(dtype=int)
+        data["spambase"] = (X, y)
+
     return data
 
 
-def make_models(seed):
+def make_models(seed, node_features=None):
     """Create the same six models with fixed settings."""
     return {
         "Majority": DummyClassifier(
@@ -185,6 +200,7 @@ def make_models(seed):
             ("model", PILOTClassifier(
                 max_depth=4,
                 min_samples_leaf=10,
+                max_features_node=node_features,
                 random_state=seed,
             )),
         ]),
@@ -194,6 +210,7 @@ def make_models(seed):
                 n_estimators=30,
                 max_depth=4,
                 min_samples_leaf=10,
+                max_features_node=node_features,
                 random_state=seed,
             )),
         ]),
@@ -260,7 +277,9 @@ def run_train_test(ds_name, X, y, seeds):
             flush=True,
         )
 
-        for model_name, model in make_models(seed).items():
+        for model_name, model in make_models(
+            seed, NODE_FEATURES.get(ds_name)
+        ).items():
             start = time.perf_counter()
             model.fit(X_train, y_train)
             fit_seconds = time.perf_counter() - start
@@ -324,7 +343,9 @@ def run_cross_validation(ds_name, X, y):
         flush=True,
     )
 
-    for model_name, base_model in make_models(seed).items():
+    for model_name, base_model in make_models(
+        seed, NODE_FEATURES.get(ds_name)
+    ).items():
         for fold, (train_idx, test_idx) in enumerate(
             cv.split(X, y), start=1
         ):

@@ -1,0 +1,8 @@
+dataset,Δaccuracy (RaFFLE−PILOT),accuracy folds won,Δf1_positive (RaFFLE−PILOT),f1_positive folds won,Δroc_auc (RaFFLE−PILOT),roc_auc folds won,Δlog_loss (RaFFLE−PILOT),log_loss folds won
+synthetic_linear,0.002,1/5,0.002,1/5,0.011,4/5,-0.024,4/5
+synthetic_moons,0.02,4/5,0.019,4/5,0.004,4/5,-0.018,4/5
+breast_cancer,0.009,2/5,0.011,2/5,0.003,4/5,-0.011,4/5
+banknote,0.001,2/5,0.002,2/5,0.001,3/5,-0.001,2/5
+ionosphere,0.011,4/5,0.012,4/5,0.028,5/5,-0.04,4/5
+pima,0.009,3/5,0.017,3/5,0.015,4/5,-0.024,5/5
+spambase,0.03,5/5,0.04,5/5,0.026,5/5,-0.058,5/5
