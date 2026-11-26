@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,colsample_bynode,max_depth
+openml_wilt,XGBoost,colsample_bynode-0.7_max_depth-20,1,0.23794949999137316,0.6091138000047067,0.7,20
+openml_wilt,XGBoost,colsample_bynode-0.7_max_depth-20,2,0.2639684000023408,0.6436422999977367,0.7,20
+openml_wilt,XGBoost,colsample_bynode-0.7_max_depth-20,3,0.2555943000043044,0.5659214000042994,0.7,20
+openml_wilt,XGBoost,colsample_bynode-0.7_max_depth-20,4,0.2535107000003336,0.5653546000103233,0.7,20
+openml_wilt,XGBoost,colsample_bynode-0.7_max_depth-20,5,0.24907960000564344,0.6069071000092663,0.7,20

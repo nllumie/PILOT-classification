@@ -1,0 +1,6 @@
+dataset,variant,fold,setting,tuning_source,fit_seconds,nodes_con,nodes_lin,nodes_pcon,nodes_plogit,nodes_terminal
+openml_breast_w,conpcon,1,alpha-0.5_node_frac-0.7,tuning_v3,0.17920545800006948,3,0,664,0,761
+openml_breast_w,conpcon,2,alpha-0.5_node_frac-0.7,tuning_v3,0.18998042000021087,5,0,663,0,758
+openml_breast_w,conpcon,3,alpha-0.5_node_frac-0.7,tuning_v3,0.22027687999980117,1,0,643,0,742
+openml_breast_w,conpcon,4,alpha-1.0_node_frac-1.0,tuning_v3,0.21195105900005728,1,0,626,0,725
+openml_breast_w,conpcon,5,alpha-0.01_node_frac-0.7,tuning_v3,0.21033699399959005,1,0,894,0,993

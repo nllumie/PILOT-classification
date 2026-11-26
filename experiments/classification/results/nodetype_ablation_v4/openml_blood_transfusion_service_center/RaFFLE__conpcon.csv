@@ -1,0 +1,6 @@
+dataset,variant,fold,setting,tuning_source,fit_seconds,nodes_con,nodes_lin,nodes_pcon,nodes_plogit,nodes_terminal
+openml_blood_transfusion_service_center,conpcon,1,alpha-0.5_node_frac-1.0,tuning_v3,0.23553967899988493,0,0,728,0,828
+openml_blood_transfusion_service_center,conpcon,2,alpha-1.0_node_frac-0.7,tuning_v3,0.27015429100083566,0,0,700,0,800
+openml_blood_transfusion_service_center,conpcon,3,alpha-0.5_node_frac-0.7,tuning_v3,0.20521566099978372,0,0,752,0,852
+openml_blood_transfusion_service_center,conpcon,4,alpha-0.5_node_frac-0.7,tuning_v3,0.20386964200042712,0,0,740,0,840
+openml_blood_transfusion_service_center,conpcon,5,alpha-0.5_node_frac-0.7,tuning_v3,0.23078334199999517,0,0,753,0,853

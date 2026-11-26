@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+tic_tac_toe,max_features-1.0_max_depth-20_leaf-10,1,0.15169133599988527,10,1.0,20
+tic_tac_toe,max_features-1.0_max_depth-20_leaf-10,2,0.14106542800004718,10,1.0,20
+tic_tac_toe,max_features-1.0_max_depth-20_leaf-10,3,0.14365756099982718,10,1.0,20
+tic_tac_toe,max_features-1.0_max_depth-20_leaf-10,4,0.14136602600001424,10,1.0,20
+tic_tac_toe,max_features-1.0_max_depth-20_leaf-10,5,0.14735224300011396,10,1.0,20

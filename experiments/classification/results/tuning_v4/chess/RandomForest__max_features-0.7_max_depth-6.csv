@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,n_features,max_features,max_depth
+chess,RandomForest,max_features-0.7_max_depth-6,1,0.1875324229999933,0.0002205179998782114,38,0.7,6
+chess,RandomForest,max_features-0.7_max_depth-6,2,0.18279450399995767,0.0001594190002833784,38,0.7,6
+chess,RandomForest,max_features-0.7_max_depth-6,3,0.2239723170000616,0.00016368499973395956,38,0.7,6
+chess,RandomForest,max_features-0.7_max_depth-6,4,0.18784828700017897,0.00016490699999849312,38,0.7,6
+chess,RandomForest,max_features-0.7_max_depth-6,5,0.1828347539999413,0.0002493750002940942,38,0.7,6

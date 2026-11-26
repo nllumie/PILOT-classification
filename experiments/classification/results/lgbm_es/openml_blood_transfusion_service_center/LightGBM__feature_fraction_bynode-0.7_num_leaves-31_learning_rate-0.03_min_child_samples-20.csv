@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,n_rounds,inner_rounds,feature_fraction_bynode,num_leaves,learning_rate,min_child_samples
+openml_blood_transfusion_service_center,LightGBM,feature_fraction_bynode-0.7_num_leaves-31_learning_rate-0.03_min_child_samples-20,1,0.02311100000224542,0.09050749999732943,81,68 74 101,0.7,31,0.03,20
+openml_blood_transfusion_service_center,LightGBM,feature_fraction_bynode-0.7_num_leaves-31_learning_rate-0.03_min_child_samples-20,2,0.013139399998181034,0.05315040000277804,40,28 47 44,0.7,31,0.03,20
+openml_blood_transfusion_service_center,LightGBM,feature_fraction_bynode-0.7_num_leaves-31_learning_rate-0.03_min_child_samples-20,3,0.014862100004393142,0.056174199999077246,42,33 38 55,0.7,31,0.03,20
+openml_blood_transfusion_service_center,LightGBM,feature_fraction_bynode-0.7_num_leaves-31_learning_rate-0.03_min_child_samples-20,4,0.018314799999643583,0.07075770000665216,34,44 36 23,0.7,31,0.03,20
+openml_blood_transfusion_service_center,LightGBM,feature_fraction_bynode-0.7_num_leaves-31_learning_rate-0.03_min_child_samples-20,5,0.02503949999663746,0.10297790000186069,53,50 53 57,0.7,31,0.03,20

@@ -1,0 +1,4 @@
+dataset,model,seed,accuracy,precision,recall,f1_positive,macro_f1,roc_auc,log_loss,fit_seconds,nonconverged_candidates
+irish,XGBoost,42,1.0,1.0,1.0,1.0,1.0,1.0,0.00683409019256942,0.05276590000721626,0
+irish,XGBoost,52,1.0,1.0,1.0,1.0,1.0,1.0,0.006886573258088902,0.043692699997336604,0
+irish,XGBoost,62,1.0,1.0,1.0,1.0,1.0,1.0,0.006659658310236409,0.036816499996348284,0

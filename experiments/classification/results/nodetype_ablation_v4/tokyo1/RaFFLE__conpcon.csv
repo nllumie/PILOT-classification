@@ -1,0 +1,6 @@
+dataset,variant,fold,setting,tuning_source,fit_seconds,nodes_con,nodes_lin,nodes_pcon,nodes_plogit,nodes_terminal
+tokyo1,conpcon,1,alpha-0.01_node_frac-0.7,tuning_v3,1.0705216579999615,6,0,1537,0,1631
+tokyo1,conpcon,2,alpha-0.5_node_frac-1.0,tuning_v3,1.2846603400003005,4,0,849,0,945
+tokyo1,conpcon,3,alpha-0.5_node_frac-1.0,tuning_v3,1.3323127959993144,0,0,840,0,940
+tokyo1,conpcon,4,alpha-0.5_node_frac-0.7,tuning_v3,0.9931253869999637,4,0,790,0,886
+tokyo1,conpcon,5,alpha-0.5_node_frac-0.7,tuning_v3,1.056632124999851,9,0,852,0,943

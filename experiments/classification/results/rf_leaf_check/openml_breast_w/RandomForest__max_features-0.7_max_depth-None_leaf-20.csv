@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+openml_breast_w,max_features-0.7_max_depth-None_leaf-20,1,0.11627439700009745,20,0.7,
+openml_breast_w,max_features-0.7_max_depth-None_leaf-20,2,0.11911413200004972,20,0.7,
+openml_breast_w,max_features-0.7_max_depth-None_leaf-20,3,0.10665977899998325,20,0.7,
+openml_breast_w,max_features-0.7_max_depth-None_leaf-20,4,0.10849571600010677,20,0.7,
+openml_breast_w,max_features-0.7_max_depth-None_leaf-20,5,0.1550121800000852,20,0.7,

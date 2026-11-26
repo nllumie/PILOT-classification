@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+tokyo1,max_features-1.0_max_depth-None_leaf-20,1,0.47255941800017354,20,1.0,
+tokyo1,max_features-1.0_max_depth-None_leaf-20,2,0.49783099199999015,20,1.0,
+tokyo1,max_features-1.0_max_depth-None_leaf-20,3,0.47329175300001225,20,1.0,
+tokyo1,max_features-1.0_max_depth-None_leaf-20,4,0.4876676490000591,20,1.0,
+tokyo1,max_features-1.0_max_depth-None_leaf-20,5,0.5056595290000132,20,1.0,

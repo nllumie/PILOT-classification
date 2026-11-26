@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,colsample_bynode,max_depth
+tic_tac_toe,XGBoost,colsample_bynode-0.7_max_depth-6,1,0.09867370000574738,0.2700773999968078,0.7,6
+tic_tac_toe,XGBoost,colsample_bynode-0.7_max_depth-6,2,0.07980310000129975,0.26133809999737423,0.7,6
+tic_tac_toe,XGBoost,colsample_bynode-0.7_max_depth-6,3,0.08115090000501368,0.27030990000639576,0.7,6
+tic_tac_toe,XGBoost,colsample_bynode-0.7_max_depth-6,4,0.111388999997871,0.25382790000003297,0.7,6
+tic_tac_toe,XGBoost,colsample_bynode-0.7_max_depth-6,5,0.09220809998805635,0.34361949999583885,0.7,6

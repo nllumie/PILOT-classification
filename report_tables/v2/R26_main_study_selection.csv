@@ -1,0 +1,4 @@
+dataset,rf_auc,n_rows,n_features,seeds,artificial
+coil2000,0.7285,9822,85,3,False
+churn,0.9178,5000,20,3,False
+dis,0.9483,3772,29,3,False

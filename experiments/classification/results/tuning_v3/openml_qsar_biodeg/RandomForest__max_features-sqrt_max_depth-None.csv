@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,max_features,max_depth
+openml_qsar_biodeg,RandomForest,max_features-sqrt_max_depth-None,1,0.27740029999404214,0.00017470000602770597,sqrt,
+openml_qsar_biodeg,RandomForest,max_features-sqrt_max_depth-None,2,0.2839225999923656,0.0002528999903006479,sqrt,
+openml_qsar_biodeg,RandomForest,max_features-sqrt_max_depth-None,3,0.27628189999086317,0.00020149999181739986,sqrt,
+openml_qsar_biodeg,RandomForest,max_features-sqrt_max_depth-None,4,0.3000044000073103,0.00038770001265220344,sqrt,
+openml_qsar_biodeg,RandomForest,max_features-sqrt_max_depth-None,5,0.32541769999079406,0.0001664000010350719,sqrt,

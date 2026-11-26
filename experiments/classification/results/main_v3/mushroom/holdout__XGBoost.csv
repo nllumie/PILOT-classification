@@ -1,0 +1,4 @@
+dataset,model,seed,accuracy,precision,recall,f1_positive,macro_f1,roc_auc,log_loss,fit_seconds,nonconverged_candidates
+mushroom,XGBoost,42,1.0,1.0,1.0,1.0,1.0,1.0,0.000563022778244116,0.26350070000626147,0
+mushroom,XGBoost,52,1.0,1.0,1.0,1.0,1.0,1.0,0.000506000125015047,0.25082929999916814,0
+mushroom,XGBoost,62,1.0,1.0,1.0,1.0,1.0,1.0,0.0005264735890075546,0.2660061999922618,0

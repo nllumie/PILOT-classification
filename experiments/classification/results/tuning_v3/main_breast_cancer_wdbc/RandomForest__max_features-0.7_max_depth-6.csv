@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,max_features,max_depth
+main_breast_cancer_wdbc,RandomForest,max_features-0.7_max_depth-6,1,0.37189009999565315,5.0699993153102696e-05,0.7,6
+main_breast_cancer_wdbc,RandomForest,max_features-0.7_max_depth-6,2,0.35490659999777563,4.84000047435984e-05,0.7,6
+main_breast_cancer_wdbc,RandomForest,max_features-0.7_max_depth-6,3,0.3179246000072453,6.710000161547214e-05,0.7,6
+main_breast_cancer_wdbc,RandomForest,max_features-0.7_max_depth-6,4,0.34288549999473616,6.659999780822545e-05,0.7,6
+main_breast_cancer_wdbc,RandomForest,max_features-0.7_max_depth-6,5,0.32520380000642035,5.400000372901559e-05,0.7,6

@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+openml_breast_w,LogReg,72,standard,0.1,349,210,140,0.9977355072463768,137,0.07138228026696225,73,0.07138228026696225,0.9142857142857143,0.9142857142857143,0.08571428571428572,0.0,92,0.9456521739130435,48,0.8541666666666666
+openml_breast_w,LogReg,72,per_class,0.1,349,210,140,0.9977355072463768,137,0.06542677562914012,73,0.14415582173862684,0.9285714285714286,0.9357142857142857,0.06428571428571428,0.0,92,0.9456521739130435,48,0.8958333333333334

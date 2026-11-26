@@ -1,0 +1,6 @@
+dataset,variant,fold,setting,tuning_source,fit_seconds,nodes_con,nodes_lin,nodes_pcon,nodes_plogit,nodes_terminal
+main_pima,full,1,alpha-0.5_node_frac-0.7,tuning_v3,0.6810465909993582,0,397,480,187,767
+main_pima,full,2,alpha-0.5_node_frac-0.7,tuning_v3,0.7510998090001522,0,341,428,257,785
+main_pima,full,3,alpha-0.5_node_frac-0.7,tuning_v3,0.6679777370000011,0,383,449,210,759
+main_pima,full,4,alpha-0.5_node_frac-1.0,tuning_v3,0.6944531989993266,0,281,404,254,758
+main_pima,full,5,alpha-0.5_node_frac-1.0,tuning_v3,0.7271432429997731,0,291,423,240,763

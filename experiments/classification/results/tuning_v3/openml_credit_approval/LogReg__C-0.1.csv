@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,C
+openml_credit_approval,LogReg,C-0.1,1,0.023136000003432855,0.10594229999696836,0.1
+openml_credit_approval,LogReg,C-0.1,2,0.034222999995108694,0.06500799999048468,0.1
+openml_credit_approval,LogReg,C-0.1,3,0.02479769999627024,0.0616126999957487,0.1
+openml_credit_approval,LogReg,C-0.1,4,0.021220599999651313,0.0646400999976322,0.1
+openml_credit_approval,LogReg,C-0.1,5,0.021905200002947822,0.0595307000039611,0.1

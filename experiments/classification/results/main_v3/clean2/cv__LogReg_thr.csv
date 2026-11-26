@@ -1,0 +1,6 @@
+dataset,model,fold,accuracy,precision,recall,f1_positive,macro_f1,roc_auc,log_loss,balanced_accuracy,mcc,fit_seconds,threshold,nonconverged_candidates
+clean2,LogReg_thr,1,1.0,1.0,1.0,1.0,1.0,1.0,0.001928502190196114,1.0,1.0,1.075499700004002,0.16,0
+clean2,LogReg_thr,2,1.0,1.0,1.0,1.0,1.0,1.0,0.0021383039187179483,1.0,1.0,1.1544663999957265,0.18,0
+clean2,LogReg_thr,3,1.0,1.0,1.0,1.0,1.0,1.0,0.001897729270426907,1.0,1.0,1.112460699994699,0.27,0
+clean2,LogReg_thr,4,1.0,1.0,1.0,1.0,1.0,1.0,0.001713073918142253,1.0,1.0,1.075144200003706,0.2,0
+clean2,LogReg_thr,5,1.0,1.0,1.0,1.0,1.0,1.0,0.0017949497528822772,1.0,1.0,0.9912234000075841,0.1,0

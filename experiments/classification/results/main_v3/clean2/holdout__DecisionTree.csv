@@ -1,0 +1,4 @@
+dataset,model,seed,accuracy,precision,recall,f1_positive,macro_f1,roc_auc,log_loss,fit_seconds,nonconverged_candidates
+clean2,DecisionTree,42,1.0,1.0,1.0,1.0,1.0,1.0,9.992007221626413e-16,0.20885919999273028,0
+clean2,DecisionTree,52,1.0,1.0,1.0,1.0,1.0,1.0,9.992007221626413e-16,0.24556549999397248,0
+clean2,DecisionTree,62,1.0,1.0,1.0,1.0,1.0,1.0,9.992007221626413e-16,0.1818329000088852,0

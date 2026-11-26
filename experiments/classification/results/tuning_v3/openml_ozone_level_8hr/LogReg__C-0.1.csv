@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,C
+openml_ozone_level_8hr,LogReg,C-0.1,1,0.07622170000104234,0.15090360000613146,0.1
+openml_ozone_level_8hr,LogReg,C-0.1,2,0.0684285000024829,0.14871670000138693,0.1
+openml_ozone_level_8hr,LogReg,C-0.1,3,0.06747519999044016,0.17538309999508783,0.1
+openml_ozone_level_8hr,LogReg,C-0.1,4,0.07384060000185855,0.16463970000040717,0.1
+openml_ozone_level_8hr,LogReg,C-0.1,5,0.07093000000168104,0.16042460000608116,0.1

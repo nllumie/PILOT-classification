@@ -1,0 +1,4 @@
+dataset,model,seed,accuracy,precision,recall,f1_positive,macro_f1,roc_auc,log_loss,fit_seconds,nonconverged_candidates
+openml_Internet_Advertisements,Majority,42,0.8597560975609756,0.0,0.0,0.0,0.4622950819672131,0.5,4.843852787091133,0.37291910000203643,0
+openml_Internet_Advertisements,Majority,52,0.8597560975609756,0.0,0.0,0.0,0.4622950819672131,0.5,4.843852787091133,0.3432643999985885,0
+openml_Internet_Advertisements,Majority,62,0.8597560975609756,0.0,0.0,0.0,0.4622950819672131,0.5,4.843852787091133,0.36560270001064055,0

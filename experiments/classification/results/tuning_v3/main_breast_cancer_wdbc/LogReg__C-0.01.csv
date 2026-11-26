@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,C
+main_breast_cancer_wdbc,LogReg,C-0.01,1,0.01655330001085531,0.05013360000157263,0.01
+main_breast_cancer_wdbc,LogReg,C-0.01,2,0.015416199996252544,0.03577729999960866,0.01
+main_breast_cancer_wdbc,LogReg,C-0.01,3,0.01684140000725165,0.03802340000402182,0.01
+main_breast_cancer_wdbc,LogReg,C-0.01,4,0.01577900000847876,0.04318000000785105,0.01
+main_breast_cancer_wdbc,LogReg,C-0.01,5,0.015161200004513375,0.046590600002673455,0.01

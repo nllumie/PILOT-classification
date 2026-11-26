@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+openml_cylinder_bands,max_features-0.7_max_depth-6_leaf-10,1,0.19800065599997652,10,0.7,6
+openml_cylinder_bands,max_features-0.7_max_depth-6_leaf-10,2,0.19960574300012013,10,0.7,6
+openml_cylinder_bands,max_features-0.7_max_depth-6_leaf-10,3,0.206198478000033,10,0.7,6
+openml_cylinder_bands,max_features-0.7_max_depth-6_leaf-10,4,0.20764807099999416,10,0.7,6
+openml_cylinder_bands,max_features-0.7_max_depth-6_leaf-10,5,0.22359418799987907,10,0.7,6

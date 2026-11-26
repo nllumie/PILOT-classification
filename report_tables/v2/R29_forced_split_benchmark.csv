@@ -1,0 +1,13 @@
+group,vs,n_datasets,mean_auc_raffle_f,mean_auc_other,wins,ties,losses,wilcoxon_p
+all,RaFFLE,86,0.8387,0.8176,63,4,19,0.0
+all,RandomForest,86,0.8387,0.8455,37,2,47,0.0737
+all,XGBoost,86,0.8387,0.8498,42,4,40,0.9466
+all,LogReg,86,0.8387,0.8077,55,1,30,0.0001
+real,RaFFLE,65,0.8712,0.8635,49,3,13,0.0008
+real,RandomForest,65,0.8712,0.8718,30,2,33,0.6367
+real,XGBoost,65,0.8712,0.8615,40,2,23,0.0185
+real,LogReg,65,0.8712,0.844,41,0,24,0.0004
+artificial,RaFFLE,21,0.7379,0.6756,14,1,6,0.01
+artificial,RandomForest,21,0.7379,0.7639,7,0,14,0.0142
+artificial,XGBoost,21,0.7379,0.8137,2,2,17,0.0017
+artificial,LogReg,21,0.7379,0.6953,14,1,6,0.0793

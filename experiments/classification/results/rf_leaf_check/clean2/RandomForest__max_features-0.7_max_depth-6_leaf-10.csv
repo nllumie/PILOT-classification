@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+clean2,max_features-0.7_max_depth-6_leaf-10,1,2.72500409700001,10,0.7,6
+clean2,max_features-0.7_max_depth-6_leaf-10,2,2.6807871860000034,10,0.7,6
+clean2,max_features-0.7_max_depth-6_leaf-10,3,2.6506622830000026,10,0.7,6
+clean2,max_features-0.7_max_depth-6_leaf-10,4,2.6600184650000074,10,0.7,6
+clean2,max_features-0.7_max_depth-6_leaf-10,5,2.735392503000014,10,0.7,6

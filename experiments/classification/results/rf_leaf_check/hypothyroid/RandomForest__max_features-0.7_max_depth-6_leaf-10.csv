@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+hypothyroid,max_features-0.7_max_depth-6_leaf-10,1,0.2692953060000036,10,0.7,6
+hypothyroid,max_features-0.7_max_depth-6_leaf-10,2,0.2628702140000314,10,0.7,6
+hypothyroid,max_features-0.7_max_depth-6_leaf-10,3,0.2627367499999309,10,0.7,6
+hypothyroid,max_features-0.7_max_depth-6_leaf-10,4,0.2956473269999833,10,0.7,6
+hypothyroid,max_features-0.7_max_depth-6_leaf-10,5,0.29422186199997213,10,0.7,6

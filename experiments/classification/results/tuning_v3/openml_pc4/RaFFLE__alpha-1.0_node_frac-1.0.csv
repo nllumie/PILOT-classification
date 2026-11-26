@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,alpha,node_frac
+openml_pc4,RaFFLE,alpha-1.0_node_frac-1.0,1,3.7512958999868715,0.0001419000036548823,1.0,1.0
+openml_pc4,RaFFLE,alpha-1.0_node_frac-1.0,2,3.6827843000064604,0.00014400000509340316,1.0,1.0
+openml_pc4,RaFFLE,alpha-1.0_node_frac-1.0,3,3.730635700005223,0.00025469998945482075,1.0,1.0
+openml_pc4,RaFFLE,alpha-1.0_node_frac-1.0,4,3.5438997999881394,0.00015100000018719584,1.0,1.0
+openml_pc4,RaFFLE,alpha-1.0_node_frac-1.0,5,3.6848373000102583,0.00015239999629557133,1.0,1.0

@@ -1,0 +1,4 @@
+dataset,model,seed,accuracy,precision,recall,f1_positive,macro_f1,roc_auc,log_loss,fit_seconds,nonconverged_candidates
+irish,RandomForest,42,1.0,1.0,1.0,1.0,1.0,1.0,0.06677940567924548,0.1702584000013303,0
+irish,RandomForest,52,1.0,1.0,1.0,1.0,1.0,1.0,0.06817965698872816,0.15296639999723993,0
+irish,RandomForest,62,1.0,1.0,1.0,1.0,1.0,1.0,0.07057311371869916,0.133381499996176,0

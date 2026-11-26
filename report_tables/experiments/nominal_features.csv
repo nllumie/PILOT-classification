@@ -1,0 +1,32 @@
+dataset,source,features_raw,nominal,nominal_constant,binary,ordinal,reviewed,encoding_v3,encoding_v4
+irish,PMLB,5,2,0,1.0,1.0,True,"integer codes, used as numbers","one-hot (nominal), rest unchanged"
+openml_dresses_sales,OpenML 23381,12,11,0,,,True,one-hot at download,unchanged
+openml_cylinder_bands,OpenML 6332,37,19,0,,,True,one-hot at download,unchanged
+main_breast_cancer_wdbc,scikit-learn,30,0,0,,,True,numeric,unchanged
+openml_ilpd,OpenML 1480,10,1,0,,,True,one-hot at download,unchanged
+profb,PMLB,9,2,0,1.0,0.0,False,"integer codes, used as numbers","one-hot (nominal), rest unchanged"
+openml_credit_approval,OpenML 29,15,9,0,,,True,one-hot at download,unchanged
+openml_breast_w,OpenML 15,9,0,0,,,True,numeric,unchanged
+openml_blood_transfusion_service_center,OpenML 1464,4,0,0,,,True,numeric,unchanged
+main_pima,OpenML 37,8,0,0,,,True,numeric,unchanged
+tic_tac_toe,PMLB,9,9,0,0.0,0.0,False,"integer codes, used as numbers","one-hot (nominal), rest unchanged"
+tokyo1,PMLB,44,0,2,0.0,0.0,False,numeric,unchanged
+openml_credit_g,OpenML 31,20,13,0,,,True,one-hot at download,unchanged
+openml_qsar_biodeg,OpenML 1494,41,0,0,,,True,numeric,unchanged
+main_banknote,UCI 267,4,0,0,,,True,numeric,unchanged
+openml_pc4,OpenML 1049,37,0,0,,,True,numeric,unchanged
+openml_pc3,OpenML 1050,37,0,0,,,True,numeric,unchanged
+openml_kc1,OpenML 1067,21,0,0,,,True,numeric,unchanged
+openml_ozone_level_8hr,OpenML 1487,72,0,0,,,True,numeric,unchanged
+hypothyroid,PMLB,25,1,0,17.0,0.0,False,"integer codes, used as numbers","one-hot (nominal), rest unchanged"
+chess,PMLB,36,1,0,35.0,0.0,True,"integer codes, used as numbers","one-hot (nominal), rest unchanged"
+openml_Internet_Advertisements,OpenML 40978,1558,1555,0,,,True,one-hot at download,unchanged
+openml_Bioresponse,OpenML 4134,1776,0,0,,,True,numeric,unchanged
+openml_sick,OpenML 38,29,22,0,,,True,one-hot at download,unchanged
+spambase,PMLB,57,0,0,0.0,0.0,False,numeric,unchanged
+openml_wilt,OpenML 40983,5,0,0,,,True,numeric,unchanged
+churn,PMLB,20,2,0,2.0,0.0,False,"integer codes, used as numbers","one-hot (nominal), rest unchanged"
+phoneme,PMLB,5,0,0,0.0,0.0,False,numeric,unchanged
+clean2,PMLB,168,0,0,0.0,0.0,False,numeric,unchanged
+mushroom,PMLB,22,16,1,5.0,0.0,True,"integer codes, used as numbers","one-hot (nominal), rest unchanged"
+coil2000,PMLB,85,79,0,5.0,0.0,False,"integer codes, used as numbers","one-hot (nominal), rest unchanged"

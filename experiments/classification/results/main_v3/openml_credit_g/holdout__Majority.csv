@@ -1,0 +1,4 @@
+dataset,model,seed,accuracy,precision,recall,f1_positive,macro_f1,roc_auc,log_loss,fit_seconds,nonconverged_candidates
+openml_credit_g,Majority,42,0.7,0.0,0.0,0.0,0.4117647058823529,0.5,10.361632918473205,0.0061015000101178885,0
+openml_credit_g,Majority,52,0.7,0.0,0.0,0.0,0.4117647058823529,0.5,10.361632918473205,0.00375509999867063,0
+openml_credit_g,Majority,62,0.7,0.0,0.0,0.0,0.4117647058823529,0.5,10.361632918473205,0.005074400003650226,0

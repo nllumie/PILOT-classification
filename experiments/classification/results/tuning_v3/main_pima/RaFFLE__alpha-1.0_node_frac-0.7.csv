@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,alpha,node_frac
+main_pima,RaFFLE,alpha-1.0_node_frac-0.7,1,1.6986118999921018,5.469999450724572e-05,1.0,0.7
+main_pima,RaFFLE,alpha-1.0_node_frac-0.7,2,1.6126625000033528,7.089998689480126e-05,1.0,0.7
+main_pima,RaFFLE,alpha-1.0_node_frac-0.7,3,1.5564642999961507,3.929999365936965e-05,1.0,0.7
+main_pima,RaFFLE,alpha-1.0_node_frac-0.7,4,1.5521299999963958,4.810000245925039e-05,1.0,0.7
+main_pima,RaFFLE,alpha-1.0_node_frac-0.7,5,1.6293778000108432,3.979999746661633e-05,1.0,0.7

@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+openml_dresses_sales,RaFFLE_FP,232,standard,0.1,250,150,100,0.5558292282430213,87,0.7654537521703593,63,0.7654537521703593,0.94,1.82,0.0,0.82,58,1.0,42,0.8571428571428571
+openml_dresses_sales,RaFFLE_FP,232,per_class,0.1,250,150,100,0.5558292282430213,87,0.7125858439839732,63,0.8011955430545961,0.93,1.81,0.0,0.81,58,0.9137931034482759,42,0.9523809523809523

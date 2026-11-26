@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,n_features,max_features,max_depth
+hypothyroid,RandomForest,max_features-0.7_max_depth-6,1,0.3570425600000817,0.00017886600016936427,27,0.7,6
+hypothyroid,RandomForest,max_features-0.7_max_depth-6,2,0.2842503150000084,0.00019699299991771113,27,0.7,6
+hypothyroid,RandomForest,max_features-0.7_max_depth-6,3,0.25389949700002035,0.0001958890002242697,27,0.7,6
+hypothyroid,RandomForest,max_features-0.7_max_depth-6,4,0.2501311410001108,0.0001299639998251223,27,0.7,6
+hypothyroid,RandomForest,max_features-0.7_max_depth-6,5,0.27175545299996884,0.00014838300012343097,27,0.7,6

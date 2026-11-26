@@ -1,0 +1,4 @@
+dataset,model,seed,accuracy,precision,recall,f1_positive,macro_f1,roc_auc,log_loss,balanced_accuracy,mcc,fit_seconds,threshold,nonconverged_candidates
+mushroom,RandomForest_thr,42,1.0,1.0,1.0,1.0,1.0,1.0,0.004063859608246278,1.0,1.0,0.5872995999961859,0.18,0
+mushroom,RandomForest_thr,52,1.0,1.0,1.0,1.0,1.0,1.0,0.003088191966271711,1.0,1.0,0.6504209000122501,0.23,0
+mushroom,RandomForest_thr,62,1.0,1.0,1.0,1.0,1.0,1.0,0.0025361151445513898,1.0,1.0,0.4814972000021953,0.15,0

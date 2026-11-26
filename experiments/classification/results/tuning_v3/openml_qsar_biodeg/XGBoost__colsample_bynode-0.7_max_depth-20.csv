@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,colsample_bynode,max_depth
+openml_qsar_biodeg,XGBoost,colsample_bynode-0.7_max_depth-20,1,0.544023800001014,1.2627524000126868,0.7,20
+openml_qsar_biodeg,XGBoost,colsample_bynode-0.7_max_depth-20,2,0.5399023999925703,1.2159696000016993,0.7,20
+openml_qsar_biodeg,XGBoost,colsample_bynode-0.7_max_depth-20,3,0.5584910000034142,1.2732575999980327,0.7,20
+openml_qsar_biodeg,XGBoost,colsample_bynode-0.7_max_depth-20,4,0.6268545999919297,1.3237063999986276,0.7,20
+openml_qsar_biodeg,XGBoost,colsample_bynode-0.7_max_depth-20,5,0.5772928999940632,1.2752677999960724,0.7,20

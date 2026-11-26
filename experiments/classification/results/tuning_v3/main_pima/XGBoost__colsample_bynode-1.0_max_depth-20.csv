@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,colsample_bynode,max_depth
+main_pima,XGBoost,colsample_bynode-1.0_max_depth-20,1,0.2450727000104962,0.5197011000127532,1.0,20
+main_pima,XGBoost,colsample_bynode-1.0_max_depth-20,2,0.25183759999345057,0.5492229999945266,1.0,20
+main_pima,XGBoost,colsample_bynode-1.0_max_depth-20,3,0.22570809999888297,0.5302546000020811,1.0,20
+main_pima,XGBoost,colsample_bynode-1.0_max_depth-20,4,0.24949620000552386,0.5679543000005651,1.0,20
+main_pima,XGBoost,colsample_bynode-1.0_max_depth-20,5,0.24827229999937117,0.6245075999904657,1.0,20

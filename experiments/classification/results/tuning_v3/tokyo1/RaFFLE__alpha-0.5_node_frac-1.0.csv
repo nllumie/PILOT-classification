@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,alpha,node_frac
+tokyo1,RaFFLE,alpha-0.5_node_frac-1.0,1,4.60680969999521,0.0001871999993454665,0.5,1.0
+tokyo1,RaFFLE,alpha-0.5_node_frac-1.0,2,4.18488209998759,0.00025830000231508166,0.5,1.0
+tokyo1,RaFFLE,alpha-0.5_node_frac-1.0,3,4.410049800004344,0.0003313999914098531,0.5,1.0
+tokyo1,RaFFLE,alpha-0.5_node_frac-1.0,4,4.437812300006044,0.00027550000231713057,0.5,1.0
+tokyo1,RaFFLE,alpha-0.5_node_frac-1.0,5,4.280994299988379,0.00024920000578276813,0.5,1.0

@@ -1,0 +1,7 @@
+group,variant,n,auc_default,auc_variant,wins,ties,losses,p
+all,RaFFLE_F_d20,86,0.83869,0.84116,30,45,11,0.00089
+all,RaFFLE_F_d20_t100,86,0.83869,0.84325,65,5,16,0.0
+real,RaFFLE_F_d20,65,0.87123,0.87178,25,32,8,0.00098
+real,RaFFLE_F_d20_t100,65,0.87123,0.8738,49,3,13,1e-05
+artificial,RaFFLE_F_d20,21,0.73795,0.7464,5,13,3,0.16143
+artificial,RaFFLE_F_d20_t100,21,0.73795,0.74868,16,2,3,0.0126

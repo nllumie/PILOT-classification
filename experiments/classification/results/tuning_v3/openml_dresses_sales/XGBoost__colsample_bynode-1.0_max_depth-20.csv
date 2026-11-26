@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,colsample_bynode,max_depth
+openml_dresses_sales,XGBoost,colsample_bynode-1.0_max_depth-20,1,0.29629099999147,0.6600060999917332,1.0,20
+openml_dresses_sales,XGBoost,colsample_bynode-1.0_max_depth-20,2,0.29672660000505857,0.6086873000022024,1.0,20
+openml_dresses_sales,XGBoost,colsample_bynode-1.0_max_depth-20,3,0.27159229999233503,0.6754970000038156,1.0,20
+openml_dresses_sales,XGBoost,colsample_bynode-1.0_max_depth-20,4,0.3117579000099795,0.7321391000004951,1.0,20
+openml_dresses_sales,XGBoost,colsample_bynode-1.0_max_depth-20,5,0.26933459998690523,0.6358390999957919,1.0,20

@@ -1,0 +1,6 @@
+dataset,variant,fold,setting,tuning_source,fit_seconds,nodes_con,nodes_lin,nodes_pcon,nodes_plogit,nodes_terminal
+mushroom,noforced,1,alpha-0.01_node_frac-0.7,tuning_v4,24.253962123999372,18,1163,136,59,277
+mushroom,noforced,2,alpha-0.01_node_frac-0.7,tuning_v4,23.555272976000197,30,1147,143,98,311
+mushroom,noforced,3,alpha-0.01_node_frac-0.7,tuning_v4,24.16641071399954,26,1246,156,47,277
+mushroom,noforced,4,alpha-0.01_node_frac-0.7,tuning_v4,24.25767238699973,39,1203,180,40,281
+mushroom,noforced,5,alpha-0.01_node_frac-0.7,tuning_v4,26.13070067100034,16,1197,120,111,315

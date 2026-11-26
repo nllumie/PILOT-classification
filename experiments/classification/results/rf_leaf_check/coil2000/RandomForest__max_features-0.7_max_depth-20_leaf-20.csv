@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+coil2000,max_features-0.7_max_depth-20_leaf-20,1,9.107578922000016,20,0.7,20
+coil2000,max_features-0.7_max_depth-20_leaf-20,2,8.097366072,20,0.7,20
+coil2000,max_features-0.7_max_depth-20_leaf-20,3,8.78899640200001,20,0.7,20
+coil2000,max_features-0.7_max_depth-20_leaf-20,4,8.440615295999976,20,0.7,20
+coil2000,max_features-0.7_max_depth-20_leaf-20,5,8.427970785000014,20,0.7,20

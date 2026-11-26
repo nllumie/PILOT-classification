@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+openml_Bioresponse,max_features-0.7_max_depth-6_leaf-20,1,11.483384481999906,20,0.7,6
+openml_Bioresponse,max_features-0.7_max_depth-6_leaf-20,2,11.856520737999972,20,0.7,6
+openml_Bioresponse,max_features-0.7_max_depth-6_leaf-20,3,11.397919418000015,20,0.7,6
+openml_Bioresponse,max_features-0.7_max_depth-6_leaf-20,4,11.150767409999958,20,0.7,6
+openml_Bioresponse,max_features-0.7_max_depth-6_leaf-20,5,11.353306335999946,20,0.7,6

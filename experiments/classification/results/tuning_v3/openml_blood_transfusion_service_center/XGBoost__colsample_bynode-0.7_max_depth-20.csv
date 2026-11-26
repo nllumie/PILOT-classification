@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,colsample_bynode,max_depth
+openml_blood_transfusion_service_center,XGBoost,colsample_bynode-0.7_max_depth-20,1,0.15333889999601524,0.3894875999976648,0.7,20
+openml_blood_transfusion_service_center,XGBoost,colsample_bynode-0.7_max_depth-20,2,0.15008999999554362,0.3957267999940086,0.7,20
+openml_blood_transfusion_service_center,XGBoost,colsample_bynode-0.7_max_depth-20,3,0.14907959999982268,0.5473198999970919,0.7,20
+openml_blood_transfusion_service_center,XGBoost,colsample_bynode-0.7_max_depth-20,4,0.1620660000044154,0.3996103999961633,0.7,20
+openml_blood_transfusion_service_center,XGBoost,colsample_bynode-0.7_max_depth-20,5,0.14261970001098234,0.3625037000019802,0.7,20

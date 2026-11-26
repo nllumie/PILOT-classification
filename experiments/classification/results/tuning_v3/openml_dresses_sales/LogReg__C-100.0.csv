@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,C
+openml_dresses_sales,LogReg,C-100.0,1,0.1739949000038905,0.5716708999971161,100.0
+openml_dresses_sales,LogReg,C-100.0,2,0.16692429999238811,0.5060738000029232,100.0
+openml_dresses_sales,LogReg,C-100.0,3,0.13854659999196883,0.49432439998781774,100.0
+openml_dresses_sales,LogReg,C-100.0,4,0.12754290000884794,0.4218602000037208,100.0
+openml_dresses_sales,LogReg,C-100.0,5,0.11636790000193287,0.5756064000015613,100.0

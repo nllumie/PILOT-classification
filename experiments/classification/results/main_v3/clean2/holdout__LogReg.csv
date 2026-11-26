@@ -1,0 +1,4 @@
+dataset,model,seed,accuracy,precision,recall,f1_positive,macro_f1,roc_auc,log_loss,fit_seconds,nonconverged_candidates
+clean2,LogReg,42,1.0,1.0,1.0,1.0,1.0,1.0,0.0020638885051451413,0.3961678000050597,0
+clean2,LogReg,52,1.0,1.0,1.0,1.0,1.0,1.0,0.0018272745950007642,0.3921167999942554,0
+clean2,LogReg,62,1.0,1.0,1.0,1.0,1.0,1.0,0.001797615896210902,0.39067229999636766,0

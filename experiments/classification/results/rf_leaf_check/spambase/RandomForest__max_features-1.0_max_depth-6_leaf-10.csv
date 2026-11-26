@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+spambase,max_features-1.0_max_depth-6_leaf-10,1,1.4826852119999785,10,1.0,6
+spambase,max_features-1.0_max_depth-6_leaf-10,2,1.5160798189999696,10,1.0,6
+spambase,max_features-1.0_max_depth-6_leaf-10,3,1.4122385590001159,10,1.0,6
+spambase,max_features-1.0_max_depth-6_leaf-10,4,1.4922791639999105,10,1.0,6
+spambase,max_features-1.0_max_depth-6_leaf-10,5,1.577722343000005,10,1.0,6

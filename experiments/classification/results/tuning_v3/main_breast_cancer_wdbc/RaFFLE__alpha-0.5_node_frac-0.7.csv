@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,alpha,node_frac
+main_breast_cancer_wdbc,RaFFLE,alpha-0.5_node_frac-0.7,1,2.456754599988926,5.94000011915341e-05,0.5,0.7
+main_breast_cancer_wdbc,RaFFLE,alpha-0.5_node_frac-0.7,2,2.3319378000014694,5.4899996030144393e-05,0.5,0.7
+main_breast_cancer_wdbc,RaFFLE,alpha-0.5_node_frac-0.7,3,2.4732894000044325,6.760000542271882e-05,0.5,0.7
+main_breast_cancer_wdbc,RaFFLE,alpha-0.5_node_frac-0.7,4,2.71915170000284,6.350000330712646e-05,0.5,0.7
+main_breast_cancer_wdbc,RaFFLE,alpha-0.5_node_frac-0.7,5,2.547220299995388,5.459999374579638e-05,0.5,0.7

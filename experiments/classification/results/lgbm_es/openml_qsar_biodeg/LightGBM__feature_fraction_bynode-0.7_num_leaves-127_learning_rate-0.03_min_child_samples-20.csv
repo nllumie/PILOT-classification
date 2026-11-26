@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,n_rounds,inner_rounds,feature_fraction_bynode,num_leaves,learning_rate,min_child_samples
+openml_qsar_biodeg,LightGBM,feature_fraction_bynode-0.7_num_leaves-127_learning_rate-0.03_min_child_samples-20,1,0.16270470000017667,0.4167788999984623,127,112 81 189,0.7,127,0.03,20
+openml_qsar_biodeg,LightGBM,feature_fraction_bynode-0.7_num_leaves-127_learning_rate-0.03_min_child_samples-20,2,0.18489920000138227,0.415465399993991,129,98 144 146,0.7,127,0.03,20
+openml_qsar_biodeg,LightGBM,feature_fraction_bynode-0.7_num_leaves-127_learning_rate-0.03_min_child_samples-20,3,0.18983480000315467,0.48017479999543866,144,159 94 179,0.7,127,0.03,20
+openml_qsar_biodeg,LightGBM,feature_fraction_bynode-0.7_num_leaves-127_learning_rate-0.03_min_child_samples-20,4,0.18977910000103293,0.44214590000046883,139,160 118 140,0.7,127,0.03,20
+openml_qsar_biodeg,LightGBM,feature_fraction_bynode-0.7_num_leaves-127_learning_rate-0.03_min_child_samples-20,5,0.16636190000281204,0.410630599995784,124,147 108 117,0.7,127,0.03,20

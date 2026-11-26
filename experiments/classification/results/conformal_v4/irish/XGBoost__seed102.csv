@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+irish,XGBoost,102,standard,0.1,250,150,100,0.9983766233766234,83,0.09072637557983398,67,0.09072637557983398,0.93,0.94,0.06,0.0,56,0.9285714285714286,44,0.9318181818181818
+irish,XGBoost,102,per_class,0.1,250,150,100,0.9983766233766234,83,0.2283511757850647,67,0.06798326969146729,0.96,0.97,0.03,0.0,56,1.0,44,0.9090909090909091

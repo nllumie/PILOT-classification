@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+main_pima,RaFFLE_FP,212,standard,0.1,383,231,154,0.8253703703703703,150,0.6868767589333148,81,0.6868767589333148,0.9090909090909091,1.3181818181818181,0.0,0.3181818181818182,100,0.92,54,0.8888888888888888
+main_pima,RaFFLE_FP,212,per_class,0.1,383,231,154,0.8253703703703703,150,0.6181092779029589,81,0.8231286491899106,0.9025974025974026,1.4090909090909092,0.0,0.4090909090909091,100,0.89,54,0.9259259259259259

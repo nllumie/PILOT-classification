@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,n_rounds,inner_rounds,colsample_bynode,max_depth,learning_rate,min_child_weight
+main_breast_cancer_wdbc,XGBoostES,colsample_bynode-0.7_max_depth-20_learning_rate-0.1_min_child_weight-1,1,0.17011980000097537,0.4840909999984433,83,154 53 41,0.7,20,0.1,1
+main_breast_cancer_wdbc,XGBoostES,colsample_bynode-0.7_max_depth-20_learning_rate-0.1_min_child_weight-1,2,0.164170699998067,0.5735234999992826,75,62 53 110,0.7,20,0.1,1
+main_breast_cancer_wdbc,XGBoostES,colsample_bynode-0.7_max_depth-20_learning_rate-0.1_min_child_weight-1,3,0.15696920000118553,0.6876387000011164,119,69 169 119,0.7,20,0.1,1
+main_breast_cancer_wdbc,XGBoostES,colsample_bynode-0.7_max_depth-20_learning_rate-0.1_min_child_weight-1,4,0.18398059999890393,0.6668132999984664,134,59 150 192,0.7,20,0.1,1
+main_breast_cancer_wdbc,XGBoostES,colsample_bynode-0.7_max_depth-20_learning_rate-0.1_min_child_weight-1,5,0.1659741999974358,0.5836186999986239,106,204 42 73,0.7,20,0.1,1

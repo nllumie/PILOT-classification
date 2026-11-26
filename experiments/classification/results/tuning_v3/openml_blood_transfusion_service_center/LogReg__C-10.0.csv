@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,C
+openml_blood_transfusion_service_center,LogReg,C-10.0,1,0.007422299997415394,0.03426780000154395,10.0
+openml_blood_transfusion_service_center,LogReg,C-10.0,2,0.00734349999402184,0.027783500001532957,10.0
+openml_blood_transfusion_service_center,LogReg,C-10.0,3,0.010091599993756972,0.027349399999366142,10.0
+openml_blood_transfusion_service_center,LogReg,C-10.0,4,0.008300399989821017,0.02906309999525547,10.0
+openml_blood_transfusion_service_center,LogReg,C-10.0,5,0.006558900000527501,0.028651000000536442,10.0

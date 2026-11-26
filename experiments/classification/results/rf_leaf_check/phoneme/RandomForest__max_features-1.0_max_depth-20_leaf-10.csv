@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+phoneme,max_features-1.0_max_depth-20_leaf-10,1,0.9566521629999443,10,1.0,20
+phoneme,max_features-1.0_max_depth-20_leaf-10,2,0.9301684459999251,10,1.0,20
+phoneme,max_features-1.0_max_depth-20_leaf-10,3,0.8997526299999663,10,1.0,20
+phoneme,max_features-1.0_max_depth-20_leaf-10,4,0.9591999199999464,10,1.0,20
+phoneme,max_features-1.0_max_depth-20_leaf-10,5,0.983183150000059,10,1.0,20

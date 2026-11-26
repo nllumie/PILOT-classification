@@ -1,0 +1,6 @@
+dataset,variant,fold,setting,tuning_source,fit_seconds,nodes_con,nodes_lin,nodes_pcon,nodes_plogit,nodes_terminal
+phoneme,conpcon,1,alpha-0.01_node_frac-1.0,tuning_v3,3.8998284430008425,8,0,14351,0,14443
+phoneme,conpcon,2,alpha-0.01_node_frac-0.7,tuning_v3,3.561542439000732,4,0,13763,0,13859
+phoneme,conpcon,3,alpha-0.01_node_frac-1.0,tuning_v3,3.941301989999374,5,0,14514,0,14609
+phoneme,conpcon,4,alpha-0.01_node_frac-1.0,tuning_v3,3.7153288530007558,7,0,14365,0,14458
+phoneme,conpcon,5,alpha-0.01_node_frac-0.7,tuning_v3,3.5376264759997866,6,0,13938,0,14032

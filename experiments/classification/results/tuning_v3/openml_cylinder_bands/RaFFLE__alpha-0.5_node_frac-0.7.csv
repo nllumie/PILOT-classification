@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,alpha,node_frac
+openml_cylinder_bands,RaFFLE,alpha-0.5_node_frac-0.7,1,4.41474060001201,0.00042520000715740025,0.5,0.7
+openml_cylinder_bands,RaFFLE,alpha-0.5_node_frac-0.7,2,4.284967699990375,0.00040520000038668513,0.5,0.7
+openml_cylinder_bands,RaFFLE,alpha-0.5_node_frac-0.7,3,4.311744599996018,0.00024140000459738076,0.5,0.7
+openml_cylinder_bands,RaFFLE,alpha-0.5_node_frac-0.7,4,3.770910899998853,0.00034749999758787453,0.5,0.7
+openml_cylinder_bands,RaFFLE,alpha-0.5_node_frac-0.7,5,4.2683950000064215,0.00024670000129844993,0.5,0.7

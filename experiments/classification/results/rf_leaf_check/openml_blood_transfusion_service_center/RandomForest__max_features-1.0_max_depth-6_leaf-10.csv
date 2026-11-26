@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+openml_blood_transfusion_service_center,max_features-1.0_max_depth-6_leaf-10,1,0.12845067399985055,10,1.0,6
+openml_blood_transfusion_service_center,max_features-1.0_max_depth-6_leaf-10,2,0.12463636899997255,10,1.0,6
+openml_blood_transfusion_service_center,max_features-1.0_max_depth-6_leaf-10,3,0.12396165700010897,10,1.0,6
+openml_blood_transfusion_service_center,max_features-1.0_max_depth-6_leaf-10,4,0.12360849300011978,10,1.0,6
+openml_blood_transfusion_service_center,max_features-1.0_max_depth-6_leaf-10,5,0.12554041299995333,10,1.0,6

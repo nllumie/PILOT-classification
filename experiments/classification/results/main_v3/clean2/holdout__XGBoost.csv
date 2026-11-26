@@ -1,0 +1,4 @@
+dataset,model,seed,accuracy,precision,recall,f1_positive,macro_f1,roc_auc,log_loss,fit_seconds,nonconverged_candidates
+clean2,XGBoost,42,1.0,1.0,1.0,1.0,1.0,1.0,0.0003757309831901997,1.0604333999945084,0
+clean2,XGBoost,52,1.0,1.0,1.0,1.0,1.0,1.0,0.00037553273527230364,1.0052455000113696,0
+clean2,XGBoost,62,1.0,1.0,1.0,1.0,1.0,1.0,0.0003759096068802826,1.0288545000075828,0

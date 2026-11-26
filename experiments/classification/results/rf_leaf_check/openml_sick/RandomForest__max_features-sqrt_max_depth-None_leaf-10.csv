@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+openml_sick,max_features-sqrt_max_depth-None_leaf-10,1,0.2203606000000491,10,sqrt,
+openml_sick,max_features-sqrt_max_depth-None_leaf-10,2,0.26516142500008755,10,sqrt,
+openml_sick,max_features-sqrt_max_depth-None_leaf-10,3,0.25397962200008806,10,sqrt,
+openml_sick,max_features-sqrt_max_depth-None_leaf-10,4,0.21231938000005357,10,sqrt,
+openml_sick,max_features-sqrt_max_depth-None_leaf-10,5,0.23229862799985312,10,sqrt,

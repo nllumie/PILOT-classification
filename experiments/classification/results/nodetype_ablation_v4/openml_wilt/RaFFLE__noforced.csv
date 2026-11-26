@@ -1,0 +1,6 @@
+dataset,variant,fold,setting,tuning_source,fit_seconds,nodes_con,nodes_lin,nodes_pcon,nodes_plogit,nodes_terminal
+openml_wilt,noforced,1,alpha-0.01_node_frac-1.0,tuning_v3,4.3957161400003315,0,96,27,2083,2210
+openml_wilt,noforced,2,alpha-0.01_node_frac-1.0,tuning_v3,3.8262856860001193,0,109,29,2173,2302
+openml_wilt,noforced,3,alpha-0.01_node_frac-1.0,tuning_v3,3.992956932999732,0,141,27,2186,2313
+openml_wilt,noforced,4,alpha-0.01_node_frac-1.0,tuning_v3,3.9673691920006604,0,105,23,2114,2237
+openml_wilt,noforced,5,alpha-0.01_node_frac-1.0,tuning_v3,4.234521753999616,0,123,25,2192,2317

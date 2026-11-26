@@ -1,0 +1,6 @@
+dataset,variant,fold,setting,tuning_source,fit_seconds,nodes_con,nodes_lin,nodes_pcon,nodes_plogit,nodes_terminal
+churn,full,1,alpha-0.01_node_frac-1.0,tuning_v4,17.453022315999988,0,2626,189,6208,6497
+churn,full,2,alpha-0.01_node_frac-0.7,tuning_v4,15.028939721000825,0,2631,145,6135,6380
+churn,full,3,alpha-0.01_node_frac-1.0,tuning_v4,17.53294364500016,0,2643,205,6400,6705
+churn,full,4,alpha-0.01_node_frac-1.0,tuning_v4,18.63616276399989,0,2730,203,5996,6299
+churn,full,5,alpha-0.01_node_frac-1.0,tuning_v4,18.28135123299944,0,2597,183,5886,6169

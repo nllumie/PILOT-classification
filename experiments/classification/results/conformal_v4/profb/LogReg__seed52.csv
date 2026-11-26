@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+profb,LogReg,52,standard,0.1,335,202,135,0.6234567901234568,135,0.6938792723719344,67,0.6938792723719344,0.8814814814814815,1.5333333333333334,0.0,0.5333333333333333,90,1.0,45,0.6444444444444445
+profb,LogReg,52,per_class,0.1,335,202,135,0.6234567901234568,135,0.48990158330083367,67,0.806402827020513,0.9259259259259259,1.7037037037037037,0.0,0.7037037037037037,90,0.9333333333333333,45,0.9111111111111111

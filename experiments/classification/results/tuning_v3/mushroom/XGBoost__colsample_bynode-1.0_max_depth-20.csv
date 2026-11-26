@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,colsample_bynode,max_depth
+mushroom,XGBoost,colsample_bynode-1.0_max_depth-20,1,0.26752310000301804,0.6202292999951169,1.0,20
+mushroom,XGBoost,colsample_bynode-1.0_max_depth-20,2,0.2757376999943517,0.6134980999922846,1.0,20
+mushroom,XGBoost,colsample_bynode-1.0_max_depth-20,3,0.2851442999963183,0.7751509999943664,1.0,20
+mushroom,XGBoost,colsample_bynode-1.0_max_depth-20,4,0.2739195999893127,0.6221000999939861,1.0,20
+mushroom,XGBoost,colsample_bynode-1.0_max_depth-20,5,0.2553446999954758,0.640836099992157,1.0,20

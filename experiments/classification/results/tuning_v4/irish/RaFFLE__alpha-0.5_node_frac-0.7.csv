@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,n_features,alpha,node_frac
+irish,RaFFLE,alpha-0.5_node_frac-0.7,1,0.5220567599999413,5.143099997440004e-05,17,0.5,0.7
+irish,RaFFLE,alpha-0.5_node_frac-0.7,2,0.5113408470001559,5.587899977399502e-05,17,0.5,0.7
+irish,RaFFLE,alpha-0.5_node_frac-0.7,3,0.6407885670000724,5.126199994265335e-05,17,0.5,0.7
+irish,RaFFLE,alpha-0.5_node_frac-0.7,4,0.5800020950000544,4.8581999635644024e-05,17,0.5,0.7
+irish,RaFFLE,alpha-0.5_node_frac-0.7,5,0.5427215599997908,5.2192999646649696e-05,17,0.5,0.7

@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,n_rounds,inner_rounds,colsample_bynode,max_depth,learning_rate,min_child_weight
+hypothyroid,XGBoostES,colsample_bynode-1.0_max_depth-20_learning_rate-0.03_min_child_weight-1,1,0.3064952999993693,1.469122000002244,245,224 138 374,1.0,20,0.03,1
+hypothyroid,XGBoostES,colsample_bynode-1.0_max_depth-20_learning_rate-0.03_min_child_weight-1,2,0.239938800001255,1.1398891999997431,175,104 160 260,1.0,20,0.03,1
+hypothyroid,XGBoostES,colsample_bynode-1.0_max_depth-20_learning_rate-0.03_min_child_weight-1,3,0.31012010000267765,1.459564799999498,220,343 161 157,1.0,20,0.03,1
+hypothyroid,XGBoostES,colsample_bynode-1.0_max_depth-20_learning_rate-0.03_min_child_weight-1,4,0.3476731999980984,1.2411208000012266,204,285 134 193,1.0,20,0.03,1
+hypothyroid,XGBoostES,colsample_bynode-1.0_max_depth-20_learning_rate-0.03_min_child_weight-1,5,0.19945800000277814,1.0191230999989784,142,152 135 139,1.0,20,0.03,1

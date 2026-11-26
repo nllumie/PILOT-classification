@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+spambase,RandomForest,182,standard,0.1,2300,1380,921,0.9833772722335771,836,0.4023821983438134,544,0.4023821983438134,0.9174809989142236,0.9587404994571118,0.04125950054288816,0.0,558,0.9551971326164874,363,0.859504132231405
+spambase,RandomForest,182,per_class,0.1,2300,1380,921,0.9833772722335771,836,0.2961206347863202,544,0.5465756157788988,0.9077090119435396,0.9457111834961998,0.05428881650380022,0.0,558,0.910394265232975,363,0.9035812672176309

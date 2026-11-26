@@ -1,0 +1,6 @@
+model,f1_at_edge,accuracy_at_edge,balanced_accuracy_at_edge,folds
+RaFFLE,14,14,17,155
+Random Forest,6,5,6,155
+XGBoost,10,10,24,155
+LightGBM,11,11,27,155
+LogReg,15,15,22,155

@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,C
+openml_qsar_biodeg,LogReg,C-1.0,1,0.05836009999620728,0.14933679999376182,1.0
+openml_qsar_biodeg,LogReg,C-1.0,2,0.0514207000087481,0.14500079999561422,1.0
+openml_qsar_biodeg,LogReg,C-1.0,3,0.05245509999804199,0.151441000009072,1.0
+openml_qsar_biodeg,LogReg,C-1.0,4,0.0504880999942543,0.14131649999762885,1.0
+openml_qsar_biodeg,LogReg,C-1.0,5,0.05272589999367483,0.14167780001298524,1.0

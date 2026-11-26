@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,n_rounds,inner_rounds,feature_fraction_bynode,num_leaves,learning_rate,min_child_samples
+openml_Bioresponse,LightGBM,feature_fraction_bynode-0.7_num_leaves-31_learning_rate-0.1_min_child_samples-5,1,3.068716300003871,12.21694099999877,45,58 40 38,0.7,31,0.1,5
+openml_Bioresponse,LightGBM,feature_fraction_bynode-0.7_num_leaves-31_learning_rate-0.1_min_child_samples-5,2,2.3942958999978146,10.729595299999346,44,33 59 39,0.7,31,0.1,5
+openml_Bioresponse,LightGBM,feature_fraction_bynode-0.7_num_leaves-31_learning_rate-0.1_min_child_samples-5,3,3.4641135999991093,10.988011800000095,51,51 53 49,0.7,31,0.1,5
+openml_Bioresponse,LightGBM,feature_fraction_bynode-0.7_num_leaves-31_learning_rate-0.1_min_child_samples-5,4,2.488992500002496,11.203350900002988,48,43 46 56,0.7,31,0.1,5
+openml_Bioresponse,LightGBM,feature_fraction_bynode-0.7_num_leaves-31_learning_rate-0.1_min_child_samples-5,5,2.6472881000008783,10.200800500002515,44,52 38 42,0.7,31,0.1,5

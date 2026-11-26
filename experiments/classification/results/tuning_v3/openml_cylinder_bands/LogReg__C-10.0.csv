@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,C
+openml_cylinder_bands,LogReg,C-10.0,1,0.1728603999945335,0.3806120999943232,10.0
+openml_cylinder_bands,LogReg,C-10.0,2,0.15875729999970645,0.40308920000097714,10.0
+openml_cylinder_bands,LogReg,C-10.0,3,0.15346840000711381,0.3906608999968739,10.0
+openml_cylinder_bands,LogReg,C-10.0,4,0.1445235999999568,0.36877989998902194,10.0
+openml_cylinder_bands,LogReg,C-10.0,5,0.13591060000180732,0.359902800002601,10.0

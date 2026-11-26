@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,colsample_bynode,max_depth
+main_breast_cancer_wdbc,XGBoost,colsample_bynode-0.7_max_depth-6,1,0.24397429999953602,0.5226034999941476,0.7,6
+main_breast_cancer_wdbc,XGBoost,colsample_bynode-0.7_max_depth-6,2,0.20892649999586865,0.5150359000108438,0.7,6
+main_breast_cancer_wdbc,XGBoost,colsample_bynode-0.7_max_depth-6,3,0.2143478999932995,0.48908219998702407,0.7,6
+main_breast_cancer_wdbc,XGBoost,colsample_bynode-0.7_max_depth-6,4,0.23044169999775477,0.5930377000040608,0.7,6
+main_breast_cancer_wdbc,XGBoost,colsample_bynode-0.7_max_depth-6,5,0.22184280000510626,0.583709300000919,0.7,6

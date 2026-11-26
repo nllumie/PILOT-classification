@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,alpha,node_frac
+openml_blood_transfusion_service_center,RaFFLE,alpha-0.5_node_frac-1.0,1,1.3245300999988103,5.269999383017421e-05,0.5,1.0
+openml_blood_transfusion_service_center,RaFFLE,alpha-0.5_node_frac-1.0,2,1.3098800000007031,3.890000516548753e-05,0.5,1.0
+openml_blood_transfusion_service_center,RaFFLE,alpha-0.5_node_frac-1.0,3,1.2300574000109918,3.789999755099416e-05,0.5,1.0
+openml_blood_transfusion_service_center,RaFFLE,alpha-0.5_node_frac-1.0,4,1.2972819999995409,3.789999755099416e-05,0.5,1.0
+openml_blood_transfusion_service_center,RaFFLE,alpha-0.5_node_frac-1.0,5,1.3158922000002349,4.4800006435252726e-05,0.5,1.0

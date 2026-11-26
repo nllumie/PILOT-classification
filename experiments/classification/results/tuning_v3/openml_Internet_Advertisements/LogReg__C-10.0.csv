@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,C
+openml_Internet_Advertisements,LogReg,C-10.0,1,4.693874699994922,9.799070100008976,10.0
+openml_Internet_Advertisements,LogReg,C-10.0,2,5.193321500002639,8.687938200004282,10.0
+openml_Internet_Advertisements,LogReg,C-10.0,3,4.941905700005009,8.909439399998519,10.0
+openml_Internet_Advertisements,LogReg,C-10.0,4,5.520999100001063,9.242999399997643,10.0
+openml_Internet_Advertisements,LogReg,C-10.0,5,4.336416899997857,11.076397299999371,10.0

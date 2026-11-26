@@ -1,0 +1,6 @@
+dataset,variant,fold,setting,tuning_source,fit_seconds,nodes_con,nodes_lin,nodes_pcon,nodes_plogit,nodes_terminal
+openml_cylinder_bands,noforced,1,alpha-0.5_node_frac-1.0,tuning_v3,2.1471280539999498,0,944,37,84,221
+openml_cylinder_bands,noforced,2,alpha-0.01_node_frac-1.0,tuning_v3,2.3295316800004002,0,1220,14,1813,1927
+openml_cylinder_bands,noforced,3,alpha-0.5_node_frac-1.0,tuning_v3,2.1797942160001185,0,933,31,70,201
+openml_cylinder_bands,noforced,4,alpha-0.01_node_frac-1.0,tuning_v3,1.9729999709998083,0,1139,13,1801,1914
+openml_cylinder_bands,noforced,5,alpha-0.01_node_frac-0.7,tuning_v3,2.0265226869996695,0,1232,15,1777,1892

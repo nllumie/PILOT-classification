@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,n_rounds,inner_rounds,feature_fraction_bynode,num_leaves,learning_rate,min_child_samples
+openml_dresses_sales,LightGBM,feature_fraction_bynode-0.7_num_leaves-31_learning_rate-0.03_min_child_samples-5,1,0.02162020000105258,0.09774440000182949,22,26 17 23,0.7,31,0.03,5
+openml_dresses_sales,LightGBM,feature_fraction_bynode-0.7_num_leaves-31_learning_rate-0.03_min_child_samples-5,2,0.024011699999391567,0.1365312999987509,15,17 23 6,0.7,31,0.03,5
+openml_dresses_sales,LightGBM,feature_fraction_bynode-0.7_num_leaves-31_learning_rate-0.03_min_child_samples-5,3,0.016612600004009437,0.10368620000372175,8,5 1 17,0.7,31,0.03,5
+openml_dresses_sales,LightGBM,feature_fraction_bynode-0.7_num_leaves-31_learning_rate-0.03_min_child_samples-5,4,0.017426600003091153,0.10522669999772916,15,7 24 14,0.7,31,0.03,5
+openml_dresses_sales,LightGBM,feature_fraction_bynode-0.7_num_leaves-31_learning_rate-0.03_min_child_samples-5,5,0.017643300001509488,0.11056310000276426,21,32 12 18,0.7,31,0.03,5

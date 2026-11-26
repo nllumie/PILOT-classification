@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,n_features,alpha,node_frac
+hypothyroid,RaFFLE,alpha-1.0_node_frac-0.7,1,2.2712983760002317,0.00014237599998523365,27,1.0,0.7
+hypothyroid,RaFFLE,alpha-1.0_node_frac-0.7,2,2.318898099999842,0.00014137800008029444,27,1.0,0.7
+hypothyroid,RaFFLE,alpha-1.0_node_frac-0.7,3,1.9975071630001366,0.00015923699993436458,27,1.0,0.7
+hypothyroid,RaFFLE,alpha-1.0_node_frac-0.7,4,2.201118467000015,0.0001494299999649229,27,1.0,0.7
+hypothyroid,RaFFLE,alpha-1.0_node_frac-0.7,5,2.187993588000154,0.00015722199987067143,27,1.0,0.7

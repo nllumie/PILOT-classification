@@ -1,0 +1,4 @@
+dataset,model,seed,accuracy,precision,recall,f1_positive,macro_f1,roc_auc,log_loss,fit_seconds,nonconverged_candidates
+mushroom,RaFFLE_F,42,1.0,1.0,1.0,1.0,1.0,1.0,0.011794043490408355,4.819275600006222,0
+mushroom,RaFFLE_F,52,1.0,1.0,1.0,1.0,1.0,1.0,0.008758633229463976,4.771622499989462,0
+mushroom,RaFFLE_F,62,1.0,1.0,1.0,1.0,1.0,1.0,0.00715220574292933,4.991562199997134,0

@@ -1,0 +1,6 @@
+dataset,model,fold,accuracy,precision,recall,f1_positive,macro_f1,roc_auc,log_loss,balanced_accuracy,mcc,fit_seconds,threshold,nonconverged_candidates
+clean2,RaFFLE_FP_thr,1,1.0,1.0,1.0,1.0,1.0,1.0,0.0015816243168273176,1.0,1.0,13.369048199994722,0.05,0
+clean2,RaFFLE_FP_thr,2,1.0,1.0,1.0,1.0,1.0,1.0,0.0014847652766973268,1.0,1.0,13.67443739999726,0.05,0
+clean2,RaFFLE_FP_thr,3,1.0,1.0,1.0,1.0,1.0,1.0,0.0014899685937352824,1.0,1.0,13.787158799997997,0.05,0
+clean2,RaFFLE_FP_thr,4,1.0,1.0,1.0,1.0,1.0,1.0,0.0015086682380580799,1.0,1.0,14.967026300000725,0.05,0
+clean2,RaFFLE_FP_thr,5,1.0,1.0,1.0,1.0,1.0,1.0,0.0014507253495876524,1.0,1.0,13.54341050000221,0.05,0

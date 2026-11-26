@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+main_pima,RandomForest,62,standard,0.1,383,231,154,0.7825925925925926,150,0.6460831113331114,81,0.6460831113331114,0.8441558441558441,1.2662337662337662,0.0,0.2662337662337662,100,0.95,54,0.6481481481481481
+main_pima,RandomForest,62,per_class,0.1,383,231,154,0.7825925925925926,150,0.557586266073108,81,0.7527502538740929,0.8636363636363636,1.3571428571428572,0.0,0.35714285714285715,100,0.9,54,0.7962962962962963

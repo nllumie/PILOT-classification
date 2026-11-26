@@ -46,6 +46,16 @@ class _Candidate:
 
 
 _SPLIT_SEARCH_MODES = ("exact", "newton")
+_TIE_TOL = 1e-9                     # relative tolerance for tie_break="index"
+_KIND_ORDER = {"con": 1, "lin": 2, "pcon": 3, "plogit": 4}
+
+
+def _tie_key(c):
+    return (-1 if c.feature is None else int(c.feature),
+            -np.inf if c.threshold is None else float(c.threshold), _KIND_ORDER[c.kind])
+_BACKENDS = ("python", "cpp")
+_KIND_NAMES = ("terminal", "con", "lin", "pcon", "plogit")
+_N_COEFFICIENTS = {"con": 1, "lin": 2, "pcon": 2, "plogit": 4}
 
 
 class PILOTClassifier(ClassifierMixin, BaseEstimator):
@@ -59,7 +69,14 @@ class PILOTClassifier(ClassifierMixin, BaseEstimator):
     piecewise candidate with L-BFGS-B. ``split_search="newton"`` ranks all
     piecewise candidates with a closed-form second-order (Newton) approximation
     of the penalised log loss and refits only the ``newton_top_k`` best of each
-    kind exactly; the acceptance rule and stored coefficients are unchanged.
+    kind (``lin``, ``pcon``, ``plogit``) exactly; the acceptance rule and stored
+    coefficients are unchanged.
+
+    ``backend="cpp"`` grows the same tree with the compiled implementation in
+    ``cpp/pilot_cls.cpp`` (same candidates, order and tie-breaking; each
+    correction is fitted by Newton's method instead of L-BFGS-B, which reach
+    the same unique optimum of the convex fit). Build the library once with
+    ``python -m pilot_classification.build_cpp``.
     """
 
     def __init__(
@@ -75,6 +92,10 @@ class PILOTClassifier(ClassifierMixin, BaseEstimator):
         random_state: Optional[int] = None,
         split_search: str = "exact",
         newton_top_k: int = 3,
+        forced_split_depth: int = 0,
+        backend: str = "python",
+        node_types: Optional[tuple] = None,
+        tie_break: Optional[str] = None,
     ) -> None:
         self.lambda_0 = lambda_0
         self.lambda_1 = lambda_1
@@ -87,6 +108,18 @@ class PILOTClassifier(ClassifierMixin, BaseEstimator):
         self.random_state = random_state
         self.split_search = split_search
         self.newton_top_k = newton_top_k
+        self.forced_split_depth = forced_split_depth
+        self.backend = backend
+        # Node types that may be fitted besides `con` (None = all: lin, pcon, plogit).
+        # Only for ablations; the default reproduces the published behaviour exactly.
+        self.node_types = node_types
+        # Candidate ties (review of 22 Nov 2026). None = the original rule: the first candidate
+        # with a strictly smaller delta wins, so mathematically equal deltas are decided by
+        # floating-point noise and evaluation order. "index" = deltas within a relative
+        # tolerance of _TIE_TOL are ties, broken by the smaller feature index, then the smaller
+        # threshold, then the node type (con < lin < pcon < plogit); the Newton screening pool
+        # is sorted by (approximate delta, feature, threshold).
+        self.tie_break = tie_break
         self._validate_parameters()
 
     @staticmethod
@@ -142,6 +175,13 @@ class PILOTClassifier(ClassifierMixin, BaseEstimator):
                 f"split_search must be one of {_SPLIT_SEARCH_MODES}"
             )
         self._positive_integer("newton_top_k", self.newton_top_k)
+        self._nonnegative_integer("forced_split_depth", self.forced_split_depth)
+        if self.node_types is not None and not set(self.node_types) <= {"lin", "pcon", "plogit"}:
+            raise ValueError("node_types must be a subset of ('lin', 'pcon', 'plogit')")
+        if self.backend not in _BACKENDS:
+            raise ValueError(f"backend must be one of {_BACKENDS}")
+        if self.tie_break not in (None, "index"):
+            raise ValueError("tie_break must be None or 'index'")
 
     @staticmethod
     def _validate_X(
@@ -337,6 +377,9 @@ class PILOTClassifier(ClassifierMixin, BaseEstimator):
         mean=None,
         scale=None,
     ) -> Optional[_Candidate]:
+        if (kind != "con" and self.node_types is not None
+                and kind not in self.node_types):
+            return None                                  # node type switched off (ablation)
 
         fitted = self._fit_coefficients(
             design,
@@ -429,6 +472,9 @@ class PILOTClassifier(ClassifierMixin, BaseEstimator):
         )
 
         can_split = split_depth < self.max_depth
+        # Best piecewise (pcon/plogit) candidate, kept even if delta >= 0, so
+        # that it can be forced at shallow depth (forced_split_depth).
+        best_split: Optional[_Candidate] = None
 
         if self.split_search == "newton":
             probabilities = expit(scores)
@@ -441,8 +487,14 @@ class PILOTClassifier(ClassifierMixin, BaseEstimator):
             values = self._X[indices, feature]
             mean, scale, standardized = self._standardize(values)
 
-            # Linear candidate
-            if standardized is not None:
+            # Linear candidate (newton mode: screened, refit later)
+            if standardized is not None and self.split_search == "newton":
+                approx_pool.append(
+                    self._approx_linear_candidate(
+                        standardized, gradients, hessians, int(feature)
+                    )
+                )
+            elif standardized is not None:
                 linear_design = np.column_stack(
                     (
                         np.ones(n_samples, dtype=np.float64),
@@ -462,9 +514,7 @@ class PILOTClassifier(ClassifierMixin, BaseEstimator):
                     scale=scale,
                 )
 
-                if candidate is not None and candidate.delta < (
-                    best.delta if best is not None else 0.0
-                ):
+                if self._beats(candidate, best):
                     best = candidate
 
             if not can_split:
@@ -518,9 +568,8 @@ class PILOTClassifier(ClassifierMixin, BaseEstimator):
                     threshold=threshold,
                 )
 
-                if candidate is not None and candidate.delta < (
-                    best.delta if best is not None else 0.0
-                ):
+                best_split = self._better_split(best_split, candidate)
+                if self._beats(candidate, best):
                     best = candidate
 
                 # Piecewise logistic candidate
@@ -554,25 +603,63 @@ class PILOTClassifier(ClassifierMixin, BaseEstimator):
                         scale=scale,
                     )
 
-                    if candidate is not None and candidate.delta < (
-                        best.delta if best is not None else 0.0
-                    ):
+                    best_split = self._better_split(best_split, candidate)
+                    if self._beats(candidate, best):
                         best = candidate
 
-        if self.split_search == "newton" and can_split:
+        if self.split_search == "newton":
             for candidate in self._refit_top_candidates(
                 approx_pool, indices, scores, labels, baseline_loss
             ):
-                if candidate.delta < (
-                    best.delta if best is not None else 0.0
-                ):
+                if candidate.kind in ("pcon", "plogit"):
+                    best_split = self._better_split(best_split, candidate)
+                if self._beats(candidate, best):
                     best = candidate
 
-        return (
-            best
-            if best is not None and best.delta < 0.0
-            else None
-        )
+        accepted = best if best is not None and best.delta < 0.0 else None
+
+        # Forced split (default off): at split depth < forced_split_depth, a
+        # node that would otherwise stop (no accepted candidate, or only a
+        # terminal constant) takes its best piecewise candidate instead. This
+        # lets the tree reach interactions that have no marginal signal
+        # (XOR/parity-type structure), where every single split has gain ~0.
+        if (
+            best_split is not None
+            and split_depth < self.forced_split_depth
+            and (accepted is None or accepted.kind == "con")
+        ):
+            return best_split
+
+        return accepted
+
+    def _beats(self, candidate: Optional[_Candidate], best: Optional[_Candidate]) -> bool:
+        # Does `candidate` replace `best`? Without an incumbent it must have delta < 0.
+        if candidate is None:
+            return False
+        if best is None:
+            return candidate.delta < 0.0
+        return self._less(candidate, best)
+
+    def _less(self, a: _Candidate, b: _Candidate) -> bool:
+        if self.tie_break is None:
+            return a.delta < b.delta
+        tol = _TIE_TOL * max(1.0, abs(a.delta), abs(b.delta))
+        if a.delta < b.delta - tol:
+            return True
+        if a.delta > b.delta + tol:
+            return False
+        return _tie_key(a) < _tie_key(b)
+
+    def _better_split(
+        self,
+        current: Optional[_Candidate],
+        candidate: Optional[_Candidate],
+    ) -> Optional[_Candidate]:
+        if candidate is None:
+            return current
+        if current is None or self._less(candidate, current):
+            return candidate
+        return current
 
     # ------------------------------------------------------------------
     # Newton (second-order) candidate screening
@@ -652,6 +739,28 @@ class PILOTClassifier(ClassifierMixin, BaseEstimator):
         self._n_approx_candidates += len(out)
         return out
 
+    def _approx_linear_candidate(
+        self,
+        standardized: np.ndarray,
+        gradients: np.ndarray,
+        hessians: np.ndarray,
+        feature: int,
+    ) -> tuple[float, str, int, float]:
+        """Second-order delta of the ``lin`` candidate (same formula as plogit)."""
+        z = standardized
+        G, Gz = gradients.sum(), np.dot(gradients, z)
+        a = hessians.sum() + float(self.lambda_0)
+        b = np.dot(hessians, z)
+        d = np.dot(hessians, z * z) + float(self.lambda_1)
+        gain = (d * G * G - 2.0 * b * G * Gz + a * Gz * Gz) / (a * d - b * b)
+        self._n_approx_candidates += 1
+        return (
+            float(-gain + self._complexity_penalty("lin", z.size)),
+            "lin",
+            feature,
+            float("nan"),
+        )
+
     def _refit_top_candidates(
         self,
         approx_pool: list[tuple[float, str, int, float]],
@@ -662,12 +771,34 @@ class PILOTClassifier(ClassifierMixin, BaseEstimator):
     ) -> list[_Candidate]:
         """Refit exactly the ``newton_top_k`` best approximations per kind."""
         refitted: list[_Candidate] = []
-        for kind in ("pcon", "plogit"):
+        for kind in ("lin", "pcon", "plogit"):
             pool = [entry for entry in approx_pool if entry[1] == kind]
             # Stable sort keeps feature/threshold order for exact ties.
-            pool.sort(key=lambda entry: entry[0])
+            if self.tie_break is None:
+                pool.sort(key=lambda entry: entry[0])
+            else:   # deterministic order for exact ties in the approximation
+                pool.sort(key=lambda entry: (entry[0], entry[2],
+                                             -np.inf if entry[3] is None else entry[3]))
             for _, _, feature, threshold in pool[: self.newton_top_k]:
                 values = self._X[indices, feature]
+                if kind == "lin":
+                    mean, scale, standardized = self._standardize(values)
+                    candidate = self._make_candidate(
+                        "lin",
+                        np.column_stack(
+                            (np.ones(values.size, dtype=np.float64), standardized)
+                        ),
+                        scores,
+                        labels,
+                        np.array([self.lambda_0, self.lambda_1]),
+                        baseline_loss,
+                        feature=feature,
+                        mean=mean,
+                        scale=scale,
+                    )
+                    if candidate is not None:
+                        refitted.append(candidate)
+                    continue
                 left_mask = values <= threshold
                 right_mask = ~left_mask
                 if kind == "pcon":
@@ -868,20 +999,79 @@ class PILOTClassifier(ClassifierMixin, BaseEstimator):
         self.n_features_in_ = values.shape[1]
         self._n_features_in = self.n_features_in_
 
-        root_indices = np.arange(
-            values.shape[0],
-            dtype=np.int64,
-        )
+        self._cpp_nodes = None
+        if self.backend == "cpp":
+            self._fit_cpp()
+        else:
+            root_indices = np.arange(
+                values.shape[0],
+                dtype=np.int64,
+            )
 
-        self.tree_ = self._grow(
-            root_indices,
-            split_depth=0,
-            model_depth=0,
-        )
+            self.tree_ = self._grow(
+                root_indices,
+                split_depth=0,
+                model_depth=0,
+            )
+
+        # The training matrix is only needed while growing; keeping it would
+        # store one copy per tree in a forest (n x p x n_estimators floats).
+        self._X = None
 
         self.classes_ = classes.copy()
 
         return self
+
+    def _fit_cpp(self) -> None:
+        """Grow the tree with the compiled backend (same RNG stream)."""
+        from . import _cpp
+
+        rng = self._rng
+
+        def choose(usable: np.ndarray, size: int) -> np.ndarray:
+            return rng.choice(usable, size=size, replace=False)
+
+        params = {
+            name: getattr(self, name)
+            for name in (
+                "lambda_0", "lambda_1", "alpha", "max_depth", "max_model_depth",
+                "min_samples_fit", "min_samples_leaf", "max_features_node",
+                "split_search", "newton_top_k", "forced_split_depth", "node_types", "tie_break",
+            )
+        }
+        result = _cpp.fit_tree(
+            self._X, self._binary_y, params, self._initial_score, choose
+        )
+        nodes = result["nodes"]
+        self._training_scores = result["scores"]
+        (self._n_exact_fits, self._n_approx_candidates,
+         self._nonconverged_candidates) = (int(v) for v in result["stats"])
+        self._cpp_nodes = nodes
+        self.tree_ = self._node_from_arrays(nodes, 0)
+
+    @staticmethod
+    def _node_from_arrays(nodes: dict, index: int) -> _Node:
+        kind = _KIND_NAMES[int(nodes["kind"][index])]
+        if kind == "terminal":
+            return _Node("terminal")
+        feature = int(nodes["feature"][index])
+        node = _Node(
+            kind=kind,
+            feature=None if feature < 0 else feature,
+            threshold=(float(nodes["threshold"][index])
+                       if kind in ("pcon", "plogit") else None),
+            mean=(float(nodes["mean"][index])
+                  if kind in ("lin", "plogit") else None),
+            scale=(float(nodes["scale"][index])
+                   if kind in ("lin", "plogit") else None),
+            coefficients=nodes["coef"][index, : _N_COEFFICIENTS[kind]].copy(),
+        )
+        left, right = int(nodes["left"][index]), int(nodes["right"][index])
+        if left >= 0:
+            node.left = PILOTClassifier._node_from_arrays(nodes, left)
+        if right >= 0:
+            node.right = PILOTClassifier._node_from_arrays(nodes, right)
+        return node
 
     def _check_is_fitted(self) -> None:
         if not hasattr(self, "tree_") or not hasattr(self, "classes_"):
@@ -902,6 +1092,16 @@ class PILOTClassifier(ClassifierMixin, BaseEstimator):
             (values.shape[0], 2),
             dtype=np.float64,
         )
+
+        if getattr(self, "_cpp_nodes", None) is not None:
+            from . import _cpp
+
+            positive = _cpp.predict_positive(
+                self._cpp_nodes, values, self._initial_score
+            )
+            probabilities[:, 0] = 1.0 - positive
+            probabilities[:, 1] = positive
+            return probabilities
 
         for row_index, row in enumerate(values):
             score = self._initial_score

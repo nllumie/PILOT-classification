@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+hypothyroid,XGBoost,182,standard,0.1,1581,949,633,0.9975124378109452,904,0.009458363056182861,45,0.009458363056182861,0.9289099526066351,0.9289099526066351,0.07109004739336493,0.0,603,0.9751243781094527,30,0.0
+hypothyroid,XGBoost,182,per_class,0.1,1581,949,633,0.9975124378109452,904,0.0020795464515686035,45,0.9993225301732309,0.9447077409162717,1.0821484992101107,0.0,0.08214849921011058,603,0.9419568822553898,30,1.0

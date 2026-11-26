@@ -1,0 +1,6 @@
+dataset,model,fold,accuracy,precision,recall,f1_positive,macro_f1,roc_auc,log_loss,balanced_accuracy,mcc,fit_seconds,threshold,nonconverged_candidates
+clean2,XGBoost_thr,1,1.0,1.0,1.0,1.0,1.0,1.0,0.00037671544815759373,1.0,1.0,3.015404600009788,0.05,0
+clean2,XGBoost_thr,2,1.0,1.0,1.0,1.0,1.0,1.0,0.0003765521874646021,1.0,1.0,3.0979957999952603,0.05,0
+clean2,XGBoost_thr,3,1.0,1.0,1.0,1.0,1.0,1.0,0.0003759096068802826,1.0,1.0,3.096403699993971,0.05,0
+clean2,XGBoost_thr,4,1.0,1.0,1.0,1.0,1.0,1.0,0.00037606883090811306,1.0,1.0,3.060791700001573,0.05,0
+clean2,XGBoost_thr,5,1.0,1.0,1.0,1.0,1.0,1.0,0.0003761605554029248,1.0,1.0,3.0145959999936167,0.05,0

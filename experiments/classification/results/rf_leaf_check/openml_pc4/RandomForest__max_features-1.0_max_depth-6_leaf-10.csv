@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+openml_pc4,max_features-1.0_max_depth-6_leaf-10,1,0.5487861039998734,10,1.0,6
+openml_pc4,max_features-1.0_max_depth-6_leaf-10,2,0.5282295330000579,10,1.0,6
+openml_pc4,max_features-1.0_max_depth-6_leaf-10,3,0.6046192740000151,10,1.0,6
+openml_pc4,max_features-1.0_max_depth-6_leaf-10,4,0.44474121100006414,10,1.0,6
+openml_pc4,max_features-1.0_max_depth-6_leaf-10,5,0.4658853060000183,10,1.0,6

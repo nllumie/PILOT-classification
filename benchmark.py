@@ -1,3 +1,4 @@
+﻿import pilot  # must load before xgboost/numpy on this machine
 import pathlib
 import click
 import os
@@ -75,7 +76,7 @@ def run_benchmark(experiment_name):
         print_with_timestamp(repo_id)
         kind, repo_id = repo_id.split("_")
         dataset = load_data(repo_id=repo_id, kind=kind)
-        if dataset.n_samples > 2e5:
+        if dataset.n_samples > 1e4:
             print_with_timestamp(f"Skipping large dataset {repo_id}")
             continue
         alphagrid = _alpha_grid(
@@ -117,7 +118,7 @@ def run_benchmark(experiment_name):
             )
 
             # RF
-            for md, mf, nt in itertools.product([6, 20, None], [0.7, 1.0], [100]):
+            for md, mf, nt in itertools.product([6, 20], [0.7, 1.0], [100]):
                 model_name = (
                     f"RF - max_depth = {md} - max_features = {mf} - n_estimators = {nt}"
                 )
@@ -156,7 +157,7 @@ def run_benchmark(experiment_name):
                         # ("df alpha = 0.5", 0.5, df_setting_alpha5),
                         ("df alpha = 0.5, no blin", 0.5, df_setting_alpha5_no_blin),
                     ],
-                    [6, 20],
+                    [6],
                     [0.7, 1.0],
                     [100],
                 )
@@ -213,7 +214,7 @@ def run_benchmark(experiment_name):
                     )
                 )
             # linear models
-            for alpha in alphagrid:
+            for alpha in alphagrid[::10]:  # only take every 10th alpha to reduce runtime
                 model_name = f"Ridge - alpha = {alpha}"
                 print_with_timestamp(f"\t\t{model_name}")
                 r = fit_ridge(
@@ -252,3 +253,4 @@ def run_benchmark(experiment_name):
 
 if __name__ == "__main__":
     run_benchmark()
+

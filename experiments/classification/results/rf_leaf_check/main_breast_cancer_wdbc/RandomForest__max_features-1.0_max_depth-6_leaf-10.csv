@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+main_breast_cancer_wdbc,max_features-1.0_max_depth-6_leaf-10,1,0.2997707550000541,10,1.0,6
+main_breast_cancer_wdbc,max_features-1.0_max_depth-6_leaf-10,2,0.2935029069999473,10,1.0,6
+main_breast_cancer_wdbc,max_features-1.0_max_depth-6_leaf-10,3,0.27653334199999335,10,1.0,6
+main_breast_cancer_wdbc,max_features-1.0_max_depth-6_leaf-10,4,0.29415970600007313,10,1.0,6
+main_breast_cancer_wdbc,max_features-1.0_max_depth-6_leaf-10,5,0.291055230999973,10,1.0,6

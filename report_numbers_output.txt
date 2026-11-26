@@ -1,0 +1,676 @@
+﻿
+====================================================================================================
+R0: Integrity checks (run first: if anything here is off, the other numbers are not reportable)
+====================================================================================================
+                             file  rows    expected  discarded_candidates
+synthetic_linear_split_seed42.csv     6  6 expected                   0.0
+synthetic_linear_split_seed52.csv     6  6 expected                   0.0
+synthetic_linear_split_seed62.csv     6  6 expected                   0.0
+          synthetic_linear_cv.csv    30 30 expected                   0.0
+ synthetic_moons_split_seed42.csv     6  6 expected                   0.0
+ synthetic_moons_split_seed52.csv     6  6 expected                   0.0
+ synthetic_moons_split_seed62.csv     6  6 expected                   0.0
+           synthetic_moons_cv.csv    30 30 expected                   0.0
+   breast_cancer_split_seed42.csv     6  6 expected                   0.0
+   breast_cancer_split_seed52.csv     6  6 expected                   0.0
+   breast_cancer_split_seed62.csv     6  6 expected                   0.0
+             breast_cancer_cv.csv    30 30 expected                   0.0
+        banknote_split_seed42.csv     6  6 expected                   0.0
+        banknote_split_seed52.csv     6  6 expected                   0.0
+        banknote_split_seed62.csv     6  6 expected                   0.0
+                  banknote_cv.csv    30 30 expected                   0.0
+      ionosphere_split_seed42.csv     6  6 expected                   0.0
+      ionosphere_split_seed52.csv     6  6 expected                   0.0
+      ionosphere_split_seed62.csv     6  6 expected                   0.0
+                ionosphere_cv.csv    30 30 expected                   0.0
+            pima_split_seed42.csv     6  6 expected                   0.0
+            pima_split_seed52.csv     6  6 expected                   0.0
+            pima_split_seed62.csv     6  6 expected                   0.0
+                      pima_cv.csv    30 30 expected                   0.0
+        spambase_split_seed42.csv     6  6 expected                   0.0
+        spambase_split_seed52.csv     6  6 expected                   0.0
+        spambase_split_seed62.csv     6  6 expected                   0.0
+                  spambase_cv.csv    30 30 expected                   0.0
+           spambase_all_seeds.csv    15 15 expected                   0.0
+      summary_banknote_seed42.csv     3  3 expected                   NaN
+      summary_banknote_seed52.csv     3  3 expected                   NaN
+      summary_banknote_seed62.csv     3  3 expected                   NaN
+ summary_breast_cancer_seed42.csv     3  3 expected                   NaN
+ summary_breast_cancer_seed52.csv     3  3 expected                   NaN
+ summary_breast_cancer_seed62.csv     3  3 expected                   NaN
+          summary_pima_seed42.csv     3  3 expected                   NaN
+          summary_pima_seed52.csv     3  3 expected                   NaN
+          summary_pima_seed62.csv     3  3 expected                   NaN
+            per_class_summary.csv    36 36 expected                   NaN
+
+Total discarded logistic candidates: 0
+[saved report_tables/R0_integrity.csv]
+
+====================================================================================================
+R1: Regression reproduction: relative R2 (ours, reduced grid, <=10k rows) vs RaFFLE paper Table 2
+====================================================================================================
+        ours_mean  ours_std  ours_median  n_datasets  paper_mean  paper_std
+RaFFLE      0.989     0.038        1.000         118        0.99       0.02
+PILOT       0.921     0.143        0.966         118        0.91       0.15
+RF          0.920     0.090        0.934         118        0.92       0.09
+XGB         0.899     0.150        0.933         118        0.90       0.15
+CART        0.649     0.262        0.704         118        0.64       0.28
+Lasso       0.497     0.302        0.374         118        0.58       0.31
+Ridge       0.497     0.318        0.397         118        0.59       0.33
+
+Datasets in results file: 119 | used for relative R2: 118 | excluded (every method's best R2 <= 0): ['uci_162']
+  uci_162: best mean R2 per family = {'CART': -1.128, 'CPF': -0.005, 'CPILOT': -0.005, 'Lasso': -0.004, 'RF': -0.044, 'Ridge': -0.002, 'XGB': -0.335}
+Paper dRaFFLE (0.96 ┬▒ 0.10) has no counterpart: the reduced grid has no depth-20 default configuration.
+[saved report_tables/R1_regression_relative_r2.csv]
+
+====================================================================================================
+R2: Step 4 fixed-setting regression benchmark (4 datasets, 5-fold CV)
+====================================================================================================
+                                       r2            rmse             mae        seconds  n
+dataset     model                                                                          
+concrete    CART            0.835 ┬▒ 0.021   6.763 ┬▒ 0.562   4.857 ┬▒ 0.351  0.005 ┬▒ 0.004  5
+            PILOT           0.836 ┬▒ 0.010   6.743 ┬▒ 0.469   5.089 ┬▒ 0.390  0.040 ┬▒ 0.004  5
+            RaFFLE          0.895 ┬▒ 0.015   5.396 ┬▒ 0.739   3.939 ┬▒ 0.357  0.136 ┬▒ 0.024  5
+            Random Forest   0.888 ┬▒ 0.024   5.560 ┬▒ 0.642   4.050 ┬▒ 0.418  0.094 ┬▒ 0.010  5
+            Ridge           0.601 ┬▒ 0.053  10.504 ┬▒ 0.905   8.347 ┬▒ 0.754  0.005 ┬▒ 0.006  5
+diabetes    CART           -0.022 ┬▒ 0.193  77.061 ┬▒ 8.855  60.709 ┬▒ 6.995  0.002 ┬▒ 0.000  5
+            PILOT           0.432 ┬▒ 0.116  57.141 ┬▒ 3.665  46.909 ┬▒ 3.278  0.012 ┬▒ 0.002  5
+            RaFFLE          0.469 ┬▒ 0.098  55.395 ┬▒ 3.392  45.481 ┬▒ 3.320  0.077 ┬▒ 0.008  5
+            Random Forest   0.437 ┬▒ 0.087  57.169 ┬▒ 3.737  45.921 ┬▒ 3.536  0.074 ┬▒ 0.007  5
+            Ridge           0.479 ┬▒ 0.093  54.827 ┬▒ 2.866  44.243 ┬▒ 2.833  0.001 ┬▒ 0.000  5
+energy      CART            0.997 ┬▒ 0.001   0.542 ┬▒ 0.059   0.360 ┬▒ 0.039  0.001 ┬▒ 0.000  5
+            PILOT           0.992 ┬▒ 0.003   0.899 ┬▒ 0.187   0.550 ┬▒ 0.087  0.001 ┬▒ 0.000  5
+            RaFFLE          0.994 ┬▒ 0.002   0.746 ┬▒ 0.158   0.416 ┬▒ 0.027  0.053 ┬▒ 0.002  5
+            Random Forest   0.998 ┬▒ 0.000   0.487 ┬▒ 0.016   0.340 ┬▒ 0.021  0.066 ┬▒ 0.002  5
+            Ridge           0.914 ┬▒ 0.007   2.943 ┬▒ 0.133   2.083 ┬▒ 0.103  0.002 ┬▒ 0.000  5
+power_plant CART            0.942 ┬▒ 0.004   4.120 ┬▒ 0.124   3.035 ┬▒ 0.050  0.018 ┬▒ 0.002  5
+            PILOT           0.946 ┬▒ 0.002   3.952 ┬▒ 0.038   2.982 ┬▒ 0.035  0.258 ┬▒ 0.017  5
+            RaFFLE          0.957 ┬▒ 0.002   3.549 ┬▒ 0.061   2.636 ┬▒ 0.016  0.764 ┬▒ 0.023  5
+            Random Forest   0.952 ┬▒ 0.003   3.739 ┬▒ 0.079   2.799 ┬▒ 0.020  0.113 ┬▒ 0.006  5
+            Ridge           0.929 ┬▒ 0.004   4.560 ┬▒ 0.079   3.628 ┬▒ 0.045  0.003 ┬▒ 0.001  5
+
+Best mean R2 per dataset:
+    dataset         model       r2
+   concrete        RaFFLE 0.895461
+   diabetes         Ridge 0.479073
+     energy Random Forest 0.997646
+power_plant        RaFFLE 0.956701
+[saved report_tables/R2_step4_regression.csv]
+
+====================================================================================================
+R3: Classification, stratified 80/20 train-test, mean ┬▒ SD over seeds 42/52/62
+====================================================================================================
+                                    accuracy      precision         recall    f1_positive        roc_auc        log_loss  n
+dataset          model                                                                                                     
+synthetic_linear Majority      0.517 ┬▒ 0.000  0.000 ┬▒ 0.000  0.000 ┬▒ 0.000  0.000 ┬▒ 0.000  0.500 ┬▒ 0.000  16.694 ┬▒ 0.000  3
+                 LogReg        0.892 ┬▒ 0.017  0.884 ┬▒ 0.041  0.897 ┬▒ 0.046  0.889 ┬▒ 0.017  0.952 ┬▒ 0.011   0.284 ┬▒ 0.026  3
+                 DecisionTree  0.903 ┬▒ 0.010  0.914 ┬▒ 0.046  0.885 ┬▒ 0.036  0.898 ┬▒ 0.007  0.942 ┬▒ 0.016   0.484 ┬▒ 0.156  3
+                 RandomForest  0.908 ┬▒ 0.000  0.904 ┬▒ 0.028  0.908 ┬▒ 0.036  0.905 ┬▒ 0.003  0.954 ┬▒ 0.003   0.265 ┬▒ 0.010  3
+                 PILOT         0.917 ┬▒ 0.008  0.921 ┬▒ 0.045  0.908 ┬▒ 0.036  0.913 ┬▒ 0.005  0.941 ┬▒ 0.027   0.286 ┬▒ 0.064  3
+                 RaFFLE        0.919 ┬▒ 0.005  0.926 ┬▒ 0.038  0.908 ┬▒ 0.036  0.916 ┬▒ 0.003  0.956 ┬▒ 0.001   0.254 ┬▒ 0.015  3
+synthetic_moons  Majority      0.500 ┬▒ 0.000  0.000 ┬▒ 0.000  0.000 ┬▒ 0.000  0.000 ┬▒ 0.000  0.500 ┬▒ 0.000  17.269 ┬▒ 0.000  3
+                 LogReg        0.869 ┬▒ 0.025  0.861 ┬▒ 0.042  0.883 ┬▒ 0.000  0.872 ┬▒ 0.022  0.939 ┬▒ 0.019   0.317 ┬▒ 0.046  3
+                 DecisionTree  0.939 ┬▒ 0.038  0.939 ┬▒ 0.038  0.939 ┬▒ 0.038  0.939 ┬▒ 0.038  0.965 ┬▒ 0.026   0.625 ┬▒ 0.613  3
+                 RandomForest  0.936 ┬▒ 0.034  0.934 ┬▒ 0.043  0.939 ┬▒ 0.025  0.936 ┬▒ 0.033  0.975 ┬▒ 0.015   0.193 ┬▒ 0.058  3
+                 PILOT         0.928 ┬▒ 0.005  0.906 ┬▒ 0.023  0.956 ┬▒ 0.035  0.930 ┬▒ 0.006  0.976 ┬▒ 0.015   0.200 ┬▒ 0.049  3
+                 RaFFLE        0.947 ┬▒ 0.025  0.936 ┬▒ 0.030  0.961 ┬▒ 0.038  0.948 ┬▒ 0.026  0.981 ┬▒ 0.011   0.190 ┬▒ 0.048  3
+breast_cancer    Majority      0.632 ┬▒ 0.000  0.000 ┬▒ 0.000  0.000 ┬▒ 0.000  0.000 ┬▒ 0.000  0.500 ┬▒ 0.000  12.725 ┬▒ 0.000  3
+                 LogReg        0.974 ┬▒ 0.015  0.984 ┬▒ 0.014  0.944 ┬▒ 0.050  0.963 ┬▒ 0.022  0.998 ┬▒ 0.002   0.063 ┬▒ 0.022  3
+                 DecisionTree  0.933 ┬▒ 0.018  0.960 ┬▒ 0.048  0.857 ┬▒ 0.086  0.903 ┬▒ 0.033  0.971 ┬▒ 0.016   0.532 ┬▒ 0.198  3
+                 RandomForest  0.974 ┬▒ 0.009  0.976 ┬▒ 0.024  0.952 ┬▒ 0.024  0.964 ┬▒ 0.012  0.992 ┬▒ 0.009   0.115 ┬▒ 0.026  3
+                 PILOT         0.977 ┬▒ 0.018  0.984 ┬▒ 0.014  0.952 ┬▒ 0.048  0.967 ┬▒ 0.026  0.998 ┬▒ 0.002   0.079 ┬▒ 0.014  3
+                 RaFFLE        0.968 ┬▒ 0.013  0.984 ┬▒ 0.014  0.929 ┬▒ 0.041  0.955 ┬▒ 0.019  0.998 ┬▒ 0.002   0.083 ┬▒ 0.016  3
+banknote         Majority      0.556 ┬▒ 0.000  0.000 ┬▒ 0.000  0.000 ┬▒ 0.000  0.000 ┬▒ 0.000  0.500 ┬▒ 0.000  15.323 ┬▒ 0.000  3
+                 LogReg        0.979 ┬▒ 0.008  0.958 ┬▒ 0.017  0.997 ┬▒ 0.005  0.977 ┬▒ 0.008  1.000 ┬▒ 0.000   0.047 ┬▒ 0.009  3
+                 DecisionTree  0.970 ┬▒ 0.017  0.965 ┬▒ 0.020  0.967 ┬▒ 0.030  0.966 ┬▒ 0.020  0.993 ┬▒ 0.004   0.147 ┬▒ 0.089  3
+                 RandomForest  0.996 ┬▒ 0.000  0.995 ┬▒ 0.005  0.997 ┬▒ 0.005  0.996 ┬▒ 0.000  1.000 ┬▒ 0.000   0.047 ┬▒ 0.002  3
+                 PILOT         0.992 ┬▒ 0.008  0.984 ┬▒ 0.016  0.997 ┬▒ 0.005  0.991 ┬▒ 0.008  1.000 ┬▒ 0.000   0.044 ┬▒ 0.009  3
+                 RaFFLE        0.998 ┬▒ 0.004  0.995 ┬▒ 0.009  1.000 ┬▒ 0.000  0.997 ┬▒ 0.005  1.000 ┬▒ 0.000   0.047 ┬▒ 0.003  3
+ionosphere       Majority      0.648 ┬▒ 0.000  0.648 ┬▒ 0.000  1.000 ┬▒ 0.000  0.786 ┬▒ 0.000  0.500 ┬▒ 0.000  12.162 ┬▒ 0.000  3
+                 LogReg        0.887 ┬▒ 0.061  0.880 ┬▒ 0.041  0.957 ┬▒ 0.058  0.916 ┬▒ 0.046  0.897 ┬▒ 0.029   0.331 ┬▒ 0.066  3
+                 DecisionTree  0.901 ┬▒ 0.028  0.905 ┬▒ 0.047  0.949 ┬▒ 0.013  0.926 ┬▒ 0.019  0.940 ┬▒ 0.007   0.688 ┬▒ 0.428  3
+                 RandomForest  0.948 ┬▒ 0.022  0.951 ┬▒ 0.024  0.971 ┬▒ 0.013  0.961 ┬▒ 0.016  0.980 ┬▒ 0.014   0.204 ┬▒ 0.026  3
+                 PILOT         0.925 ┬▒ 0.022  0.949 ┬▒ 0.011  0.935 ┬▒ 0.038  0.941 ┬▒ 0.018  0.942 ┬▒ 0.018   0.253 ┬▒ 0.039  3
+                 RaFFLE        0.948 ┬▒ 0.022  0.945 ┬▒ 0.031  0.978 ┬▒ 0.000  0.961 ┬▒ 0.016  0.974 ┬▒ 0.007   0.213 ┬▒ 0.035  3
+pima             Majority      0.649 ┬▒ 0.000  0.000 ┬▒ 0.000  0.000 ┬▒ 0.000  0.000 ┬▒ 0.000  0.500 ┬▒ 0.000  12.111 ┬▒ 0.000  3
+                 LogReg        0.729 ┬▒ 0.037  0.659 ┬▒ 0.067  0.475 ┬▒ 0.095  0.549 ┬▒ 0.081  0.816 ┬▒ 0.038   0.517 ┬▒ 0.061  3
+                 DecisionTree  0.745 ┬▒ 0.033  0.624 ┬▒ 0.030  0.673 ┬▒ 0.119  0.645 ┬▒ 0.073  0.777 ┬▒ 0.056   1.810 ┬▒ 0.523  3
+                 RandomForest  0.745 ┬▒ 0.023  0.685 ┬▒ 0.026  0.500 ┬▒ 0.081  0.576 ┬▒ 0.063  0.814 ┬▒ 0.033   0.499 ┬▒ 0.041  3
+                 PILOT         0.734 ┬▒ 0.032  0.656 ┬▒ 0.061  0.506 ┬▒ 0.088  0.569 ┬▒ 0.070  0.804 ┬▒ 0.037   0.530 ┬▒ 0.062  3
+                 RaFFLE        0.734 ┬▒ 0.043  0.658 ┬▒ 0.080  0.500 ┬▒ 0.096  0.566 ┬▒ 0.085  0.823 ┬▒ 0.041   0.501 ┬▒ 0.064  3
+spambase         Majority      0.606 ┬▒ 0.000  0.000 ┬▒ 0.000  0.000 ┬▒ 0.000  0.000 ┬▒ 0.000  0.500 ┬▒ 0.000  13.613 ┬▒ 0.000  3
+                 LogReg        0.925 ┬▒ 0.004  0.914 ┬▒ 0.010  0.895 ┬▒ 0.005  0.904 ┬▒ 0.004  0.970 ┬▒ 0.002   0.248 ┬▒ 0.013  3
+                 DecisionTree  0.902 ┬▒ 0.010  0.909 ┬▒ 0.017  0.835 ┬▒ 0.013  0.870 ┬▒ 0.013  0.934 ┬▒ 0.005   0.324 ┬▒ 0.071  3
+                 RandomForest  0.941 ┬▒ 0.005  0.946 ┬▒ 0.012  0.903 ┬▒ 0.014  0.924 ┬▒ 0.007  0.983 ┬▒ 0.001   0.186 ┬▒ 0.004  3
+                 PILOT         0.886 ┬▒ 0.010  0.903 ┬▒ 0.024  0.798 ┬▒ 0.025  0.847 ┬▒ 0.014  0.949 ┬▒ 0.008   0.305 ┬▒ 0.009  3
+                 RaFFLE        0.930 ┬▒ 0.003  0.935 ┬▒ 0.015  0.884 ┬▒ 0.011  0.909 ┬▒ 0.003  0.976 ┬▒ 0.001   0.225 ┬▒ 0.004  3
+[saved report_tables/R3_split_comparison.csv]
+
+Best model per dataset and metric (R3, Majority excluded; log loss = lowest):
+                              accuracy             precision                recall           f1_positive               roc_auc              log_loss
+dataset                                                                                                                                             
+banknote                RaFFLE (0.998)        RaFFLE (0.995)        RaFFLE (1.000)        RaFFLE (0.997)        RaFFLE (1.000)         PILOT (0.044)
+breast_cancer            PILOT (0.977)        LogReg (0.984)         PILOT (0.952)         PILOT (0.967)        LogReg (0.998)        LogReg (0.063)
+ionosphere              RaFFLE (0.948)  RandomForest (0.951)        RaFFLE (0.978)        RaFFLE (0.961)  RandomForest (0.980)  RandomForest (0.204)
+pima              DecisionTree (0.745)  RandomForest (0.685)  DecisionTree (0.673)  DecisionTree (0.645)        RaFFLE (0.823)  RandomForest (0.499)
+spambase          RandomForest (0.941)  RandomForest (0.946)  RandomForest (0.903)  RandomForest (0.924)  RandomForest (0.983)  RandomForest (0.186)
+synthetic_linear        RaFFLE (0.919)        RaFFLE (0.926)         PILOT (0.908)        RaFFLE (0.916)        RaFFLE (0.956)        RaFFLE (0.254)
+synthetic_moons         RaFFLE (0.947)  DecisionTree (0.939)        RaFFLE (0.961)        RaFFLE (0.948)        RaFFLE (0.981)        RaFFLE (0.190)
+[saved report_tables/R3_best_per_metric.csv]
+
+====================================================================================================
+R4: Classification, stratified 5-fold CV (seed 42), mean ┬▒ SD over folds
+====================================================================================================
+                                    accuracy      precision         recall    f1_positive        roc_auc        log_loss  n
+dataset          model                                                                                                     
+synthetic_linear Majority      0.513 ┬▒ 0.005  0.000 ┬▒ 0.000  0.000 ┬▒ 0.000  0.000 ┬▒ 0.000  0.500 ┬▒ 0.000  16.809 ┬▒ 0.158  5
+                 LogReg        0.897 ┬▒ 0.015  0.901 ┬▒ 0.038  0.887 ┬▒ 0.031  0.893 ┬▒ 0.014  0.947 ┬▒ 0.008   0.300 ┬▒ 0.034  5
+                 DecisionTree  0.908 ┬▒ 0.016  0.911 ┬▒ 0.029  0.901 ┬▒ 0.025  0.905 ┬▒ 0.015  0.950 ┬▒ 0.013   0.613 ┬▒ 0.237  5
+                 RandomForest  0.917 ┬▒ 0.013  0.919 ┬▒ 0.030  0.911 ┬▒ 0.028  0.914 ┬▒ 0.012  0.963 ┬▒ 0.006   0.242 ┬▒ 0.015  5
+                 PILOT         0.920 ┬▒ 0.013  0.927 ┬▒ 0.024  0.908 ┬▒ 0.019  0.917 ┬▒ 0.012  0.953 ┬▒ 0.006   0.258 ┬▒ 0.023  5
+                 RaFFLE        0.922 ┬▒ 0.014  0.927 ┬▒ 0.012  0.911 ┬▒ 0.033  0.919 ┬▒ 0.016  0.964 ┬▒ 0.010   0.234 ┬▒ 0.017  5
+synthetic_moons  Majority      0.500 ┬▒ 0.000  0.000 ┬▒ 0.000  0.000 ┬▒ 0.000  0.000 ┬▒ 0.000  0.500 ┬▒ 0.000  17.269 ┬▒ 0.000  5
+                 LogReg        0.865 ┬▒ 0.044  0.863 ┬▒ 0.066  0.873 ┬▒ 0.030  0.867 ┬▒ 0.040  0.939 ┬▒ 0.021   0.324 ┬▒ 0.050  5
+                 DecisionTree  0.935 ┬▒ 0.016  0.949 ┬▒ 0.030  0.920 ┬▒ 0.014  0.934 ┬▒ 0.015  0.961 ┬▒ 0.016   0.721 ┬▒ 0.368  5
+                 RandomForest  0.930 ┬▒ 0.028  0.940 ┬▒ 0.041  0.920 ┬▒ 0.027  0.929 ┬▒ 0.027  0.971 ┬▒ 0.012   0.202 ┬▒ 0.041  5
+                 PILOT         0.915 ┬▒ 0.031  0.918 ┬▒ 0.049  0.913 ┬▒ 0.022  0.915 ┬▒ 0.028  0.973 ┬▒ 0.005   0.217 ┬▒ 0.022  5
+                 RaFFLE        0.935 ┬▒ 0.018  0.940 ┬▒ 0.024  0.930 ┬▒ 0.014  0.935 ┬▒ 0.018  0.977 ┬▒ 0.006   0.199 ┬▒ 0.021  5
+breast_cancer    Majority      0.627 ┬▒ 0.004  0.000 ┬▒ 0.000  0.000 ┬▒ 0.000  0.000 ┬▒ 0.000  0.500 ┬▒ 0.000  12.869 ┬▒ 0.152  5
+                 LogReg        0.974 ┬▒ 0.019  0.986 ┬▒ 0.020  0.944 ┬▒ 0.059  0.963 ┬▒ 0.027  0.995 ┬▒ 0.006   0.076 ┬▒ 0.037  5
+                 DecisionTree  0.909 ┬▒ 0.033  0.876 ┬▒ 0.063  0.887 ┬▒ 0.096  0.878 ┬▒ 0.047  0.949 ┬▒ 0.030   1.256 ┬▒ 0.746  5
+                 RandomForest  0.951 ┬▒ 0.016  0.951 ┬▒ 0.050  0.920 ┬▒ 0.061  0.933 ┬▒ 0.023  0.990 ┬▒ 0.006   0.132 ┬▒ 0.027  5
+                 PILOT         0.956 ┬▒ 0.012  0.955 ┬▒ 0.042  0.929 ┬▒ 0.057  0.940 ┬▒ 0.018  0.992 ┬▒ 0.007   0.110 ┬▒ 0.037  5
+                 RaFFLE        0.965 ┬▒ 0.019  0.982 ┬▒ 0.029  0.925 ┬▒ 0.065  0.951 ┬▒ 0.027  0.995 ┬▒ 0.006   0.100 ┬▒ 0.026  5
+banknote         Majority      0.555 ┬▒ 0.001  0.000 ┬▒ 0.000  0.000 ┬▒ 0.000  0.000 ┬▒ 0.000  0.500 ┬▒ 0.000  15.356 ┬▒ 0.031  5
+                 LogReg        0.981 ┬▒ 0.007  0.964 ┬▒ 0.018  0.995 ┬▒ 0.007  0.979 ┬▒ 0.008  1.000 ┬▒ 0.000   0.050 ┬▒ 0.009  5
+                 DecisionTree  0.955 ┬▒ 0.024  0.958 ┬▒ 0.023  0.939 ┬▒ 0.032  0.949 ┬▒ 0.028  0.991 ┬▒ 0.008   0.204 ┬▒ 0.144  5
+                 RandomForest  0.989 ┬▒ 0.007  0.984 ┬▒ 0.015  0.992 ┬▒ 0.008  0.988 ┬▒ 0.008  1.000 ┬▒ 0.000   0.051 ┬▒ 0.005  5
+                 PILOT         0.991 ┬▒ 0.004  0.992 ┬▒ 0.000  0.989 ┬▒ 0.009  0.990 ┬▒ 0.005  0.998 ┬▒ 0.003   0.046 ┬▒ 0.017  5
+                 RaFFLE        0.993 ┬▒ 0.004  0.992 ┬▒ 0.000  0.992 ┬▒ 0.010  0.992 ┬▒ 0.005  1.000 ┬▒ 0.001   0.046 ┬▒ 0.004  5
+ionosphere       Majority      0.641 ┬▒ 0.004  0.641 ┬▒ 0.004  1.000 ┬▒ 0.000  0.781 ┬▒ 0.003  0.500 ┬▒ 0.000  12.398 ┬▒ 0.140  5
+                 LogReg        0.886 ┬▒ 0.051  0.872 ┬▒ 0.043  0.964 ┬▒ 0.034  0.916 ┬▒ 0.037  0.896 ┬▒ 0.072   0.352 ┬▒ 0.159  5
+                 DecisionTree  0.852 ┬▒ 0.042  0.868 ┬▒ 0.052  0.911 ┬▒ 0.022  0.888 ┬▒ 0.029  0.914 ┬▒ 0.039   1.033 ┬▒ 0.975  5
+                 RandomForest  0.934 ┬▒ 0.026  0.928 ┬▒ 0.018  0.973 ┬▒ 0.029  0.950 ┬▒ 0.020  0.969 ┬▒ 0.021   0.232 ┬▒ 0.045  5
+                 PILOT         0.903 ┬▒ 0.036  0.924 ┬▒ 0.020  0.924 ┬▒ 0.049  0.924 ┬▒ 0.030  0.921 ┬▒ 0.027   0.300 ┬▒ 0.050  5
+                 RaFFLE        0.914 ┬▒ 0.038  0.905 ┬▒ 0.027  0.969 ┬▒ 0.034  0.936 ┬▒ 0.029  0.949 ┬▒ 0.029   0.260 ┬▒ 0.054  5
+pima             Majority      0.651 ┬▒ 0.002  0.000 ┬▒ 0.000  0.000 ┬▒ 0.000  0.000 ┬▒ 0.000  0.500 ┬▒ 0.000  12.052 ┬▒ 0.080  5
+                 LogReg        0.773 ┬▒ 0.017  0.729 ┬▒ 0.066  0.571 ┬▒ 0.053  0.637 ┬▒ 0.025  0.837 ┬▒ 0.023   0.478 ┬▒ 0.029  5
+                 DecisionTree  0.717 ┬▒ 0.055  0.616 ┬▒ 0.087  0.578 ┬▒ 0.124  0.586 ┬▒ 0.066  0.776 ┬▒ 0.049   1.237 ┬▒ 0.514  5
+                 RandomForest  0.777 ┬▒ 0.026  0.706 ┬▒ 0.055  0.627 ┬▒ 0.030  0.663 ┬▒ 0.032  0.834 ┬▒ 0.027   0.476 ┬▒ 0.021  5
+                 PILOT         0.759 ┬▒ 0.038  0.697 ┬▒ 0.093  0.571 ┬▒ 0.042  0.624 ┬▒ 0.042  0.827 ┬▒ 0.031   0.490 ┬▒ 0.040  5
+                 RaFFLE        0.768 ┬▒ 0.023  0.705 ┬▒ 0.073  0.594 ┬▒ 0.040  0.642 ┬▒ 0.022  0.843 ┬▒ 0.028   0.466 ┬▒ 0.032  5
+spambase         Majority      0.606 ┬▒ 0.001  0.000 ┬▒ 0.000  0.000 ┬▒ 0.000  0.000 ┬▒ 0.000  0.500 ┬▒ 0.000  13.610 ┬▒ 0.019  5
+                 LogReg        0.925 ┬▒ 0.007  0.921 ┬▒ 0.019  0.885 ┬▒ 0.023  0.903 ┬▒ 0.010  0.971 ┬▒ 0.003   0.239 ┬▒ 0.014  5
+                 DecisionTree  0.903 ┬▒ 0.008  0.907 ┬▒ 0.011  0.838 ┬▒ 0.014  0.872 ┬▒ 0.011  0.927 ┬▒ 0.012   0.372 ┬▒ 0.036  5
+                 RandomForest  0.943 ┬▒ 0.004  0.952 ┬▒ 0.012  0.901 ┬▒ 0.010  0.925 ┬▒ 0.005  0.983 ┬▒ 0.004   0.183 ┬▒ 0.009  5
+                 PILOT         0.904 ┬▒ 0.015  0.913 ┬▒ 0.021  0.836 ┬▒ 0.025  0.873 ┬▒ 0.020  0.952 ┬▒ 0.004   0.274 ┬▒ 0.030  5
+                 RaFFLE        0.934 ┬▒ 0.003  0.944 ┬▒ 0.008  0.885 ┬▒ 0.014  0.913 ┬▒ 0.005  0.978 ┬▒ 0.004   0.215 ┬▒ 0.007  5
+[saved report_tables/R4_cv_comparison.csv]
+
+Best model per dataset and metric (R4, Majority excluded; log loss = lowest):
+                              accuracy             precision                recall           f1_positive               roc_auc              log_loss
+dataset                                                                                                                                             
+banknote                RaFFLE (0.993)        RaFFLE (0.992)        LogReg (0.995)        RaFFLE (0.992)  RandomForest (1.000)        RaFFLE (0.046)
+breast_cancer           LogReg (0.974)        LogReg (0.986)        LogReg (0.944)        LogReg (0.963)        LogReg (0.995)        LogReg (0.076)
+ionosphere        RandomForest (0.934)  RandomForest (0.928)  RandomForest (0.973)  RandomForest (0.950)  RandomForest (0.969)  RandomForest (0.232)
+pima              RandomForest (0.777)        LogReg (0.729)  RandomForest (0.627)  RandomForest (0.663)        RaFFLE (0.843)        RaFFLE (0.466)
+spambase          RandomForest (0.943)  RandomForest (0.952)  RandomForest (0.901)  RandomForest (0.925)  RandomForest (0.983)  RandomForest (0.183)
+synthetic_linear        RaFFLE (0.922)         PILOT (0.927)  RandomForest (0.911)        RaFFLE (0.919)        RaFFLE (0.964)        RaFFLE (0.234)
+synthetic_moons   DecisionTree (0.935)  DecisionTree (0.949)        RaFFLE (0.930)        RaFFLE (0.935)        RaFFLE (0.977)        RaFFLE (0.199)
+[saved report_tables/R4_best_per_metric.csv]
+
+Per-fold accuracy (template Table VII layout):
+                               fold1  fold2  fold3  fold4  fold5      mean ┬▒ sd
+dataset          model                                                         
+synthetic_linear Majority      0.508  0.508  0.517  0.517  0.517  0.513 ┬▒ 0.005
+                 LogReg        0.883  0.892  0.883  0.908  0.917  0.897 ┬▒ 0.015
+                 DecisionTree  0.883  0.917  0.908  0.908  0.925  0.908 ┬▒ 0.016
+                 RandomForest  0.900  0.908  0.917  0.933  0.925  0.917 ┬▒ 0.013
+                 PILOT         0.908  0.908  0.917  0.933  0.933  0.920 ┬▒ 0.013
+                 RaFFLE        0.933  0.900  0.917  0.925  0.933  0.922 ┬▒ 0.014
+synthetic_moons  Majority      0.500  0.500  0.500  0.500  0.500  0.500 ┬▒ 0.000
+                 LogReg        0.842  0.908  0.825  0.833  0.917  0.865 ┬▒ 0.044
+                 DecisionTree  0.950  0.942  0.942  0.908  0.933  0.935 ┬▒ 0.016
+                 RandomForest  0.925  0.942  0.950  0.883  0.950  0.930 ┬▒ 0.028
+                 PILOT         0.942  0.908  0.917  0.867  0.942  0.915 ┬▒ 0.031
+                 RaFFLE        0.950  0.925  0.950  0.908  0.942  0.935 ┬▒ 0.018
+breast_cancer    Majority      0.623  0.623  0.632  0.632  0.628  0.627 ┬▒ 0.004
+                 LogReg        0.974  0.947  0.965  0.991  0.991  0.974 ┬▒ 0.019
+                 DecisionTree  0.939  0.860  0.912  0.895  0.938  0.909 ┬▒ 0.033
+                 RandomForest  0.965  0.930  0.956  0.939  0.965  0.951 ┬▒ 0.016
+                 PILOT         0.947  0.939  0.965  0.965  0.965  0.956 ┬▒ 0.012
+                 RaFFLE        0.965  0.939  0.965  0.991  0.965  0.965 ┬▒ 0.019
+banknote         Majority      0.556  0.556  0.555  0.555  0.555  0.555 ┬▒ 0.001
+                 LogReg        0.982  0.978  0.978  0.974  0.993  0.981 ┬▒ 0.007
+                 DecisionTree  0.916  0.975  0.953  0.956  0.974  0.955 ┬▒ 0.024
+                 RandomForest  0.996  0.985  0.996  0.982  0.985  0.989 ┬▒ 0.007
+                 PILOT         0.989  0.985  0.993  0.996  0.993  0.991 ┬▒ 0.004
+                 RaFFLE        0.993  0.985  0.996  0.996  0.993  0.993 ┬▒ 0.004
+ionosphere       Majority      0.634  0.643  0.643  0.643  0.643  0.641 ┬▒ 0.004
+                 LogReg        0.930  0.829  0.886  0.943  0.843  0.886 ┬▒ 0.051
+                 DecisionTree  0.859  0.914  0.800  0.857  0.829  0.852 ┬▒ 0.042
+                 RandomForest  0.944  0.957  0.900  0.957  0.914  0.934 ┬▒ 0.026
+                 PILOT         0.915  0.900  0.929  0.929  0.843  0.903 ┬▒ 0.036
+                 RaFFLE        0.930  0.929  0.900  0.957  0.857  0.914 ┬▒ 0.038
+pima             Majority      0.649  0.649  0.649  0.654  0.654  0.651 ┬▒ 0.002
+                 LogReg        0.773  0.799  0.779  0.752  0.765  0.773 ┬▒ 0.017
+                 DecisionTree  0.786  0.734  0.727  0.706  0.634  0.717 ┬▒ 0.055
+                 RandomForest  0.805  0.773  0.799  0.771  0.739  0.777 ┬▒ 0.026
+                 PILOT         0.779  0.799  0.779  0.725  0.712  0.759 ┬▒ 0.038
+                 RaFFLE        0.766  0.805  0.773  0.745  0.752  0.768 ┬▒ 0.023
+spambase         Majority      0.606  0.605  0.605  0.607  0.607  0.606 ┬▒ 0.001
+                 LogReg        0.914  0.934  0.928  0.924  0.924  0.925 ┬▒ 0.007
+                 DecisionTree  0.890  0.912  0.907  0.900  0.904  0.903 ┬▒ 0.008
+                 RandomForest  0.939  0.942  0.940  0.950  0.942  0.943 ┬▒ 0.004
+                 PILOT         0.888  0.921  0.891  0.916  0.903  0.904 ┬▒ 0.015
+                 RaFFLE        0.932  0.935  0.937  0.936  0.929  0.934 ┬▒ 0.003
+[saved report_tables/R4_cv_per_fold_accuracy.csv]
+
+====================================================================================================
+R5: Performance charts (ROC-AUC chart exists; F1 chart generated here)
+====================================================================================================
+Existing: D:\raffle_project\PILOT\experiments\classification\results\roc_auc_by_dataset.png exists = True
+Saved D:\raffle_project\PILOT\report_figures\fig_f1_cv_by_dataset.png (error bars = SD over 5 folds; Majority omitted, its F1 is 0 or trivial)
+
+====================================================================================================
+R6/R7/R8: Confusion matrices, ROC curves, RaFFLE tree curves: files and resolution check
+====================================================================================================
+                                                                                        file    pixels                  dpi
+                  experiments\classification\results\banknote_figures\banknote_confusion.png 4200x1080 (299.9994, 299.9994)
+          experiments\classification\results\banknote_figures\banknote_raffle_tree_curve.png 3000x1140 (299.9994, 299.9994)
+                        experiments\classification\results\banknote_figures\banknote_roc.png 1500x1500 (299.9994, 299.9994)
+        experiments\classification\results\breast_cancer_figures\breast_cancer_confusion.png 4200x1080 (299.9994, 299.9994)
+experiments\classification\results\breast_cancer_figures\breast_cancer_raffle_tree_curve.png 3000x1140 (299.9994, 299.9994)
+              experiments\classification\results\breast_cancer_figures\breast_cancer_roc.png 1500x1500 (299.9994, 299.9994)
+                          experiments\classification\results\pima_figures\pima_confusion.png 4200x1080 (299.9994, 299.9994)
+                  experiments\classification\results\pima_figures\pima_raffle_tree_curve.png 3000x1140 (299.9994, 299.9994)
+                                experiments\classification\results\pima_figures\pima_roc.png 1500x1500 (299.9994, 299.9994)
+                                   experiments\classification\results\roc_auc_by_dataset.png 3300x8400 (299.9994, 299.9994)
+                                         report_figures\fig_conformal_per_class_coverage.png  2160x900 (299.9994, 299.9994)
+                                                     report_figures\fig_f1_cv_by_dataset.png 2160x1020 (299.9994, 299.9994)
+                                                    report_figures\fig_pmlb_relative_auc.png 3000x1140 (299.9994, 299.9994)
+
+R6 = *_confusion.png, R7 = *_roc.png, R8 = *_raffle_tree_curve.png (seed 42, 80/20 split).
+
+====================================================================================================
+R9: Runtime: fit time per model (seconds)
+====================================================================================================
+                               split_median_s  cv_median_s
+dataset          model                                    
+synthetic_linear Majority               0.000        0.000
+                 LogReg                 0.006        0.006
+                 DecisionTree           0.004        0.004
+                 RandomForest           0.190        0.172
+                 PILOT                 18.060       14.770
+                 RaFFLE               335.111      298.628
+synthetic_moons  Majority               0.000        0.000
+                 LogReg                 0.004        0.003
+                 DecisionTree           0.002        0.002
+                 RandomForest           0.122        0.120
+                 PILOT                  6.959        6.479
+                 RaFFLE               132.164      130.607
+breast_cancer    Majority               0.000        0.000
+                 LogReg                 0.019        0.031
+                 DecisionTree           0.007        0.007
+                 RandomForest           0.165        0.163
+                 PILOT                142.979      120.578
+                 RaFFLE              2183.979     1677.366
+banknote         Majority               0.000        0.000
+                 LogReg                 0.005        0.005
+                 DecisionTree           0.004        0.004
+                 RandomForest           0.181        0.172
+                 PILOT                 55.903       60.645
+                 RaFFLE               845.371      792.387
+ionosphere       Majority               0.000        0.000
+                 LogReg                 0.019        0.022
+                 DecisionTree           0.005        0.005
+                 RandomForest           0.138        0.159
+                 PILOT                 36.561       33.745
+                 RaFFLE               899.595      742.520
+pima             Majority               0.000        0.000
+                 LogReg                 0.005        0.004
+                 DecisionTree           0.003        0.003
+                 RandomForest           0.155        0.153
+                 PILOT                 10.183        9.448
+                 RaFFLE               251.399      261.456
+spambase         Majority               0.000        0.000
+                 LogReg                 0.094        0.105
+                 DecisionTree           0.037        0.042
+                 RandomForest           0.435        0.518
+                 PILOT                 63.088       74.975
+                 RaFFLE              1248.905     1295.114
+
+RaFFLE / RandomForest fit-time ratio (split, median):
+dataset
+banknote             4673.0
+breast_cancer       13270.0
+ionosphere           6505.0
+pima                 1620.0
+spambase             2871.0
+synthetic_linear     1767.0
+synthetic_moons      1084.0
+[saved report_tables/R9_runtime.csv]
+
+====================================================================================================
+R10: Supplementary Spambase (3 seeds; 60/20/20 split; RaFFLE 30 trees, max_features_node=7)
+====================================================================================================
+                   accuracy        roc_auc       log_loss       macro_f1       fit_seconds  n
+model                                                                                        
+LogReg        0.920 ┬▒ 0.004  0.969 ┬▒ 0.003  0.247 ┬▒ 0.011  0.916 ┬▒ 0.004     0.096 ┬▒ 0.069  3
+DecisionTree  0.898 ┬▒ 0.006  0.931 ┬▒ 0.007  0.326 ┬▒ 0.056  0.892 ┬▒ 0.006     0.024 ┬▒ 0.009  3
+RandomForest  0.932 ┬▒ 0.005  0.980 ┬▒ 0.001  0.199 ┬▒ 0.007  0.928 ┬▒ 0.005     0.470 ┬▒ 0.178  3
+PILOT         0.879 ┬▒ 0.005  0.942 ┬▒ 0.007  0.306 ┬▒ 0.021  0.871 ┬▒ 0.004   56.062 ┬▒ 28.934  3
+RaFFLE        0.927 ┬▒ 0.004  0.975 ┬▒ 0.001  0.227 ┬▒ 0.006  0.923 ┬▒ 0.004  771.910 ┬▒ 40.440  3
+NOTE: not recorded in this run: ['precision', 'recall', 'f1_positive'] -> table cannot show them unless Spambase is rerun.
+[saved report_tables/R10_spambase.csv]
+
+====================================================================================================
+R11: Conformal prediction on real datasets (alpha=0.10, 50/15/15/20 split), mean ┬▒ SD over 3 seeds
+====================================================================================================
+                           overall_coverage average_set_size empty_set_rate both_label_rate coverage_class_0 coverage_class_1  n  test_count  test_count_class_0  test_count_class_1  calibration_count
+dataset       model                                                                                                                                                                                    
+breast_cancer LogReg          0.927 ┬▒ 0.028    0.933 ┬▒ 0.025  0.067 ┬▒ 0.025   0.000 ┬▒ 0.000    0.954 ┬▒ 0.016    0.881 ┬▒ 0.071  3         114                  72                  42                 86
+              RandomForest    0.918 ┬▒ 0.027    0.933 ┬▒ 0.028  0.067 ┬▒ 0.028   0.000 ┬▒ 0.000    0.949 ┬▒ 0.035    0.865 ┬▒ 0.050  3         114                  72                  42                 86
+              RaFFLE          0.933 ┬▒ 0.018    0.942 ┬▒ 0.018  0.058 ┬▒ 0.018   0.000 ┬▒ 0.000    0.954 ┬▒ 0.016    0.897 ┬▒ 0.050  3         114                  72                  42                 86
+banknote      LogReg          0.896 ┬▒ 0.039    0.896 ┬▒ 0.039  0.104 ┬▒ 0.039   0.000 ┬▒ 0.000    0.928 ┬▒ 0.026    0.855 ┬▒ 0.059  3         275                 153                 122                206
+              RandomForest    0.895 ┬▒ 0.022    0.895 ┬▒ 0.022  0.105 ┬▒ 0.022   0.000 ┬▒ 0.000    0.898 ┬▒ 0.008    0.891 ┬▒ 0.041  3         275                 153                 122                206
+              RaFFLE          0.896 ┬▒ 0.015    0.896 ┬▒ 0.015  0.104 ┬▒ 0.015   0.000 ┬▒ 0.000    0.904 ┬▒ 0.014    0.885 ┬▒ 0.043  3         275                 153                 122                206
+pima          LogReg          0.896 ┬▒ 0.039    1.392 ┬▒ 0.083  0.000 ┬▒ 0.000   0.392 ┬▒ 0.083    0.953 ┬▒ 0.023    0.790 ┬▒ 0.077  3         154                 100                  54                116
+              RandomForest    0.866 ┬▒ 0.069    1.301 ┬▒ 0.149  0.000 ┬▒ 0.000   0.301 ┬▒ 0.149    0.943 ┬▒ 0.042    0.722 ┬▒ 0.140  3         154                 100                  54                116
+              RaFFLE          0.879 ┬▒ 0.068    1.301 ┬▒ 0.067  0.000 ┬▒ 0.000   0.301 ┬▒ 0.067    0.940 ┬▒ 0.035    0.765 ┬▒ 0.141  3         154                 100                  54                116
+
+Lowest single-seed overall coverage per dataset/model:
+                            overall_coverage
+dataset       model                         
+breast_cancer LogReg                   0.895
+              RandomForest             0.895
+              RaFFLE                   0.912
+banknote      LogReg                   0.851
+              RandomForest             0.873
+              RaFFLE                   0.880
+pima          LogReg                   0.857
+              RandomForest             0.805
+              RaFFLE                   0.812
+[saved report_tables/R11_conformal_real.csv]
+
+====================================================================================================
+R12: Conformal, balanced (50/50) vs imbalanced (90/10) synthetic data, per class, 3 seeds
+====================================================================================================
+                                   overall_cov_mean  cov_class0_mean  cov_class0_min  cov_class0_max  cov_class1_mean  cov_class1_min  cov_class1_max  empty_rate_mean  both_rate_mean  set_size_mean  n_test_class0  n_test_class1  n_calibration
+dataset              model                                                                                                                                                                                                                        
+synthetic_balanced   LogReg                   0.912            0.923           0.888           0.964            0.901           0.898           0.902            0.045             0.0          0.955            500            500            750
+                     RaFFLE                   0.905            0.916           0.886           0.944            0.895           0.884           0.912            0.071             0.0          0.929            500            500            750
+                     RandomForest             0.907            0.917           0.902           0.932            0.898           0.882           0.916            0.067             0.0          0.933            500            500            750
+synthetic_imbalanced LogReg                   0.892            0.931           0.918           0.940            0.547           0.500           0.590            0.098             0.0          0.902            900            100            750
+                     RaFFLE                   0.889            0.931           0.914           0.950            0.510           0.470           0.530            0.102             0.0          0.898            900            100            750
+                     RandomForest             0.890            0.941           0.937           0.947            0.430           0.380           0.530            0.102             0.0          0.898            900            100            750
+
+Empty-set rate by true class (mean over seeds):
+true_class                             0      1
+dataset              model                     
+synthetic_balanced   LogReg        0.047  0.043
+                     RaFFLE        0.070  0.073
+                     RandomForest  0.065  0.069
+synthetic_imbalanced LogReg        0.069  0.363
+                     RaFFLE        0.068  0.407
+                     RandomForest  0.058  0.503
+[saved report_tables/R12_conformal_balance.csv]
+Saved D:\raffle_project\PILOT\report_figures\fig_conformal_per_class_coverage.png (bars = mean over 3 seeds, whiskers = min-max)
+
+====================================================================================================
+R13: Ablations available without new runs
+====================================================================================================
+(a) Single tree -> forest (same 5 CV folds; for log loss lower is better):
+                  ╬Фaccuracy (RaFFLEтИТPILOT) accuracy folds won  ╬Фf1_positive (RaFFLEтИТPILOT) f1_positive folds won  ╬Фroc_auc (RaFFLEтИТPILOT) roc_auc folds won  ╬Фlog_loss (RaFFLEтИТPILOT) log_loss folds won
+dataset                                                                                                                                                                                                 
+synthetic_linear                     0.002                1/5                        0.002                   1/5                    0.011               4/5                    -0.024                4/5
+synthetic_moons                      0.020                4/5                        0.019                   4/5                    0.004               4/5                    -0.018                4/5
+breast_cancer                        0.009                2/5                        0.011                   2/5                    0.003               4/5                    -0.011                4/5
+banknote                             0.001                2/5                        0.002                   2/5                    0.001               3/5                    -0.001                2/5
+ionosphere                           0.011                4/5                        0.012                   4/5                    0.028               5/5                    -0.040                4/5
+pima                                 0.009                3/5                        0.017                   3/5                    0.015               4/5                    -0.024                5/5
+spambase                             0.030                5/5                        0.040                   5/5                    0.026               5/5                    -0.058                5/5
+[saved report_tables/R13a_pilot_vs_raffle.csv]
+
+(b) Regression forest configurations, relative R2 per fixed configuration (no per-dataset tuning):
+                                                                                                mean    std  count
+model                                                                                                             
+CPF - df no blin - max_depth = 6 - max_node_features = 1.0 - n_estimators = 100                0.971  0.074    118
+CPF - df alpha = 0.5, no blin - max_depth = 6 - max_node_features = 1.0 - n_estimators = 100   0.965  0.066    118
+CPF - df alpha = 0.5, no blin - max_depth = 6 - max_node_features = 0.7 - n_estimators = 100   0.953  0.079    118
+CPF - df alpha = 0.01, no blin - max_depth = 6 - max_node_features = 0.7 - n_estimators = 100  0.944  0.102    118
+CPF - df alpha = 0.01, no blin - max_depth = 6 - max_node_features = 1.0 - n_estimators = 100  0.944  0.109    118
+CPF - df no blin - max_depth = 6 - max_node_features = 0.7 - n_estimators = 100                0.942  0.114    118
+RF - max_depth = 20 - max_features = 0.7 - n_estimators = 100                                  0.908  0.115    118
+RF - max_depth = 20 - max_features = 1.0 - n_estimators = 100                                  0.900  0.118    118
+RF - max_depth = 6 - max_features = 0.7 - n_estimators = 100                                   0.899  0.102    118
+RF - max_depth = 6 - max_features = 1.0 - n_estimators = 100                                   0.894  0.095    118
+XGB - max_depth = 6 - max_features = 0.7 - n_estimators = 100                                  0.886  0.164    118
+XGB - max_depth = 6 - max_features = 1.0 - n_estimators = 100                                  0.880  0.159    118
+XGB - max_depth = 20 - max_features = 0.7 - n_estimators = 100                                 0.872  0.155    118
+XGB - max_depth = 20 - max_features = 1.0 - n_estimators = 100                                 0.846  0.174    118
+[saved report_tables/R13b_regression_configs.csv]
+
+(c) Ensemble size: see *_raffle_tree_curve.png (R8). No numeric table: the curve was computed in make_figures.py.
+
+====================================================================================================
+R14: Comparison with the state of the art
+====================================================================================================
+(a) Regression: see R1 (ours vs RaFFLE paper Table 2, p.14).
+
+(b) Classification, RaFFLE rank among the 5 non-trivial models (CV means):
+                  RaFFLE rank by roc_auc (1=best of 5)  RaFFLE rank by f1_positive (1=best of 5)  RaFFLE rank by accuracy (1=best of 5)
+dataset                                                                                                                                
+banknote                                             3                                         1                                      1
+breast_cancer                                        2                                         2                                      2
+ionosphere                                           2                                         2                                      2
+pima                                                 1                                         2                                      3
+spambase                                             2                                         2                                      2
+synthetic_linear                                     1                                         1                                      1
+synthetic_moons                                      1                                         1                                      1
+[saved report_tables/R14_raffle_ranks.csv]
+
+(c) Published classification results: take them from the cited papers yourself; this script does not invent literature numbers.
+
+====================================================================================================
+R15: Dataset table: rows, features, class counts (from the run logs)
+====================================================================================================
+  Dataset: breast_cancer | Rows: 569 | Features: 30 | Positive: 212 | Negative: 357
+  Dataset: ionosphere | Rows: 351 | Features: 34 | Positive: 225 | Negative: 126
+  Dataset: pima | Rows: 768 | Features: 8 | Positive: 268 | Negative: 500
+  Dataset: synthetic_linear | Rows: 600 | Features: 6 | Positive: 292 | Negative: 308
+  Dataset: synthetic_moons | Rows: 600 | Features: 2 | Positive: 300 | Negative: 300
+  Dataset: banknote | Rows: 1372 | Features: 4 | Positive: 610 | Negative: 762
+  rows (4601, 57) spam fraction 0.394
+
+Conformal partition sizes (50/15/15/20), seed 42:
+  split_indices_banknote_seed42.csv {'train': 685, 'test': 275, 'validation': 206, 'calibration': 206}
+  split_indices_breast_cancer_seed42.csv {'train': 284, 'test': 114, 'calibration': 86, 'validation': 85}
+  split_indices_pima_seed42.csv {'train': 383, 'test': 154, 'calibration': 116, 'validation': 115}
+
+====================================================================================================
+R16: Technology stack and hardware
+====================================================================================================
+OS: Windows-10-10.0.26100-SP0 | Python: 3.10.11
+CPU: AMD64 Family 23 Model 160 Stepping 0, AuthenticAMD
+RAM (GB): 16.4 | logical CPUs: 8
+  joblib==1.6.0
+  llvmlite==0.38.1
+  matplotlib==3.5.3
+  networkx==3.4.2
+  numba==0.55.1
+  numpy==1.21.6
+  pandas==1.4.1
+  pmlb==1.0.1.post3
+  scikit-learn==1.0.2
+  scipy==1.7.3
+  ucimlrepo==0.0.7
+  xgboost==2.1.4
+C++ build (not in pip): MSVC 14.44 (VS Build Tools 2022), CMake, vcpkg Armadillo + OpenBLAS, carma, pybind11
+
+====================================================================================================
+R17: Timeline evidence (git commits + file dates)
+====================================================================================================
+2026-11-14 | Agent host session 6e5d96a1-636d-492f-925e-478b13532250 - turn 2
+2026-11-14 | Agent host session 6e5d96a1-636d-492f-925e-478b13532250 - turn 2 start
+2026-11-14 | Agent host session 6e5d96a1-636d-492f-925e-478b13532250 - turn 1
+2026-11-14 | Agent host session 6e5d96a1-636d-492f-925e-478b13532250 - turn 1 start
+2026-11-14 | Agent host session 6e5d96a1-636d-492f-925e-478b13532250 - baseline checkpoint
+2026-11-14 | Remove Step 7 human-study materials; keep verified explanations
+2026-11-14 | Step 7: document explanation card design decisions
+2026-11-14 | Step 7: comparable explanation cards and participant booklets
+2026-11-14 | Step 7: faithful explanations and frozen study cases
+2026-11-14 | Step 7: faithful local explanations and interpretability study materials
+2026-11-14 | Update design notes: convergence rule, synthetic seed, positive classes
+2026-11-14 | Add conformal balance and pipeline tests
+2026-11-14 | Fix .gitignore rules
+2026-11-14 | Ignore Step 6 conformal outputs
+2026-11-14 | Add conformal balance experiment and per-class summary
+2026-11-13 | Agent host session b88e1967-26cd-46cc-8ed9-fc721a1e8bd3 - turn 5
+2026-11-13 | Agent host session b88e1967-26cd-46cc-8ed9-fc721a1e8bd3 - turn 5 start
+2026-11-13 | Agent host session b88e1967-26cd-46cc-8ed9-fc721a1e8bd3 - turn 4
+2026-11-13 | Agent host session b88e1967-26cd-46cc-8ed9-fc721a1e8bd3 - turn 4 start
+2026-11-13 | Agent host session b88e1967-26cd-46cc-8ed9-fc721a1e8bd3 - turn 3
+2026-11-13 | Agent host session b88e1967-26cd-46cc-8ed9-fc721a1e8bd3 - turn 3 start
+2026-11-13 | Agent host session b88e1967-26cd-46cc-8ed9-fc721a1e8bd3 - turn 2
+2026-11-13 | Agent host session b88e1967-26cd-46cc-8ed9-fc721a1e8bd3 - turn 2 start
+2026-11-13 | Agent host session b88e1967-26cd-46cc-8ed9-fc721a1e8bd3 - turn 1
+2026-11-13 | Agent host session b88e1967-26cd-46cc-8ed9-fc721a1e8bd3 - turn 1 start
+2026-11-13 | Agent host session b88e1967-26cd-46cc-8ed9-fc721a1e8bd3 - baseline checkpoint
+2026-11-13 | Agent host session caca6e59-4816-43dd-bf49-202e341ac537 - turn 4
+2026-11-13 | Agent host session caca6e59-4816-43dd-bf49-202e341ac537 - turn 4 start
+2026-11-13 | Agent host session caca6e59-4816-43dd-bf49-202e341ac537 - turn 3
+2026-11-13 | Agent host session caca6e59-4816-43dd-bf49-202e341ac537 - turn 3 start
+2026-11-13 | Agent host session caca6e59-4816-43dd-bf49-202e341ac537 - turn 2
+2026-11-13 | Agent host session caca6e59-4816-43dd-bf49-202e341ac537 - turn 2 start
+2026-11-12 | Agent host session caca6e59-4816-43dd-bf49-202e341ac537 - turn 1
+2026-11-12 | Agent host session caca6e59-4816-43dd-bf49-202e341ac537 - turn 1 start
+2026-11-12 | Agent host session caca6e59-4816-43dd-bf49-202e341ac537 - baseline checkpoint
+2026-11-12 | Complete classification experiments and figures
+2026-11-11 | Add single-seed Spambase supplementary run
+2026-11-11 | Add classification comparison runner
+2026-11-11 | Discard non-converged logistic candidates; add comparison runner
+2026-11-11 | Add PILOT-inspired binary classification prototype
+2025-08-01 | explicitly specify C++ version in makevars
+2025-07-31 | Specify system and R requirements.
+2025-04-03 | Merge pull request #3 from STAN-UAntwerp/raffle-paper-clean
+2025-04-03 | Update README.md
+2025-03-14 | Some cosmetic works on the docs&vignette. Some adjustments to NAMESAPCE and dependencies.
+2025-03-13 | plotting for Raffle
+2025-03-13 | Merge branch 'pilot-in-R' of https://github.com/STAN-UAntwerp/PILOT into pilot-in-R
+2025-03-13 | Plotting for raffle.
+2025-03-12 | Update README.md
+2025-03-12 | Update README.md
+2025-03-12 | Update README.md
+2025-03-12 | Merge branch 'pilot-in-R' of https://github.com/STAN-UAntwerp/PILOT into pilot-in-R
+2025-03-12 | Improved docs, added vignette, improved plotting function of pilot
+2025-02-19 | Update README.md
+2025-02-19 | first raffle version + preliminary pilot plotting
+2025-02-17 | add y truncation
+2025-02-17 | update linear convergence experiment
+2025-02-13 | update linear convergence experiment plot
+2025-02-13 | clean up + add example script
+2025-01-23 | paperplot: impact of power transform
+2025-01-22 | final v2 results
+2025-01-22 | more v2 results + fix infinite values
+2025-01-20 | continued power transform experiment + fix nan
+2025-01-17 | prelim results after fix
+2025-01-17 | fix: label encoded dataframe power transform
+2025-01-17 | progress on power transform experiment
+2025-01-16 | Merge branch 'pilot-forest-benchmark-c++' of github.com:STAN-UAntwerp/PILOT into pilot-forest-benchmark-c++
+2025-01-16 | power transform experiments
+2025-01-13 | lin vs nonlin boxplot
+2025-01-13 | feat: script for paper plots
+2025-01-13 | re-add CMakeLists and add potential error solving to readme for C++-compilation
+2024-12-17 | First commit: PILOT in R
+2024-12-17 | Delete example.py
+2024-12-17 | Delete requirements.txt
+2024-12-17 | Delete pilot directory
+2024-12-17 | Update README.md
+2024-12-13 | fix: linear models alpha
+2024-12-13 | ridge and lasso with 100 alpha values
+2024-12-12 | add lasso and ridge to benchmark
+2024-11-28 | benchmark v11: fix RF config
+2024-11-18 | Merge branch 'pilot-forest-benchmark-c++' of github.com:STAN-UAntwerp/PILOT into pilot-forest-benchmark-c++
+2024-11-18 | add approx splitting
+2024-11-18 | benchmark v10
+2024-11-15 | Merge branch 'pilot-forest-benchmark-c++' of github.com:STAN-UAntwerp/PILOT into pilot-forest-benchmark-c++
+2024-11-15 | add approx parameter
+2024-11-15 | benchmark v9: all datasets sub 1e5 observation with HP on max_feat and alpha
+2024-11-14 | benchmark on pmlb data + linear simulation
+2024-11-13 |  best tree experiment
+2024-11-13 | n tree experiment
+2024-11-13 | lasso ensemble experiment
+2024-11-11 | benchmark v4 and v5
+2024-11-07 | completed benchmark v3
+2024-11-05 | fix: memory leak
+2024-11-05 | Merge branch 'pilot-forest-benchmark-c++' of github.com:STAN-UAntwerp/PILOT into pilot-forest-benchmark-c++
+2024-11-05 | benchmark v3 on 381
+2024-11-05 | benchmark v3 continued
+2024-11-05 | hp tuning experiments
+2024-10-30 | forest C++ pilot experiments
+2024-10-23 | minor adaptation to result analysis functionalities
+2024-10-23 | consolidate output
+2024-10-23 | Merge branch 'pilot-forest-benchmark' of github.com:STAN-UAntwerp/PILOT into pilot-forest-benchmark
+2024-10-23 | fix parallelisation
+2024-10-23 | sync results
+2024-10-23 | improve cli usage
+2024-10-23 | benchmark: add config to ignore columns
+2024-10-22 | pre-download data
+2024-10-21 | script to produce output table
+2024-10-18 | fix: processed ids
+2024-10-18 | Merge branch 'pilot-forest-benchmark' of github.com:STAN-UAntwerp/PILOT into pilot-forest-benchmark
+2024-10-18 | fix: remove date features + better default settings
+2024-10-17 | Merge branch 'pilot-forest-benchmark' of github.com:STAN-UAntwerp/PILOT into pilot-forest-benchmark
+2024-10-17 | fix: requirements
+2024-10-17 | fix: target NaN removal
+2024-10-16 | benchmark script
+2024-09-18 | feat: pilot forest updates
+2024-09-18 | add gitignore
+2024-09-09 | Update README.md
+2024-09-09 | Create README.md
+2024-09-08 | initial commit
+
+  2026-11-12 04:45  bc.log
+  2026-11-10 06:28  full_run.log
+  2026-11-12 02:40  ion_pima.log
+  2026-11-10 19:19  reduced_run.log
+  2026-11-12 03:21  rest.log
+  2026-11-11 21:21  spambase.log
+  2026-11-11 22:50  spambase_52.log
+  2026-11-11 23:07  spambase_62.log
+  2026-11-10 21:25  step4_concrete.log
+  2026-11-10 21:23  step4_diabetes.log
+  2026-11-10 21:20  step4_energy.log
+  2026-11-10 21:26  step4_power_plant.log
+  2026-11-10 21:41  step4_results_concrete_30trees_depth8.csv
+  2026-11-10 21:23  step4_results_diabetes_30trees_depth8.csv
+  2026-11-10 21:20  step4_results_energy_30trees_depth8.csv
+  2026-11-10 21:42  step4_results_power_plant_30trees_depth8.csv
+  2026-11-10 19:19  Output\reduced_run\results.csv
+  2026-11-12 03:20  experiments\classification\results\banknote_cv.csv
+  2026-11-12 04:45  experiments\classification\results\breast_cancer_cv.csv
+  2026-11-12 02:05  experiments\classification\results\ionosphere_cv.csv
+  2026-11-12 02:40  experiments\classification\results\pima_cv.csv
+  2026-11-15 03:03  experiments\classification\results\spambase_cv.csv
+  2026-11-12 01:02  experiments\classification\results\synthetic_linear_cv.csv
+  2026-11-12 01:20  experiments\classification\results\synthetic_moons_cv.csv
+  2026-11-13 00:43  experiments\classification\outputs\summary_banknote_seed42.csv
+  2026-11-13 00:50  experiments\classification\outputs\summary_banknote_seed52.csv
+  2026-11-13 00:57  experiments\classification\outputs\summary_banknote_seed62.csv
+  2026-11-13 00:36  experiments\classification\outputs\summary_breast_cancer_seed42.csv
+  2026-11-13 01:16  experiments\classification\outputs\summary_breast_cancer_seed52.csv
+  2026-11-13 01:30  experiments\classification\outputs\summary_breast_cancer_seed62.csv
+  2026-11-13 00:47  experiments\classification\outputs\summary_pima_seed42.csv
+  2026-11-13 00:50  experiments\classification\outputs\summary_pima_seed52.csv
+  2026-11-13 00:53  experiments\classification\outputs\summary_pima_seed62.csv
+
+====================================================================================================
+R18: Unit tests
+====================================================================================================
+48 passed, 21 subtests passed in 21.90s
+  test_balance_conformal.py: 3 test functions
+  test_classification.py: 20 test functions
+  test_conformal.py: 12 test functions
+  test_conformal_pipeline.py: 6 test functions
+  test_explanations.py: 7 test functions

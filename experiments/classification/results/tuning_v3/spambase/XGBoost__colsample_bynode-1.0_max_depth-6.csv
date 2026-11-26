@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,colsample_bynode,max_depth
+spambase,XGBoost,colsample_bynode-1.0_max_depth-6,1,1.3462092999980086,3.451068700000178,1.0,6
+spambase,XGBoost,colsample_bynode-1.0_max_depth-6,2,1.40302349999547,3.5155812000011792,1.0,6
+spambase,XGBoost,colsample_bynode-1.0_max_depth-6,3,1.3520566999941366,3.448533300004783,1.0,6
+spambase,XGBoost,colsample_bynode-1.0_max_depth-6,4,1.4741641000000527,3.589365599997109,1.0,6
+spambase,XGBoost,colsample_bynode-1.0_max_depth-6,5,1.4133410999929765,3.332197499999893,1.0,6

@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+openml_Bioresponse,LogReg,162,standard,0.1,1875,1125,751,0.7436146505913949,610,0.9974965992807386,515,0.9974965992807386,0.8934753661784287,1.5579227696404794,0.0,0.5579227696404794,407,0.9090909090909091,344,0.875
+openml_Bioresponse,LogReg,162,per_class,0.1,1875,1125,751,0.7436146505913949,610,0.9951145424742066,515,0.9987469097151238,0.8908122503328895,1.5565912117177096,0.0,0.5565912117177098,407,0.8918918918918919,344,0.8895348837209303

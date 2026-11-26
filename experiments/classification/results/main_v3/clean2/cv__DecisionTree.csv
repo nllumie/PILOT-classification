@@ -1,0 +1,6 @@
+dataset,model,fold,accuracy,precision,recall,f1_positive,macro_f1,roc_auc,log_loss,fit_seconds,nonconverged_candidates
+clean2,DecisionTree,1,1.0,1.0,1.0,1.0,1.0,1.0,9.992007221626413e-16,0.19025580000015907,0
+clean2,DecisionTree,2,1.0,1.0,1.0,1.0,1.0,1.0,9.992007221626413e-16,0.18138590001035482,0
+clean2,DecisionTree,3,1.0,1.0,1.0,1.0,1.0,1.0,9.992007221626413e-16,0.18339400000695605,0
+clean2,DecisionTree,4,1.0,1.0,1.0,1.0,1.0,1.0,9.992007221626413e-16,0.17533329999423586,0
+clean2,DecisionTree,5,1.0,1.0,1.0,1.0,1.0,1.0,9.992007221626413e-16,0.179396599996835,0

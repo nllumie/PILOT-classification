@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+irish,max_features-0.7_max_depth-20_leaf-10,1,0.12244869399989966,10,0.7,20
+irish,max_features-0.7_max_depth-20_leaf-10,2,0.10175624800001515,10,0.7,20
+irish,max_features-0.7_max_depth-20_leaf-10,3,0.10002999700009241,10,0.7,20
+irish,max_features-0.7_max_depth-20_leaf-10,4,0.11558556499994666,10,0.7,20
+irish,max_features-0.7_max_depth-20_leaf-10,5,0.1063663859999906,10,0.7,20

@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,max_features,max_depth
+openml_ozone_level_8hr,RandomForest,max_features-sqrt_max_depth-None,1,0.6170983000047272,0.0008952999924076721,sqrt,
+openml_ozone_level_8hr,RandomForest,max_features-sqrt_max_depth-None,2,0.5790961000020616,0.0009595000010449439,sqrt,
+openml_ozone_level_8hr,RandomForest,max_features-sqrt_max_depth-None,3,0.6961684999987483,0.0009392999927513301,sqrt,
+openml_ozone_level_8hr,RandomForest,max_features-sqrt_max_depth-None,4,0.6024220999970566,0.0010089999996125698,sqrt,
+openml_ozone_level_8hr,RandomForest,max_features-sqrt_max_depth-None,5,0.6549506000010297,0.0009635999886086211,sqrt,

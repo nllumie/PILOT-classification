@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+openml_kc1,RaFFLE_FP,132,standard,0.1,1054,633,422,0.7994397759103642,535,0.720845913694862,98,0.720845913694862,0.8981042654028436,1.1208530805687205,0.0,0.12085308056872038,357,1.0,65,0.3384615384615385
+openml_kc1,RaFFLE_FP,132,per_class,0.1,1054,633,422,0.7994397759103642,535,0.26696007640658936,98,0.9154423547215116,0.9218009478672986,1.4360189573459716,0.0,0.43601895734597157,357,0.9131652661064426,65,0.9692307692307692

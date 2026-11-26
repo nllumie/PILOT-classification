@@ -1,0 +1,4 @@
+dataset,model,seed,accuracy,precision,recall,f1_positive,macro_f1,roc_auc,log_loss,fit_seconds,nonconverged_candidates
+openml_dresses_sales,Majority,42,0.58,0.0,0.0,0.0,0.36708860759493667,0.5,14.506286085862486,0.004987499996786937,0
+openml_dresses_sales,Majority,52,0.58,0.0,0.0,0.0,0.36708860759493667,0.5,14.506286085862486,0.006531299994094297,0
+openml_dresses_sales,Majority,62,0.58,0.0,0.0,0.0,0.36708860759493667,0.5,14.506286085862484,0.004723099991679192,0

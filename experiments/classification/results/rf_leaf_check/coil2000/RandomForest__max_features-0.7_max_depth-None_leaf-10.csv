@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+coil2000,max_features-0.7_max_depth-None_leaf-10,1,10.196875685000009,10,0.7,
+coil2000,max_features-0.7_max_depth-None_leaf-10,2,9.992750526000009,10,0.7,
+coil2000,max_features-0.7_max_depth-None_leaf-10,3,10.702524626000013,10,0.7,
+coil2000,max_features-0.7_max_depth-None_leaf-10,4,10.02648739,10,0.7,
+coil2000,max_features-0.7_max_depth-None_leaf-10,5,9.291113983000002,10,0.7,

@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,n_rounds,inner_rounds,feature_fraction_bynode,num_leaves,learning_rate,min_child_samples
+main_breast_cancer_wdbc,LightGBM,feature_fraction_bynode-1.0_num_leaves-31_learning_rate-0.03_min_child_samples-5,1,0.1708872999952291,0.5794071000054828,104,123 109 81,1.0,31,0.03,5
+main_breast_cancer_wdbc,LightGBM,feature_fraction_bynode-1.0_num_leaves-31_learning_rate-0.03_min_child_samples-5,2,0.2828743999998551,0.8979489999983343,174,225 115 181,1.0,31,0.03,5
+main_breast_cancer_wdbc,LightGBM,feature_fraction_bynode-1.0_num_leaves-31_learning_rate-0.03_min_child_samples-5,3,0.2472946999987471,0.7747640000015963,160,106 160 213,1.0,31,0.03,5
+main_breast_cancer_wdbc,LightGBM,feature_fraction_bynode-1.0_num_leaves-31_learning_rate-0.03_min_child_samples-5,4,0.2294800000017858,0.7513565000044764,148,133 198 114,1.0,31,0.03,5
+main_breast_cancer_wdbc,LightGBM,feature_fraction_bynode-1.0_num_leaves-31_learning_rate-0.03_min_child_samples-5,5,0.18325190000177827,0.6274449000047753,120,177 83 100,1.0,31,0.03,5

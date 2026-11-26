@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+openml_qsar_biodeg,RaFFLE_FP,152,standard,0.1,527,317,211,0.9138832997987928,210,0.6214290450756992,107,0.6214290450756992,0.9052132701421801,1.0758293838862558,0.0,0.07582938388625593,140,0.9857142857142858,71,0.7464788732394366
+openml_qsar_biodeg,RaFFLE_FP,152,per_class,0.1,527,317,211,0.9138832997987928,210,0.4237148929650616,107,0.7359672961180748,0.9146919431279621,1.099526066350711,0.0,0.0995260663507109,140,0.9571428571428572,71,0.8309859154929577

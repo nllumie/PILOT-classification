@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+main_pima,max_features-1.0_max_depth-None_leaf-10,1,0.20023522799999682,10,1.0,
+main_pima,max_features-1.0_max_depth-None_leaf-10,2,0.18349777999992511,10,1.0,
+main_pima,max_features-1.0_max_depth-None_leaf-10,3,0.1876440940000066,10,1.0,
+main_pima,max_features-1.0_max_depth-None_leaf-10,4,0.18786849200000688,10,1.0,
+main_pima,max_features-1.0_max_depth-None_leaf-10,5,0.173967409999932,10,1.0,

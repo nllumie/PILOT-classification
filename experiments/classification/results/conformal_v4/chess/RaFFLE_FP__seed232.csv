@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+chess,RaFFLE_FP,232,standard,0.1,1597,959,640,0.9942908301044969,501,0.18666618390055323,458,0.18666618390055323,0.8765625,0.8859375,0.1140625,0.0,334,0.8832335329341318,306,0.869281045751634
+chess,RaFFLE_FP,232,per_class,0.1,1597,959,640,0.9942908301044969,501,0.16183717652439666,458,0.24256476380372038,0.878125,0.8921875,0.1078125,0.0,334,0.8592814371257484,306,0.8986928104575164

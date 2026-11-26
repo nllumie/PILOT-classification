@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+main_breast_cancer_wdbc,RaFFLE_FP,212,standard,0.1,284,171,114,0.9973544973544974,107,0.2616490307153029,64,0.2616490307153029,0.9210526315789473,0.9298245614035088,0.07017543859649122,0.0,72,0.9305555555555556,42,0.9047619047619048
+main_breast_cancer_wdbc,RaFFLE_FP,212,per_class,0.1,284,171,114,0.9973544973544974,107,0.21141298948054899,64,0.538643935034718,0.9385964912280702,0.956140350877193,0.043859649122807015,0.0,72,0.9305555555555556,42,0.9523809523809523

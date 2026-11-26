@@ -1,0 +1,6 @@
+dataset,variant,fold,setting,tuning_source,fit_seconds,nodes_con,nodes_lin,nodes_pcon,nodes_plogit,nodes_terminal
+irish,noforced,1,alpha-0.01_node_frac-1.0,tuning_v4,0.36076001499986887,0,405,0,0,100
+irish,noforced,2,alpha-0.01_node_frac-1.0,tuning_v4,0.388043875999756,0,402,0,0,100
+irish,noforced,3,alpha-0.01_node_frac-1.0,tuning_v4,0.3865116440001657,0,403,0,0,100
+irish,noforced,4,alpha-0.01_node_frac-1.0,tuning_v4,0.3939479210002901,0,403,0,0,100
+irish,noforced,5,alpha-0.01_node_frac-1.0,tuning_v4,0.39282668700070644,0,403,0,0,100

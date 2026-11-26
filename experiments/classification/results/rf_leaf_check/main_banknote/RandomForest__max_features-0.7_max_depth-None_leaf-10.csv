@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+main_banknote,max_features-0.7_max_depth-None_leaf-10,1,0.1613732370000207,10,0.7,
+main_banknote,max_features-0.7_max_depth-None_leaf-10,2,0.17469974300001923,10,0.7,
+main_banknote,max_features-0.7_max_depth-None_leaf-10,3,0.16640187899997727,10,0.7,
+main_banknote,max_features-0.7_max_depth-None_leaf-10,4,0.1834052269999802,10,0.7,
+main_banknote,max_features-0.7_max_depth-None_leaf-10,5,0.18975037799998518,10,0.7,

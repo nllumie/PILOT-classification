@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+openml_Internet_Advertisements,max_features-1.0_max_depth-None_leaf-20,1,7.880744748999859,20,1.0,
+openml_Internet_Advertisements,max_features-1.0_max_depth-None_leaf-20,2,7.912267409000151,20,1.0,
+openml_Internet_Advertisements,max_features-1.0_max_depth-None_leaf-20,3,7.454311144999792,20,1.0,
+openml_Internet_Advertisements,max_features-1.0_max_depth-None_leaf-20,4,7.974020535999898,20,1.0,
+openml_Internet_Advertisements,max_features-1.0_max_depth-None_leaf-20,5,7.893800505999934,20,1.0,

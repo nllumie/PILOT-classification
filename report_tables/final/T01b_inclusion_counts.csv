@@ -1,0 +1,7 @@
+source,candidates,real,"real, >=500 rows",and >=134 minority rows
+OpenML (Pima),1,1,1,1
+OpenML-CC18,19,19,19,16
+PMLB,64,43,13,12
+UCI,1,1,1,1
+scikit-learn,1,1,1,1
+total,86,65,35,31

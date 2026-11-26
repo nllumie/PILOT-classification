@@ -1,0 +1,6 @@
+dataset,variant,fold,setting,tuning_source,fit_seconds,nodes_con,nodes_lin,nodes_pcon,nodes_plogit,nodes_terminal
+openml_Internet_Advertisements,noforced,1,alpha-0.01_node_frac-1.0,tuning_v3,133.35635948399977,47,1951,397,852,1302
+openml_Internet_Advertisements,noforced,2,alpha-0.01_node_frac-0.7,tuning_v3,114.84425301300053,30,2262,322,840,1232
+openml_Internet_Advertisements,noforced,3,alpha-0.01_node_frac-1.0,tuning_v3,139.15962989400032,39,2094,438,826,1325
+openml_Internet_Advertisements,noforced,4,alpha-0.01_node_frac-0.7,tuning_v3,117.1299243530002,63,2294,408,903,1348
+openml_Internet_Advertisements,noforced,5,alpha-0.01_node_frac-0.7,tuning_v3,112.3663532999999,32,2209,381,829,1278

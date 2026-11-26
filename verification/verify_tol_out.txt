@@ -1,0 +1,55 @@
+CV: 31 datasets, folds per (dataset, model): [5]
+
+=== T03 max |recomputed - committed| per column (committed rounded to 4 dp):
+accuracy             0.000042
+precision            0.000046
+recall               0.000045
+f1                   0.000045
+roc_auc              0.000038
+mcc                  0.000043
+balanced_accuracy    0.000047
+pr_auc               0.000047
+log_loss             0.000047
+                      committed                                   recomputed                                  
+                       accuracy precision  recall      f1 roc_auc   accuracy precision  recall      f1 roc_auc
+model                                                                                                         
+RaFFLE-FP                0.8845    0.7181  0.8139  0.7513  0.8986     0.8845    0.7181  0.8139  0.7513  0.8986
+Random Forest            0.8905    0.7247  0.8198  0.7565  0.9021     0.8905    0.7247  0.8198  0.7565  0.9021
+XGBoost                  0.8936    0.7280  0.8332  0.7642  0.8971     0.8936    0.7280  0.8332  0.7642  0.8971
+LogReg                   0.8592    0.6366  0.7897  0.6913  0.8646     0.8592    0.6366  0.7897  0.6913  0.8646
+RaFFLE (tuned)           0.8887    0.7261  0.8186  0.7597  0.9032     0.8887    0.7261  0.8186  0.7597  0.9032
+Random Forest (tuned)    0.8920    0.7281  0.8217  0.7584  0.9015     0.8920    0.7281  0.8217  0.7584  0.9015
+XGBoost (tuned)          0.8948    0.7298  0.8295  0.7641  0.8978     0.8948    0.7298  0.8295  0.7641  0.8978
+LogReg (tuned)           0.8617    0.6386  0.7960  0.6944  0.8688     0.8617    0.6386  0.7960  0.6944  0.8688
+
+=== T04_main_cv_stats_tuned.csv [tuned]: 27 rows matched of 27 committed; W/T/L identical: True; max |diff| rank_focus 2.22e-16, rank_other 4.44e-16, holm_p 9.71e-17, friedman_p 8.21e-17
+
+=== T05_main_cv_stats_default.csv [default]: 27 rows matched of 27 committed; W/T/L identical: True; max |diff| rank_focus 0.00e+00, rank_other 4.44e-16, holm_p 9.89e-17, friedman_p 9.76e-17
+
+Hold-out seeds per file: [(42, 52, 62)] | _thr seeds: [(42, 52, 62)]
+
+=== T10 max |recomputed - committed| per column:
+accuracy           0.000049
+precision          0.000033
+recall             0.000017
+f1_positive        0.000043
+roc_auc            0.000049
+log_loss           0.000037
+f1_at_threshold    0.000034
+              committed                                                                recomputed                                                               
+               accuracy precision  recall f1_positive roc_auc log_loss f1_at_threshold   accuracy precision  recall f1_positive roc_auc log_loss f1_at_threshold
+model                                                                                                                                                           
+RaFFLE-FP        0.8830    0.7799  0.6269      0.6737  0.8958   0.2529          0.7466     0.8830    0.7799  0.6269      0.6737  0.8958   0.2529          0.7466
+Random Forest    0.8875    0.7976  0.6114      0.6670  0.8982   0.2684          0.7552     0.8875    0.7976  0.6114      0.6670  0.8982   0.2684          0.7552
+XGBoost          0.8921    0.7767  0.7012      0.7300  0.8957   0.2919          0.7641     0.8921    0.7767  0.7012      0.7300  0.8957   0.2919          0.7641
+LogReg           0.8562    0.7187  0.5572      0.6001  0.8618   0.3604          0.6856     0.8562    0.7187  0.5572      0.6001  0.8618   0.3604          0.6856
+
+=== T11_holdout_stats.csv [hold-out]: 21 rows matched of 21 committed; W/T/L identical: True; max |diff| rank_focus 2.22e-16, rank_other 4.44e-16, holm_p 4.78e-08, friedman_p 8.83e-17
+
+Benchmark rows per model: {'LogReg': 1290, 'RaFFLE (first)': 1290, 'RaFFLE-F': 1290, 'RaFFLE-FP': 1290, 'Random Forest': 1290, 'XGBoost': 1290} | datasets: 86
+real datasets: 65 | artificial: 21
+
+=== T12_benchmark_stats.csv [all 86]: 15 rows matched of 15 committed; W/T/L identical: True; max |diff| rank_focus 0.00e+00, rank_other 4.44e-16, holm_p 3.39e-09, friedman_p 6.62e-24
+
+=== T12_benchmark_stats.csv [65 real]: 15 rows matched of 15 committed; W/T/L identical: True; max |diff| rank_focus 4.44e-16, rank_other 4.44e-16, holm_p 2.12e-07, friedman_p 6.31e-30
+exit 0

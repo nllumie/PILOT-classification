@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+openml_qsar_biodeg,RandomForest,162,standard,0.1,527,317,211,0.928672032193159,210,0.5369097624810542,107,0.5369097624810542,0.8862559241706162,1.0236966824644549,0.0,0.023696682464454975,140,0.9642857142857143,71,0.7323943661971831
+openml_qsar_biodeg,RandomForest,162,per_class,0.1,527,317,211,0.928672032193159,210,0.4055454036704038,107,0.6674622044622043,0.8815165876777251,1.042654028436019,0.0,0.04265402843601896,140,0.8928571428571429,71,0.8591549295774648

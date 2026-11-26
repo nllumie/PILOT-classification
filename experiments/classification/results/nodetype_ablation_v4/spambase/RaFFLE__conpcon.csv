@@ -1,0 +1,6 @@
+dataset,variant,fold,setting,tuning_source,fit_seconds,nodes_con,nodes_lin,nodes_pcon,nodes_plogit,nodes_terminal
+spambase,conpcon,1,alpha-0.01_node_frac-0.7,tuning_v3,6.879167858999608,73,0,8207,0,8234
+spambase,conpcon,2,alpha-0.01_node_frac-1.0,tuning_v3,8.538485249999212,76,0,7933,0,7957
+spambase,conpcon,3,alpha-0.01_node_frac-0.7,tuning_v3,6.282776453000224,71,0,8199,0,8228
+spambase,conpcon,4,alpha-0.01_node_frac-0.7,tuning_v3,6.546611619000032,95,0,8203,0,8208
+spambase,conpcon,5,alpha-0.01_node_frac-1.0,tuning_v3,8.504530942000201,69,0,7876,0,7907

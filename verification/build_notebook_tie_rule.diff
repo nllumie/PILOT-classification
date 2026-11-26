@@ -1,0 +1,271 @@
+--- /tmp/claude-0/-home-claude/22c71811-a83c-5354-ab0f-c073daecb8ff/scratchpad/build_notebook.before_tie.py	2026-11-18 23:26:40.176975429 +0500
++++ tools/build_notebook.py	2026-11-18 23:27:22.880105828 +0500
+@@ -134,11 +134,66 @@
+     display(Image(filename=str(path), width=760))
+ 
+ 
++# Tie rule used by every comparison in this notebook. Two per-dataset scores are tied when
++# they differ by at most TIE_TOL. Per-dataset scores are means over folds (and seeds), so the
++# same predictions can give values that differ in the last bits depending on summation order;
++# an exact == test then counts a tie on one machine and a win on another. 1e-12 is far above
++# that rounding noise (~1e-16); the smallest non-zero difference is printed in section 7.3.
++TIE_TOL = 1e-12
++
++
++def snap_ties(d):
++    # Differences within TIE_TOL are set to exactly 0 (a tie).
++    d = np.asarray(d, dtype=float).copy()
++    d[np.abs(d) <= TIE_TOL] = 0.0
++    return d
++
++
++def snap_rows(wide):
++    # Within each dataset (row), give scores that are within TIE_TOL of each other the same
++    # value, so ranks, the Friedman test, W/T/L and Wilcoxon all see the same ties.
++    vals = wide.to_numpy(dtype=float).copy()
++    for row in vals:
++        order = np.argsort(row, kind="stable")
++        for a, b in zip(order[:-1], order[1:]):
++            if row[b] - row[a] <= TIE_TOL:
++                row[b] = row[a]
++    return pd.DataFrame(vals, index=wide.index, columns=wide.columns)
++
++
++def wtl(d):
++    # Wins / ties / losses of the focus model, d = focus minus other (higher is better).
++    d = snap_ties(d)
++    return f"{(d > 0).sum()}/{(d == 0).sum()}/{(d < 0).sum()}"
++
++
++def tie_gaps(per, models, metrics):
++    # Evidence for TIE_TOL: the largest per-dataset difference treated as a tie and the
++    # smallest one treated as a real difference, over all model pairs and metrics.
++    gaps = []
++    for metric in metrics:
++        w = per[metric].unstack()[models].dropna().to_numpy(dtype=float)
++        for i in range(w.shape[1]):
++            for j in range(i + 1, w.shape[1]):
++                gaps.append(np.abs(w[:, i] - w[:, j]))
++    g = np.concatenate(gaps)
++    tied, real = g[(g > 0) & (g <= TIE_TOL)], g[g > TIE_TOL]
++    return {"nonzero_diffs_treated_as_ties": int(tied.size),
++            "largest_tied_diff": float(tied.max()) if tied.size else 0.0,
++            "smallest_real_diff": float(real.min())}
++
++
++def mean_ranks(vals, columns):
++    # Mean rank over rows (1 = best) of an array where higher is better; ties share ranks.
++    return pd.Series(np.apply_along_axis(lambda r: rankdata(-r), 1, vals).mean(0), index=columns)
++
++
+ def signed_rank_p(d):
+     # Two-sided Wilcoxon signed-rank p-value with the normal approximation (recommended by
+     # Demsar 2006 for N > 25 datasets). Set explicitly because SciPy's default switches
+     # between exact and approximate p-values at different N in different versions.
+-    d = np.asarray(d, dtype=float)
++    # Ties (|d| <= TIE_TOL) are zero differences; SciPy's default zero_method drops them.
++    d = snap_ties(d)
+     if not np.count_nonzero(d):
+         return 1.0
+     try:
+@@ -379,6 +434,7 @@
+ 
+ 
+ fig, axes = plt.subplots(len(DEMO), 2, figsize=(7.2, 2.6 * len(DEMO)))
++curve_rows = []                                       # the plotted values, saved as T17
+ for r, name in enumerate(DEMO):
+     for fam in ("RaFFLE", "RandomForest"):
+         d = demo[(name, fam)]
+@@ -389,6 +445,8 @@
+             loss = [log_loss(yk, np.clip(c, 1e-6, 1 - 1e-6)) for c in cum]
+             acc = [accuracy_score(yk, (c > 0.5).astype(int)) for c in cum]
+             k = np.arange(1, len(cum) + 1)
++            curve_rows += [{"dataset": name, "model": LABEL[fam], "part": part, "n_trees": int(i),
++                            "log_loss": l, "accuracy": a} for i, l, a in zip(k, loss, acc)]
+             axes[r, 0].plot(k, loss, style, color=COLORS[fam], lw=1, label=f"{LABEL[fam]} {part}")
+             axes[r, 1].plot(k, acc, style, color=COLORS[fam], lw=1, label=f"{LABEL[fam]} {part}")
+         # sanity check: averaging all trees reproduces the forest's own probabilities
+@@ -400,6 +458,9 @@
+ fig.suptitle("Training curves: train (dashed) and test (solid) vs ensemble size", fontsize=9)
+ fig.tight_layout()
+ show(fig, FIG / "fig03_training_curves.png")
++training_curves = pd.DataFrame(curve_rows)
++training_curves.to_csv(TAB / "T17_training_curves.csv", index=False)
++display(training_curves[training_curves.n_trees.isin([1, 10, 50, 100])].round(4))
+ """)
+ 
+ md(r"""
+@@ -411,6 +472,7 @@
+ """)
+ 
+ code(r"""
++cm_rows = []                                          # the plotted counts, saved as T18
+ for name in DEMO:
+     fig, axes = plt.subplots(2, len(LIVE_FAMILIES), figsize=(1.8 * len(LIVE_FAMILIES) + 0.4, 3.9))
+     for c, fam in enumerate(LIVE_FAMILIES):
+@@ -419,6 +481,9 @@
+         for r, (t, tag) in enumerate(((0.5, "t = 0.5"), (d["thr"], f"t = {d['thr']:.2f}"))):
+             yhat = (d["p"] > 0.5).astype(int) if t == 0.5 else (d["p"] >= t).astype(int)
+             cm = confusion_matrix(yt, yhat, labels=[0, 1])
++            cm_rows.append({"dataset": name, "model": LABEL[fam],
++                            "threshold_rule": "0.5" if t == 0.5 else "F1-matched (training rows)",
++                            "threshold": t, "TN": cm[0, 0], "FP": cm[0, 1], "FN": cm[1, 0], "TP": cm[1, 1]})
+             ax = axes[r, c]
+             ax.imshow(cm, cmap="Blues")
+             for i in range(2):
+@@ -434,6 +499,9 @@
+     fig.suptitle(f"Confusion matrices, {name}, 20 % test rows", fontsize=9)
+     fig.tight_layout()
+     show(fig, FIG / f"fig04_confusion_{name}.png")
++confusion_demo = pd.DataFrame(cm_rows)
++confusion_demo.to_csv(TAB / "T18_confusion_demo.csv", index=False)
++display(confusion_demo)
+ """)
+ 
+ md(r"""
+@@ -656,6 +724,10 @@
+ Mean ranks over datasets (1 = best), the **Friedman** test across the four models, and
+ two-sided **Wilcoxon signed-rank** tests of RaFFLE against each other model with **Holm**
+ correction (within a metric). W/T/L counts the datasets RaFFLE wins, ties and loses.
++**Tie rule:** two per-dataset scores are tied when they differ by at most $10^{-12}$
++(`TIE_TOL`); tied scores share a rank, count as T, and are zero differences (dropped) in the
++Wilcoxon test. Without this rule, fold means of identical predictions summed in a different
++order could count as a win on one machine and a tie on another.
+ The Nemenyi critical difference for k = 4 models and N = 31 datasets is
+ $CD=q_{0.05}\sqrt{k(k+1)/(6N)}=2.569\sqrt{20/186}=0.84$.
+ """)
+@@ -669,16 +741,16 @@
+     # Mean ranks, Friedman p, and Wilcoxon-Holm of `focus` vs every other model, per metric.
+     out = []
+     for metric in metrics:
+-        wide = per[metric].unstack()[models].dropna()
++        wide = snap_rows(per[metric].unstack()[models].dropna())     # tie rule, see TIE_TOL
+         vals = wide.to_numpy() if HIGHER[metric] else -wide.to_numpy()
+-        ranks = pd.Series(np.apply_along_axis(lambda r: rankdata(-r), 1, vals).mean(0), index=models)
++        ranks = mean_ranks(vals, models)
+         fried = friedmanchisquare(*[wide[m] for m in models]).pvalue
+         others = [m for m in models if m != focus]
+         diffs = [(wide[focus] - wide[m]) * (1 if HIGHER[metric] else -1) for m in others]
+         raw = [signed_rank_p(d) for d in diffs]
+         for m, d, ph in zip(others, diffs, holm(np.array(raw))):
+             out.append({"metric": metric, "vs": m, "rank_focus": ranks[focus], "rank_other": ranks[m],
+-                        "W/T/L": f"{(d > 0).sum()}/{(d == 0).sum()}/{(d < 0).sum()}",
++                        "W/T/L": wtl(d),
+                         "holm_p": ph, "friedman_p": fried})
+     return pd.DataFrame(out)
+ 
+@@ -687,6 +759,8 @@
+                 "balanced_accuracy", "pr_auc"]
+ stats_tuned = compare(per, TUNED_MODELS, "RaFFLE (tuned)", STAT_METRICS)
+ stats_default = compare(per, DEFAULT_MODELS, "RaFFLE-FP", STAT_METRICS)
++print("tie rule check (31 datasets, all models and metrics):",
++      tie_gaps(per, TUNED_MODELS + DEFAULT_MODELS, STAT_METRICS))
+ stats_tuned.to_csv(TAB / "T04_main_cv_stats_tuned.csv", index=False)
+ stats_default.to_csv(TAB / "T05_main_cv_stats_default.csv", index=False)
+ 
+@@ -709,9 +783,9 @@
+ for metric, title in (("roc_auc", "ROC-AUC"), ("log_loss", "Log loss"),
+                       ("balanced_accuracy", "Balanced accuracy (matched threshold)"),
+                       ("mcc", "MCC (matched threshold)")):
+-    wide = per[metric].unstack()[TUNED_MODELS].dropna()
++    wide = snap_rows(per[metric].unstack()[TUNED_MODELS].dropna())
+     vals = wide.to_numpy() if HIGHER[metric] else -wide.to_numpy()
+-    ranks = pd.Series(np.apply_along_axis(lambda r: rankdata(-r), 1, vals).mean(0), index=TUNED_MODELS)
++    ranks = mean_ranks(vals, TUNED_MODELS)
+     n, k = wide.shape
+     cd = Q_05[k] * np.sqrt(k * (k + 1) / (6.0 * n))
+     fig = cd_diagram(ranks, cd, n, f"{title}, tuned models, 5-fold CV")
+@@ -735,7 +809,7 @@
+         wide = per[metric].unstack()[[tuned, base]].dropna()
+         d = (wide[tuned] - wide[base]) * (1 if HIGHER[metric] else -1)
+         part.append({"family": base, "metric": metric, "default": wide[base].mean(),
+-                     "tuned": wide[tuned].mean(), "W/T/L": f"{(d > 0).sum()}/{(d == 0).sum()}/{(d < 0).sum()}",
++                     "tuned": wide[tuned].mean(), "W/T/L": wtl(d),
+                      "raw_p": signed_rank_p(d)})
+     for r, ph in zip(part, holm(np.array([r["raw_p"] for r in part]))):
+         r["holm_p"] = ph
+@@ -766,7 +840,7 @@
+             d = x[metric] - x[f"{metric}@{rule}"]
+             rows.append({"model": model, "metric": metric, "matched": x[metric].mean(),
+                          "other_rule": rule, "other": x[f"{metric}@{rule}"].mean(),
+-                         "W/T/L": f"{(d > 0).sum()}/{(d == 0).sum()}/{(d < 0).sum()}",
++                         "W/T/L": wtl(d),
+                          "raw_p": signed_rank_p(d)})
+ thr_rule = pd.DataFrame(rows)
+ thr_rule["holm_p"] = holm(thr_rule.raw_p.to_numpy())
+@@ -796,6 +870,7 @@
+     return pd.concat(parts)
+ 
+ fig, axes = plt.subplots(1, 4, figsize=(7.4, 2.2))
++rate_rows = []                                        # the plotted rates, saved as T19
+ for ax, fam, model in zip(axes, FAMILIES, TUNED_MODELS):
+     rates = []
+     for d in MAIN:
+@@ -804,6 +879,8 @@
+         yhat = (oof.p.to_numpy() >= oof.fold.map(thr).to_numpy()).astype(int)
+         rates.append(confusion_matrix(oof.y, yhat, labels=[0, 1], normalize="true"))
+     cm = np.mean(rates, axis=0)
++    rate_rows.append({"model": model, "n_datasets": len(rates), "TNR": cm[0, 0], "FPR": cm[0, 1],
++                      "FNR": cm[1, 0], "TPR": cm[1, 1]})
+     ax.imshow(cm, cmap="Blues", vmin=0, vmax=1)
+     for i in range(2):
+         for j in range(2):
+@@ -815,6 +892,9 @@
+ fig.suptitle("Mean row-normalised confusion matrix over 31 datasets (tuned, F1-matched threshold)", fontsize=8.5)
+ fig.tight_layout()
+ show(fig, FIG / "fig08_confusion_main.png")
++confusion_main = pd.DataFrame(rate_rows)
++confusion_main.to_csv(TAB / "T19_confusion_main_rates.csv", index=False)
++display(confusion_main.round(4))
+ 
+ ROC_SETS = ["main_pima", "spambase", "openml_Bioresponse", "tic_tac_toe"]
+ fig, axes = plt.subplots(1, 4, figsize=(7.4, 2.4), sharey=True)
+@@ -850,7 +930,7 @@
+     w = single[metric].unstack()
+     d = (w.PILOT - w.DecisionTree) * (1 if hi else -1)
+     out.append({"metric": metric, "PILOT": w.PILOT.mean(), "CART": w.DecisionTree.mean(),
+-                "W/T/L": f"{(d > 0).sum()}/{(d == 0).sum()}/{(d < 0).sum()}", "wilcoxon_p": signed_rank_p(d)})
++                "W/T/L": wtl(d), "wilcoxon_p": signed_rank_p(d)})
+ single_tree = pd.DataFrame(out)
+ single_tree.to_csv(TAB / "T09_pilot_vs_cart.csv", index=False)
+ display(single_tree.round(4))
+@@ -888,6 +968,8 @@
+ HIGHER["f1_at_threshold"] = True
+ stats_hold = compare(hold_per, list(HOLD), "RaFFLE-FP",
+                      ["roc_auc", "log_loss", "accuracy", "precision", "recall", "f1", "f1_at_threshold"])
++print("tie rule check (hold-out):", tie_gaps(hold_per, list(HOLD),
++      ["roc_auc", "log_loss", "accuracy", "precision", "recall", "f1", "f1_at_threshold"]))
+ stats_hold.to_csv(TAB / "T11_holdout_stats.csv", index=False)
+ display(stats_hold.round(4))
+ 
+@@ -944,6 +1026,7 @@
+     s.insert(0, "subset", subset)
+     tables.append(s)
+ bench_stats = pd.concat(tables)
++print("tie rule check (86 datasets):", tie_gaps(bper, B_MODELS, ["roc_auc", "log_loss", "accuracy"]))
+ bench_stats.to_csv(TAB / "T12_benchmark_stats.csv", index=False)
+ display(bper.groupby(level="model").mean().loc[B_MODELS].round(4))
+ display(bench_stats.round(4))
+@@ -960,7 +1043,7 @@
+         d = (w[b] - w[a]) * (1 if hi else -1)
+         rows.append({"step": f"{a} -> {b}", "change": change, "metric": metric,
+                      "before": w[a].mean(), "after": w[b].mean(),
+-                     "W/T/L": f"{(d > 0).sum()}/{(d == 0).sum()}/{(d < 0).sum()}", "wilcoxon_p": signed_rank_p(d)})
++                     "W/T/L": wtl(d), "wilcoxon_p": signed_rank_p(d)})
+ ablation = pd.DataFrame(rows)
+ ablation.to_csv(TAB / "T13_ablation.csv", index=False)
+ display(ablation.round(4))
+@@ -1115,8 +1198,11 @@
+ **Limitations.** Settings for RaFFLE and Random Forest are chosen from out-of-bag predictions,
+ for XGBoost and LogReg from inner 3-fold CV. The XGBoost grid follows [1] and keeps the
+ learning rate and number of rounds fixed. Holm correction is applied within each metric.
+-Tic-tac-toe (pure categorical interactions) remains the clearest weakness. RaFFLE-FP needs
+-about 17× the fit time of Random Forest. Consistency theory for the classifier and a human
++**Grid asymmetry:** RaFFLE was tuned over 6 settings (alpha × features per node) with
++max_depth fixed at 20, while Random Forest and XGBoost were tuned over their full grids from
++[1] (max_depth included); RaFFLE's grid in [1] also tunes max_depth. This favours the
++competitors, not RaFFLE. Tic-tac-toe (pure categorical interactions) remains the clearest
++weakness. RaFFLE-FP is by far the slowest model to fit (T16). Consistency theory for the classifier and a human
+ study of the explanations were not done (future work).
+ 
+ **References.** [1] RaFFLE: A Powerful Random Forest Featuring Linear Extensions (arXiv preprint).

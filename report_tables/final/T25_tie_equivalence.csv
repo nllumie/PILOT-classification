@@ -1,0 +1,3 @@
+rule,folds,datasets,folds_identical_auc,max_abs_fold_auc_diff,max_abs_prob_diff,median_prob_diff,agreement_rate,median_speedup
+index,50,10,50,0.0,0.0026438214204943,1.9828212252659405e-08,1.0,12.174249710732282
+original,50,10,44,0.002126151665485465,0.0072897940452895,8.3691082175541e-08,0.88,12.083039243421677

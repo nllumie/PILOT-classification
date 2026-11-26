@@ -1,0 +1,621 @@
+metric,vs,dataset,diff
+log_loss,Random Forest,chess,0.02015432931740225
+log_loss,Random Forest,churn,-0.0010960991480299942
+log_loss,Random Forest,clean2,0.001503155160061997
+log_loss,Random Forest,coil2000,-0.0008074247100252618
+log_loss,Random Forest,hypothyroid,-0.006035505426291846
+log_loss,Random Forest,irish,-0.030632133156615848
+log_loss,Random Forest,main_banknote,-0.013362726473261234
+log_loss,Random Forest,main_breast_cancer_wdbc,-0.04786018975648673
+log_loss,Random Forest,main_pima,-0.0127044070951301
+log_loss,Random Forest,mushroom,0.0010852166133169827
+log_loss,Random Forest,openml_Bioresponse,-0.0014137367126854095
+log_loss,Random Forest,openml_Internet_Advertisements,-0.02183285686459331
+log_loss,Random Forest,openml_blood_transfusion_service_center,-0.005924679751395545
+log_loss,Random Forest,openml_breast_w,-0.010564010455326636
+log_loss,Random Forest,openml_credit_approval,-0.019011743981277307
+log_loss,Random Forest,openml_credit_g,-0.012209614180997141
+log_loss,Random Forest,openml_cylinder_bands,0.008272626074729061
+log_loss,Random Forest,openml_dresses_sales,-0.001785057068851792
+log_loss,Random Forest,openml_ilpd,-0.004406854794524406
+log_loss,Random Forest,openml_kc1,-0.006754130183512785
+log_loss,Random Forest,openml_ozone_level_8hr,-0.012814082318275105
+log_loss,Random Forest,openml_pc3,-0.009400718716459422
+log_loss,Random Forest,openml_pc4,-0.027990760602617654
+log_loss,Random Forest,openml_qsar_biodeg,-0.008951232234842288
+log_loss,Random Forest,openml_sick,0.001084576136944973
+log_loss,Random Forest,openml_wilt,-0.015475508402182918
+log_loss,Random Forest,phoneme,-0.00974745329902893
+log_loss,Random Forest,profb,-0.008790231064192633
+log_loss,Random Forest,spambase,-0.019171828439989186
+log_loss,Random Forest,tic_tac_toe,0.14473205616133702
+log_loss,Random Forest,tokyo1,-0.010343371002101115
+log_loss,XGBoost,chess,0.055307337971549526
+log_loss,XGBoost,churn,0.022239076324635842
+log_loss,XGBoost,clean2,0.0011249955963489487
+log_loss,XGBoost,coil2000,-0.0018476868819411463
+log_loss,XGBoost,hypothyroid,0.0015915388072414022
+log_loss,XGBoost,irish,-0.019522421564769025
+log_loss,XGBoost,main_banknote,0.020683665172830535
+log_loss,XGBoost,main_breast_cancer_wdbc,-0.018394077936970663
+log_loss,XGBoost,main_pima,-0.016657724484750558
+log_loss,XGBoost,mushroom,0.001964083149897343
+log_loss,XGBoost,openml_Bioresponse,0.012091267664945393
+log_loss,XGBoost,openml_Internet_Advertisements,-0.0003685440331606671
+log_loss,XGBoost,openml_blood_transfusion_service_center,-0.007159758333396771
+log_loss,XGBoost,openml_breast_w,-0.007631706551611148
+log_loss,XGBoost,openml_credit_approval,0.008100746041989682
+log_loss,XGBoost,openml_credit_g,-0.012881572129659069
+log_loss,XGBoost,openml_cylinder_bands,0.042542580189838475
+log_loss,XGBoost,openml_dresses_sales,-0.007059035670289759
+log_loss,XGBoost,openml_ilpd,-0.016636927997991435
+log_loss,XGBoost,openml_kc1,-0.010133918565949696
+log_loss,XGBoost,openml_ozone_level_8hr,-0.004826691283801199
+log_loss,XGBoost,openml_pc3,-0.005656151900011119
+log_loss,XGBoost,openml_pc4,9.597634873451111e-05
+log_loss,XGBoost,openml_qsar_biodeg,0.007681279809990504
+log_loss,XGBoost,openml_sick,0.003169990309124314
+log_loss,XGBoost,openml_wilt,-0.002370515570295169
+log_loss,XGBoost,phoneme,0.025442434455073853
+log_loss,XGBoost,profb,-0.0030187383042575844
+log_loss,XGBoost,spambase,0.028929780257569565
+log_loss,XGBoost,tic_tac_toe,0.25894421352402475
+log_loss,XGBoost,tokyo1,-0.013102512366005875
+log_loss,LightGBM,chess,0.05692569547056332
+log_loss,LightGBM,churn,0.027584696499481698
+log_loss,LightGBM,clean2,0.0015025086510811023
+log_loss,LightGBM,coil2000,-0.0016640559931555554
+log_loss,LightGBM,hypothyroid,0.004486396914460601
+log_loss,LightGBM,irish,0.001853933105864907
+log_loss,LightGBM,main_banknote,0.006702105674012818
+log_loss,LightGBM,main_breast_cancer_wdbc,-0.013853602316390393
+log_loss,LightGBM,main_pima,-0.021370199577796345
+log_loss,LightGBM,mushroom,0.0024472522456265846
+log_loss,LightGBM,openml_Bioresponse,0.009837661266695663
+log_loss,LightGBM,openml_Internet_Advertisements,-0.00013747511752522368
+log_loss,LightGBM,openml_blood_transfusion_service_center,-0.008245909741647073
+log_loss,LightGBM,openml_breast_w,-0.005106059033533519
+log_loss,LightGBM,openml_credit_approval,0.004787079674920425
+log_loss,LightGBM,openml_credit_g,-0.011975542107932668
+log_loss,LightGBM,openml_cylinder_bands,0.05365145618870004
+log_loss,LightGBM,openml_dresses_sales,-0.003531895954922315
+log_loss,LightGBM,openml_ilpd,-0.011950484575064868
+log_loss,LightGBM,openml_kc1,-0.00933088865071946
+log_loss,LightGBM,openml_ozone_level_8hr,-0.011087622410624776
+log_loss,LightGBM,openml_pc3,-0.0061922117839475765
+log_loss,LightGBM,openml_pc4,-0.0005319956705421569
+log_loss,LightGBM,openml_qsar_biodeg,0.012822751999190418
+log_loss,LightGBM,openml_sick,0.005483325165271804
+log_loss,LightGBM,openml_wilt,-0.005875715055983867
+log_loss,LightGBM,phoneme,0.016540290053861845
+log_loss,LightGBM,profb,-0.006590475844307386
+log_loss,LightGBM,spambase,0.03332566182302482
+log_loss,LightGBM,tic_tac_toe,0.28520424239500847
+log_loss,LightGBM,tokyo1,-0.020422381955706448
+log_loss,LogReg,chess,-0.008170442178429771
+log_loss,LogReg,churn,-0.12285313143544782
+log_loss,LogReg,clean2,0.001466735529297104
+log_loss,LogReg,coil2000,-0.009320119716918623
+log_loss,LogReg,hypothyroid,-0.05706131824005482
+log_loss,LogReg,irish,0.0037804803031866114
+log_loss,LogReg,main_banknote,0.014064835860935897
+log_loss,LogReg,main_breast_cancer_wdbc,0.012067240933414825
+log_loss,LogReg,main_pima,-0.016369402524902876
+log_loss,LogReg,mushroom,0.002289644174553509
+log_loss,LogReg,openml_Bioresponse,-0.08670009795438338
+log_loss,LogReg,openml_Internet_Advertisements,-0.002303290507094158
+log_loss,LogReg,openml_blood_transfusion_service_center,-0.007032950970280283
+log_loss,LogReg,openml_breast_w,-0.0007999660670011816
+log_loss,LogReg,openml_credit_approval,-0.014638053422142916
+log_loss,LogReg,openml_credit_g,-0.008705312575711999
+log_loss,LogReg,openml_cylinder_bands,-0.0025945591230711607
+log_loss,LogReg,openml_dresses_sales,-0.013848688567013268
+log_loss,LogReg,openml_ilpd,0.003844143959912838
+log_loss,LogReg,openml_kc1,-0.01515965584356671
+log_loss,LogReg,openml_ozone_level_8hr,-0.0052126049597014945
+log_loss,LogReg,openml_pc3,-0.02753947605384749
+log_loss,LogReg,openml_pc4,-0.036437655785213935
+log_loss,LogReg,openml_qsar_biodeg,-0.011464172426885189
+log_loss,LogReg,openml_sick,-0.07038519152001387
+log_loss,LogReg,openml_wilt,-0.04409605833735401
+log_loss,LogReg,phoneme,-0.21523204951865893
+log_loss,LogReg,profb,-0.00891944194175387
+log_loss,LogReg,spambase,-0.08767257875157958
+log_loss,LogReg,tic_tac_toe,0.24653118196713267
+log_loss,LogReg,tokyo1,-0.044472502878502684
+log_loss_platt,Random Forest,chess,0.011734246607229076
+log_loss_platt,Random Forest,churn,-0.005609480269140987
+log_loss_platt,Random Forest,clean2,5.690089215407878e-10
+log_loss_platt,Random Forest,coil2000,-0.0008796452633849372
+log_loss_platt,Random Forest,hypothyroid,0.00215098405398792
+log_loss_platt,Random Forest,irish,-0.022906645181560322
+log_loss_platt,Random Forest,main_banknote,-0.01227805753203402
+log_loss_platt,Random Forest,main_breast_cancer_wdbc,-0.04965203612914773
+log_loss_platt,Random Forest,main_pima,-0.012438287777130186
+log_loss_platt,Random Forest,mushroom,-0.0006389811331960578
+log_loss_platt,Random Forest,openml_Bioresponse,-0.00924094718313151
+log_loss_platt,Random Forest,openml_Internet_Advertisements,-0.015452489325436122
+log_loss_platt,Random Forest,openml_blood_transfusion_service_center,-0.00463144897473694
+log_loss_platt,Random Forest,openml_breast_w,-0.007256314506450923
+log_loss_platt,Random Forest,openml_credit_approval,0.003801514202795231
+log_loss_platt,Random Forest,openml_credit_g,-0.009354299526953047
+log_loss_platt,Random Forest,openml_cylinder_bands,-0.0019791332914263493
+log_loss_platt,Random Forest,openml_dresses_sales,0.0018404998867534994
+log_loss_platt,Random Forest,openml_ilpd,-0.002105503703000333
+log_loss_platt,Random Forest,openml_kc1,-0.007219482456835458
+log_loss_platt,Random Forest,openml_ozone_level_8hr,-0.014749318033995235
+log_loss_platt,Random Forest,openml_pc3,-0.009010509414904333
+log_loss_platt,Random Forest,openml_pc4,-0.01009103080227522
+log_loss_platt,Random Forest,openml_qsar_biodeg,-0.00939242451954625
+log_loss_platt,Random Forest,openml_sick,0.0009862166386225349
+log_loss_platt,Random Forest,openml_wilt,-0.010294797565309731
+log_loss_platt,Random Forest,phoneme,-0.006101678238505492
+log_loss_platt,Random Forest,profb,-0.007056710413490763
+log_loss_platt,Random Forest,spambase,0.0034629596270021323
+log_loss_platt,Random Forest,tic_tac_toe,0.05497668861098513
+log_loss_platt,Random Forest,tokyo1,-0.010836763914447073
+log_loss_platt,XGBoost,chess,0.03463901452721726
+log_loss_platt,XGBoost,churn,0.01341423802913086
+log_loss_platt,XGBoost,clean2,6.951816628621173e-10
+log_loss_platt,XGBoost,coil2000,-0.0018882759338512967
+log_loss_platt,XGBoost,hypothyroid,5.11604956832043e-05
+log_loss_platt,XGBoost,irish,-0.016266045583203558
+log_loss_platt,XGBoost,main_banknote,0.003737510587295585
+log_loss_platt,XGBoost,main_breast_cancer_wdbc,-0.02471198271416164
+log_loss_platt,XGBoost,main_pima,-0.01707436806209145
+log_loss_platt,XGBoost,mushroom,4.798769849776739e-10
+log_loss_platt,XGBoost,openml_Bioresponse,0.003391613869210941
+log_loss_platt,XGBoost,openml_Internet_Advertisements,0.00034597476112574466
+log_loss_platt,XGBoost,openml_blood_transfusion_service_center,-0.005746326542190872
+log_loss_platt,XGBoost,openml_breast_w,-0.010466670759339824
+log_loss_platt,XGBoost,openml_credit_approval,0.010333262675588206
+log_loss_platt,XGBoost,openml_credit_g,-0.012552848933442273
+log_loss_platt,XGBoost,openml_cylinder_bands,0.01827303100877664
+log_loss_platt,XGBoost,openml_dresses_sales,-0.010815738867801405
+log_loss_platt,XGBoost,openml_ilpd,-0.014908066477865689
+log_loss_platt,XGBoost,openml_kc1,-0.010878766504857862
+log_loss_platt,XGBoost,openml_ozone_level_8hr,-0.0065330443029123775
+log_loss_platt,XGBoost,openml_pc3,-0.00571011742562566
+log_loss_platt,XGBoost,openml_pc4,-0.001968562326591261
+log_loss_platt,XGBoost,openml_qsar_biodeg,0.003091068236791117
+log_loss_platt,XGBoost,openml_sick,0.0017363774372827975
+log_loss_platt,XGBoost,openml_wilt,-0.004270733383507502
+log_loss_platt,XGBoost,phoneme,0.017743203651228917
+log_loss_platt,XGBoost,profb,-0.0009700098236090637
+log_loss_platt,XGBoost,spambase,0.024830305545988002
+log_loss_platt,XGBoost,tic_tac_toe,0.10511011189979097
+log_loss_platt,XGBoost,tokyo1,-0.012322865030260755
+log_loss_platt,LightGBM,chess,0.036214740939750516
+log_loss_platt,LightGBM,churn,0.01886929629101658
+log_loss_platt,LightGBM,clean2,1.2772014281001453e-09
+log_loss_platt,LightGBM,coil2000,-0.0017734420397303996
+log_loss_platt,LightGBM,hypothyroid,0.0035212323350456223
+log_loss_platt,LightGBM,irish,-0.0016155101177991228
+log_loss_platt,LightGBM,main_banknote,-0.009386329711455275
+log_loss_platt,LightGBM,main_breast_cancer_wdbc,-0.019232633364384646
+log_loss_platt,LightGBM,main_pima,-0.020659904643911098
+log_loss_platt,LightGBM,mushroom,5.010856244778764e-12
+log_loss_platt,LightGBM,openml_Bioresponse,0.0004969381573795006
+log_loss_platt,LightGBM,openml_Internet_Advertisements,0.001461913642630569
+log_loss_platt,LightGBM,openml_blood_transfusion_service_center,-0.006571233703140111
+log_loss_platt,LightGBM,openml_breast_w,-0.00639420368105123
+log_loss_platt,LightGBM,openml_credit_approval,0.008948788616471692
+log_loss_platt,LightGBM,openml_credit_g,-0.012439017396419672
+log_loss_platt,LightGBM,openml_cylinder_bands,0.02642654451765275
+log_loss_platt,LightGBM,openml_dresses_sales,-0.0057917436050602955
+log_loss_platt,LightGBM,openml_ilpd,-0.009972816939441076
+log_loss_platt,LightGBM,openml_kc1,-0.010387040481236287
+log_loss_platt,LightGBM,openml_ozone_level_8hr,-0.011050639705108528
+log_loss_platt,LightGBM,openml_pc3,-0.005206490004645903
+log_loss_platt,LightGBM,openml_pc4,-0.0024560109399966445
+log_loss_platt,LightGBM,openml_qsar_biodeg,0.007537420918794169
+log_loss_platt,LightGBM,openml_sick,0.0045440493389200635
+log_loss_platt,LightGBM,openml_wilt,-0.007202890997810206
+log_loss_platt,LightGBM,phoneme,0.008633047774671304
+log_loss_platt,LightGBM,profb,-0.003803967695338084
+log_loss_platt,LightGBM,spambase,0.028618015063075597
+log_loss_platt,LightGBM,tic_tac_toe,0.12781165279590717
+log_loss_platt,LightGBM,tokyo1,-0.019982504747263707
+log_loss_platt,LogReg,chess,-0.0297871850407955
+log_loss_platt,LogReg,churn,-0.1325345356612984
+log_loss_platt,LogReg,clean2,8.747105506823073e-10
+log_loss_platt,LogReg,coil2000,-0.005067988632379089
+log_loss_platt,LogReg,hypothyroid,-0.05898909203057469
+log_loss_platt,LogReg,irish,1.5616454213470373e-10
+log_loss_platt,LogReg,main_banknote,-0.00345499854798487
+log_loss_platt,LogReg,main_breast_cancer_wdbc,0.005419852828482591
+log_loss_platt,LogReg,main_pima,-0.01662741879062074
+log_loss_platt,LogReg,mushroom,-5.142743465419807e-05
+log_loss_platt,LogReg,openml_Bioresponse,-0.06950171949535999
+log_loss_platt,LogReg,openml_Internet_Advertisements,0.002401981973955525
+log_loss_platt,LogReg,openml_blood_transfusion_service_center,-0.004803470006635502
+log_loss_platt,LogReg,openml_breast_w,-0.002735162254891149
+log_loss_platt,LogReg,openml_credit_approval,-0.01575899101651107
+log_loss_platt,LogReg,openml_credit_g,-0.004922130637510624
+log_loss_platt,LogReg,openml_cylinder_bands,-0.00742136982892061
+log_loss_platt,LogReg,openml_dresses_sales,-0.0085081284302303
+log_loss_platt,LogReg,openml_ilpd,0.00557649036343677
+log_loss_platt,LogReg,openml_kc1,-0.016079180621773492
+log_loss_platt,LogReg,openml_ozone_level_8hr,-0.00894936808330557
+log_loss_platt,LogReg,openml_pc3,-0.026182067280407284
+log_loss_platt,LogReg,openml_pc4,-0.03828042368306753
+log_loss_platt,LogReg,openml_qsar_biodeg,-0.017029536318717897
+log_loss_platt,LogReg,openml_sick,-0.07143517095719631
+log_loss_platt,LogReg,openml_wilt,-0.045849360847780136
+log_loss_platt,LogReg,phoneme,-0.22289575469391065
+log_loss_platt,LogReg,profb,-0.005682565874261414
+log_loss_platt,LogReg,spambase,-0.07407339513511074
+log_loss_platt,LogReg,tic_tac_toe,0.08720235328846304
+log_loss_platt,LogReg,tokyo1,-0.04251210719006218
+log_loss_iso,Random Forest,chess,-0.002059136376387008
+log_loss_iso,Random Forest,churn,-0.006383473393267253
+log_loss_iso,Random Forest,clean2,0.0
+log_loss_iso,Random Forest,coil2000,-0.0007872403730828093
+log_loss_iso,Random Forest,hypothyroid,-0.009959516454492987
+log_loss_iso,Random Forest,irish,-0.08737237689600334
+log_loss_iso,Random Forest,main_banknote,-0.04017860899682808
+log_loss_iso,Random Forest,main_breast_cancer_wdbc,-0.05868838402185786
+log_loss_iso,Random Forest,main_pima,-0.018004903927828497
+log_loss_iso,Random Forest,mushroom,-0.004655574531078952
+log_loss_iso,Random Forest,openml_Bioresponse,-0.008736122515522915
+log_loss_iso,Random Forest,openml_Internet_Advertisements,-0.021426846230964414
+log_loss_iso,Random Forest,openml_blood_transfusion_service_center,0.04060832946896631
+log_loss_iso,Random Forest,openml_breast_w,0.03675563887934036
+log_loss_iso,Random Forest,openml_credit_approval,0.01950938595132018
+log_loss_iso,Random Forest,openml_credit_g,-0.039844113017001304
+log_loss_iso,Random Forest,openml_cylinder_bands,0.06190753049875475
+log_loss_iso,Random Forest,openml_dresses_sales,-0.00021963559738613636
+log_loss_iso,Random Forest,openml_ilpd,0.03232386227993189
+log_loss_iso,Random Forest,openml_kc1,-0.021614528624310958
+log_loss_iso,Random Forest,openml_ozone_level_8hr,-0.015302133068619467
+log_loss_iso,Random Forest,openml_pc3,0.008513101427928271
+log_loss_iso,Random Forest,openml_pc4,-0.00953675619699762
+log_loss_iso,Random Forest,openml_qsar_biodeg,-0.04069382808279154
+log_loss_iso,Random Forest,openml_sick,-0.00015848394570061597
+log_loss_iso,Random Forest,openml_wilt,-0.009417659808883684
+log_loss_iso,Random Forest,phoneme,0.002014470186327
+log_loss_iso,Random Forest,profb,0.04284673122065985
+log_loss_iso,Random Forest,spambase,0.0032838402061312055
+log_loss_iso,Random Forest,tic_tac_toe,0.07548758145501477
+log_loss_iso,Random Forest,tokyo1,-0.010145362871484875
+log_loss_iso,XGBoost,chess,0.022420285801866807
+log_loss_iso,XGBoost,churn,0.01428478166715244
+log_loss_iso,XGBoost,clean2,0.0
+log_loss_iso,XGBoost,coil2000,-0.00686286244118553
+log_loss_iso,XGBoost,hypothyroid,-0.01254716840463109
+log_loss_iso,XGBoost,irish,-0.07894603268567806
+log_loss_iso,XGBoost,main_banknote,-0.022263042767350978
+log_loss_iso,XGBoost,main_breast_cancer_wdbc,-0.035117827460624806
+log_loss_iso,XGBoost,main_pima,-0.23689187218298013
+log_loss_iso,XGBoost,mushroom,0.0
+log_loss_iso,XGBoost,openml_Bioresponse,-0.008632457364022295
+log_loss_iso,XGBoost,openml_Internet_Advertisements,-0.002386210715275894
+log_loss_iso,XGBoost,openml_blood_transfusion_service_center,-0.09462987397929257
+log_loss_iso,XGBoost,openml_breast_w,0.04079266658201994
+log_loss_iso,XGBoost,openml_credit_approval,-0.0760515055310747
+log_loss_iso,XGBoost,openml_credit_g,-0.1398016507261477
+log_loss_iso,XGBoost,openml_cylinder_bands,-0.0484244587012147
+log_loss_iso,XGBoost,openml_dresses_sales,-0.13960477439032126
+log_loss_iso,XGBoost,openml_ilpd,-0.1150518333754521
+log_loss_iso,XGBoost,openml_kc1,-0.0739147017250173
+log_loss_iso,XGBoost,openml_ozone_level_8hr,-0.04441303899382504
+log_loss_iso,XGBoost,openml_pc3,-0.021864494525676514
+log_loss_iso,XGBoost,openml_pc4,-0.0528908805903866
+log_loss_iso,XGBoost,openml_qsar_biodeg,-0.02446766501455655
+log_loss_iso,XGBoost,openml_sick,-0.022164595118566027
+log_loss_iso,XGBoost,openml_wilt,-0.02652495267959512
+log_loss_iso,XGBoost,phoneme,0.022598721316480996
+log_loss_iso,XGBoost,profb,-0.10009169252009675
+log_loss_iso,XGBoost,spambase,0.02307015146496197
+log_loss_iso,XGBoost,tic_tac_toe,0.10238308114812429
+log_loss_iso,XGBoost,tokyo1,-0.03634453691046424
+log_loss_iso,LightGBM,chess,0.023783865724741143
+log_loss_iso,LightGBM,churn,0.01985604067616431
+log_loss_iso,LightGBM,clean2,0.0
+log_loss_iso,LightGBM,coil2000,-0.003419372820991168
+log_loss_iso,LightGBM,hypothyroid,-0.008393404894257356
+log_loss_iso,LightGBM,irish,-0.0014128807899600093
+log_loss_iso,LightGBM,main_banknote,-0.09849675105434451
+log_loss_iso,LightGBM,main_breast_cancer_wdbc,-0.13394070626441948
+log_loss_iso,LightGBM,main_pima,-0.12075854954442988
+log_loss_iso,LightGBM,mushroom,0.0
+log_loss_iso,LightGBM,openml_Bioresponse,0.014107072643231855
+log_loss_iso,LightGBM,openml_Internet_Advertisements,0.009712057077230413
+log_loss_iso,LightGBM,openml_blood_transfusion_service_center,-0.010223397013923163
+log_loss_iso,LightGBM,openml_breast_w,0.08353472170237311
+log_loss_iso,LightGBM,openml_credit_approval,-0.1746359694817305
+log_loss_iso,LightGBM,openml_credit_g,-0.2044842430340047
+log_loss_iso,LightGBM,openml_cylinder_bands,0.018373416598686854
+log_loss_iso,LightGBM,openml_dresses_sales,-0.2098499617350923
+log_loss_iso,LightGBM,openml_ilpd,-0.002385673606410066
+log_loss_iso,LightGBM,openml_kc1,-0.008487167679489205
+log_loss_iso,LightGBM,openml_ozone_level_8hr,-0.035367143255942396
+log_loss_iso,LightGBM,openml_pc3,0.03418583209454368
+log_loss_iso,LightGBM,openml_pc4,-0.04843207130347199
+log_loss_iso,LightGBM,openml_qsar_biodeg,-0.027215782767497476
+log_loss_iso,LightGBM,openml_sick,0.005831800942664785
+log_loss_iso,LightGBM,openml_wilt,-0.02499137760981056
+log_loss_iso,LightGBM,phoneme,0.008678910672787699
+log_loss_iso,LightGBM,profb,-0.0049902709868996364
+log_loss_iso,LightGBM,spambase,0.025178973362428997
+log_loss_iso,LightGBM,tic_tac_toe,0.15542968887321124
+log_loss_iso,LightGBM,tokyo1,-0.0760371222469628
+log_loss_iso,LogReg,chess,-0.04842226951838935
+log_loss_iso,LogReg,churn,-0.11669616650297224
+log_loss_iso,LogReg,clean2,0.0
+log_loss_iso,LogReg,coil2000,-0.007681891172187816
+log_loss_iso,LogReg,hypothyroid,-0.06920618086169177
+log_loss_iso,LogReg,irish,0.0
+log_loss_iso,LogReg,main_banknote,-0.008446768454333675
+log_loss_iso,LogReg,main_breast_cancer_wdbc,-0.055052637583134584
+log_loss_iso,LogReg,main_pima,-0.05716966869090434
+log_loss_iso,LogReg,mushroom,-5.3650794835869204e-05
+log_loss_iso,LogReg,openml_Bioresponse,-0.06870778491849894
+log_loss_iso,LogReg,openml_Internet_Advertisements,0.011557308956604742
+log_loss_iso,LogReg,openml_blood_transfusion_service_center,-0.040624427241517935
+log_loss_iso,LogReg,openml_breast_w,0.045255465708712445
+log_loss_iso,LogReg,openml_credit_approval,-0.04021398008057436
+log_loss_iso,LogReg,openml_credit_g,-0.006712273876532171
+log_loss_iso,LogReg,openml_cylinder_bands,0.061506361378835694
+log_loss_iso,LogReg,openml_dresses_sales,-0.07047477163919191
+log_loss_iso,LogReg,openml_ilpd,-0.0017296985284475097
+log_loss_iso,LogReg,openml_kc1,-0.026826904004623398
+log_loss_iso,LogReg,openml_ozone_level_8hr,-0.020592631085071034
+log_loss_iso,LogReg,openml_pc3,-0.022591986456448665
+log_loss_iso,LogReg,openml_pc4,-0.04577598273833117
+log_loss_iso,LogReg,openml_qsar_biodeg,-0.06937427489155001
+log_loss_iso,LogReg,openml_sick,-0.0521774037071072
+log_loss_iso,LogReg,openml_wilt,-0.03853791303219184
+log_loss_iso,LogReg,phoneme,-0.21356376062565907
+log_loss_iso,LogReg,profb,-0.046917443813973336
+log_loss_iso,LogReg,spambase,-0.05044360051266278
+log_loss_iso,LogReg,tic_tac_toe,0.15421676150683944
+log_loss_iso,LogReg,tokyo1,-0.010503523802487147
+roc_auc,Random Forest,chess,-0.0006932259233058957
+roc_auc,Random Forest,churn,-0.00027729159101996803
+roc_auc,Random Forest,clean2,0.0
+roc_auc,Random Forest,coil2000,0.008014691357812964
+roc_auc,Random Forest,hypothyroid,-0.0026306778068597714
+roc_auc,Random Forest,irish,0.00040584415584421496
+roc_auc,Random Forest,main_banknote,0.0001203990368077168
+roc_auc,Random Forest,main_breast_cancer_wdbc,0.007135318370169452
+roc_auc,Random Forest,main_pima,0.008519916142557649
+roc_auc,Random Forest,mushroom,0.0
+roc_auc,Random Forest,openml_Bioresponse,0.006797130083425307
+roc_auc,Random Forest,openml_Internet_Advertisements,0.005643749174045198
+roc_auc,Random Forest,openml_blood_transfusion_service_center,0.008998189919242616
+roc_auc,Random Forest,openml_breast_w,0.0008155931985790454
+roc_auc,Random Forest,openml_credit_approval,-0.0007290171489007236
+roc_auc,Random Forest,openml_credit_g,0.0071428571428571175
+roc_auc,Random Forest,openml_cylinder_bands,-0.0003312876758413408
+roc_auc,Random Forest,openml_dresses_sales,-0.005254515599343312
+roc_auc,Random Forest,openml_ilpd,0.00586010965174677
+roc_auc,Random Forest,openml_kc1,0.010336766119978136
+roc_auc,Random Forest,openml_ozone_level_8hr,0.027261103708638434
+roc_auc,Random Forest,openml_pc3,0.0170387566725978
+roc_auc,Random Forest,openml_pc4,0.005004340277777741
+roc_auc,Random Forest,openml_qsar_biodeg,0.004225066626779017
+roc_auc,Random Forest,openml_sick,-0.00027996796177043315
+roc_auc,Random Forest,openml_wilt,0.007936464461375858
+roc_auc,Random Forest,phoneme,0.0008326920619157185
+roc_auc,Random Forest,profb,0.01985509275022379
+roc_auc,Random Forest,spambase,-0.0011093548788441154
+roc_auc,Random Forest,tic_tac_toe,-0.003955512480885659
+roc_auc,Random Forest,tokyo1,0.0022371493086683625
+roc_auc,XGBoost,chess,-0.0015360938828372639
+roc_auc,XGBoost,churn,0.0005180707597572942
+roc_auc,XGBoost,clean2,0.0
+roc_auc,XGBoost,coil2000,0.006785404017860763
+roc_auc,XGBoost,hypothyroid,-0.0013444275544127748
+roc_auc,XGBoost,irish,0.00024350649350657338
+roc_auc,XGBoost,main_banknote,-0.0003107253830494372
+roc_auc,XGBoost,main_breast_cancer_wdbc,0.003243058696710932
+roc_auc,XGBoost,main_pima,0.011521313766596819
+roc_auc,XGBoost,mushroom,0.0
+roc_auc,XGBoost,openml_Bioresponse,-0.0005755481194494871
+roc_auc,XGBoost,openml_Internet_Advertisements,0.003432837591024529
+roc_auc,XGBoost,openml_blood_transfusion_service_center,0.014120022277917088
+roc_auc,XGBoost,openml_breast_w,0.0009507720909674999
+roc_auc,XGBoost,openml_credit_approval,-0.0025503491192766514
+roc_auc,XGBoost,openml_credit_g,0.01773809523809522
+roc_auc,XGBoost,openml_cylinder_bands,-0.021964226966564526
+roc_auc,XGBoost,openml_dresses_sales,0.013628899835796293
+roc_auc,XGBoost,openml_ilpd,0.011660597061022293
+roc_auc,XGBoost,openml_kc1,0.01673314898364453
+roc_auc,XGBoost,openml_ozone_level_8hr,0.0064228014656894095
+roc_auc,XGBoost,openml_pc3,0.010271550902389293
+roc_auc,XGBoost,openml_pc4,-0.00059492807539685
+roc_auc,XGBoost,openml_qsar_biodeg,-0.0015863245017668781
+roc_auc,XGBoost,openml_sick,-0.0003700364135725831
+roc_auc,XGBoost,openml_wilt,0.006190386304625095
+roc_auc,XGBoost,phoneme,-0.00639405417402128
+roc_auc,XGBoost,profb,0.01195905370811734
+roc_auc,XGBoost,spambase,-0.005368411048978117
+roc_auc,XGBoost,tic_tac_toe,-0.01027193039133334
+roc_auc,XGBoost,tokyo1,0.002395262736865189
+roc_auc,LightGBM,chess,-0.0015420479021532874
+roc_auc,LightGBM,churn,-0.00657237518877718
+roc_auc,LightGBM,clean2,0.0
+roc_auc,LightGBM,coil2000,0.0044247163535886536
+roc_auc,LightGBM,hypothyroid,0.0002185727668591042
+roc_auc,LightGBM,irish,0.0
+roc_auc,LightGBM,main_banknote,-0.00030036317086512554
+roc_auc,LightGBM,main_breast_cancer_wdbc,0.00542780801952103
+roc_auc,LightGBM,main_pima,0.012576170510132822
+roc_auc,LightGBM,mushroom,0.0
+roc_auc,LightGBM,openml_Bioresponse,0.0008216085393147887
+roc_auc,LightGBM,openml_Internet_Advertisements,0.0005863643756798265
+roc_auc,LightGBM,openml_blood_transfusion_service_center,0.01602199944305216
+roc_auc,LightGBM,openml_breast_w,-0.00013574768177693208
+roc_auc,LightGBM,openml_credit_approval,-0.001121195734878233
+roc_auc,LightGBM,openml_credit_g,0.020952380952381056
+roc_auc,LightGBM,openml_cylinder_bands,-0.024073900922895852
+roc_auc,LightGBM,openml_dresses_sales,0.006239737274219892
+roc_auc,LightGBM,openml_ilpd,0.010837748754120136
+roc_auc,LightGBM,openml_kc1,0.014232773725503134
+roc_auc,LightGBM,openml_ozone_level_8hr,0.019396596713302072
+roc_auc,LightGBM,openml_pc3,0.008790949097610468
+roc_auc,LightGBM,openml_pc4,0.0019928075396826728
+roc_auc,LightGBM,openml_qsar_biodeg,-0.00237302713161458
+roc_auc,LightGBM,openml_sick,-0.0012157095892062486
+roc_auc,LightGBM,openml_wilt,0.006569767987536723
+roc_auc,LightGBM,phoneme,-0.0033569314399779504
+roc_auc,LightGBM,profb,0.023252575694523214
+roc_auc,LightGBM,spambase,-0.005959346980200841
+roc_auc,LightGBM,tic_tac_toe,-0.012277900540587083
+roc_auc,LightGBM,tokyo1,0.0034034115822269007
+roc_auc,LogReg,chess,0.0023934533778875444
+roc_auc,LogReg,churn,0.0528194020972107
+roc_auc,LogReg,clean2,0.0
+roc_auc,LogReg,coil2000,0.023487765408585215
+roc_auc,LogReg,hypothyroid,0.053681653651982075
+roc_auc,LogReg,irish,0.0
+roc_auc,LogReg,main_banknote,-0.00016050855199711833
+roc_auc,LogReg,main_breast_cancer_wdbc,0.0005241180069217588
+roc_auc,LogReg,main_pima,0.007729559748427706
+roc_auc,LogReg,mushroom,0.0
+roc_auc,LogReg,openml_Bioresponse,0.04184826902737648
+roc_auc,LogReg,openml_Internet_Advertisements,-0.005703705021466221
+roc_auc,LogReg,openml_blood_transfusion_service_center,0.004731272626009586
+roc_auc,LogReg,openml_breast_w,-0.001360808298474514
+roc_auc,LogReg,openml_credit_approval,0.005055542442472194
+roc_auc,LogReg,openml_credit_g,0.00364285714285717
+roc_auc,LogReg,openml_cylinder_bands,0.010386671317012541
+roc_auc,LogReg,openml_dresses_sales,0.008866995073891548
+roc_auc,LogReg,openml_ilpd,-0.005872075007440025
+roc_auc,LogReg,openml_kc1,0.02667221410446774
+roc_auc,LogReg,openml_ozone_level_8hr,0.0123165389740173
+roc_auc,LogReg,openml_pc3,0.04381251588713764
+roc_auc,LogReg,openml_pc4,0.033272569444444455
+roc_auc,LogReg,openml_qsar_biodeg,0.0056402282600479525
+roc_auc,LogReg,openml_sick,0.045212526937145725
+roc_auc,LogReg,openml_wilt,0.016665260553614503
+roc_auc,LogReg,phoneme,0.14189703410280785
+roc_auc,LogReg,profb,0.024848522679983387
+roc_auc,LogReg,spambase,0.011565884205625765
+roc_auc,LogReg,tic_tac_toe,-0.009415723690350597
+roc_auc,LogReg,tokyo1,0.008266540174820314
+brier,Random Forest,chess,0.008376979219603316
+brier,Random Forest,churn,-0.002628399280475098
+brier,Random Forest,clean2,9.239773982840576e-06
+brier,Random Forest,coil2000,0.00016051631752758005
+brier,Random Forest,hypothyroid,-0.00181097350424635
+brier,Random Forest,irish,-0.008821115688962173
+brier,Random Forest,main_banknote,-0.004215364355793857
+brier,Random Forest,main_breast_cancer_wdbc,-0.015018909864468317
+brier,Random Forest,main_pima,-0.004461141194128632
+brier,Random Forest,mushroom,-0.0001799862892292125
+brier,Random Forest,openml_Bioresponse,-0.0010294149769347893
+brier,Random Forest,openml_Internet_Advertisements,-0.003295365801851965
+brier,Random Forest,openml_blood_transfusion_service_center,-0.0015246289902013932
+brier,Random Forest,openml_breast_w,-0.0029702502058936917
+brier,Random Forest,openml_credit_approval,-0.00271532381974135
+brier,Random Forest,openml_credit_g,-0.0032157413063025053
+brier,Random Forest,openml_cylinder_bands,0.0026084565607310817
+brier,Random Forest,openml_dresses_sales,-0.0007253951184083562
+brier,Random Forest,openml_ilpd,-0.0017415480211651624
+brier,Random Forest,openml_kc1,-0.0023693655490064636
+brier,Random Forest,openml_ozone_level_8hr,-0.0020802374484456612
+brier,Random Forest,openml_pc3,-0.002453166083723979
+brier,Random Forest,openml_pc4,-0.0026427812818989246
+brier,Random Forest,openml_qsar_biodeg,-0.002791850106632812
+brier,Random Forest,openml_sick,4.922839805492074e-05
+brier,Random Forest,openml_wilt,-0.002456663351025814
+brier,Random Forest,phoneme,-0.00124978785716566
+brier,Random Forest,profb,-0.002860540270289341
+brier,Random Forest,spambase,-0.003959889719544911
+brier,Random Forest,tic_tac_toe,0.04431528544707259
+brier,Random Forest,tokyo1,-0.0014202855726700506
+brier,XGBoost,chess,0.01405716396387545
+brier,XGBoost,churn,0.006039925985537473
+brier,XGBoost,clean2,8.96156260060292e-06
+brier,XGBoost,coil2000,-0.0003830832141486287
+brier,XGBoost,hypothyroid,0.0010882735820678807
+brier,XGBoost,irish,-0.003929904947435393
+brier,XGBoost,main_banknote,0.00211945723237766
+brier,XGBoost,main_breast_cancer_wdbc,-0.006087358243691169
+brier,XGBoost,main_pima,-0.005585271099100231
+brier,XGBoost,mushroom,0.0001715248689762663
+brier,XGBoost,openml_Bioresponse,0.0034894554365868247
+brier,XGBoost,openml_Internet_Advertisements,0.0011397843573865626
+brier,XGBoost,openml_blood_transfusion_service_center,-0.0026272340779701364
+brier,XGBoost,openml_breast_w,-0.0025173423858110833
+brier,XGBoost,openml_credit_approval,0.0030854548845251073
+brier,XGBoost,openml_credit_g,-0.003779967992277783
+brier,XGBoost,openml_cylinder_bands,0.015661809187698272
+brier,XGBoost,openml_dresses_sales,-0.0038991853580560287
+brier,XGBoost,openml_ilpd,-0.006164135410085814
+brier,XGBoost,openml_kc1,-0.0036139540420827565
+brier,XGBoost,openml_ozone_level_8hr,-0.000828277019632298
+brier,XGBoost,openml_pc3,-0.0020547789935679434
+brier,XGBoost,openml_pc4,-0.0014397847552521173
+brier,XGBoost,openml_qsar_biodeg,0.001220244249483221
+brier,XGBoost,openml_sick,0.0016341103428873308
+brier,XGBoost,openml_wilt,-0.0003055675651837172
+brier,XGBoost,phoneme,0.008591423073800827
+brier,XGBoost,profb,-0.0007795577809185938
+brier,XGBoost,spambase,0.007629051706749677
+brier,XGBoost,tic_tac_toe,0.0731339269623472
+brier,XGBoost,tokyo1,-0.002450213184527379
+brier,LightGBM,chess,0.014635349317704341
+brier,LightGBM,churn,0.007525921190824472
+brier,LightGBM,clean2,9.239772513604954e-06
+brier,LightGBM,coil2000,-0.0003011027420117135
+brier,LightGBM,hypothyroid,0.0020997976501879005
+brier,LightGBM,irish,-2.8951203130044057e-05
+brier,LightGBM,main_banknote,0.0005797452146851989
+brier,LightGBM,main_breast_cancer_wdbc,-0.0023215468762830677
+brier,LightGBM,main_pima,-0.0068679841315797685
+brier,LightGBM,mushroom,0.00017583311094419306
+brier,LightGBM,openml_Bioresponse,0.0026755229030114847
+brier,LightGBM,openml_Internet_Advertisements,0.0007600736367166724
+brier,LightGBM,openml_blood_transfusion_service_center,-0.003110039297196554
+brier,LightGBM,openml_breast_w,-0.001592030260527226
+brier,LightGBM,openml_credit_approval,0.001437581581822181
+brier,LightGBM,openml_credit_g,-0.003573649298085041
+brier,LightGBM,openml_cylinder_bands,0.019982849278725623
+brier,LightGBM,openml_dresses_sales,-0.002192433200368049
+brier,LightGBM,openml_ilpd,-0.004781787660243897
+brier,LightGBM,openml_kc1,-0.002664631735092571
+brier,LightGBM,openml_ozone_level_8hr,-0.001530009694484774
+brier,LightGBM,openml_pc3,-0.0011670981856470586
+brier,LightGBM,openml_pc4,-0.000985325791616018
+brier,LightGBM,openml_qsar_biodeg,0.0036044853441364183
+brier,LightGBM,openml_sick,0.0025584398889672306
+brier,LightGBM,openml_wilt,-0.0015584667351782704
+brier,LightGBM,phoneme,0.006444750437996943
+brier,LightGBM,profb,-0.002346674045615088
+brier,LightGBM,spambase,0.008961940578870085
+brier,LightGBM,tic_tac_toe,0.0769313899346344
+brier,LightGBM,tokyo1,-0.004754989928563699
+brier,LogReg,chess,-0.0038934804556936403
+brier,LogReg,churn,-0.04872010745176275
+brier,LogReg,clean2,9.22582463433747e-06
+brier,LogReg,coil2000,-0.0021101498133686974
+brier,LogReg,hypothyroid,-0.017023085609055546
+brier,LogReg,irish,4.855222862296797e-05
+brier,LogReg,main_banknote,-0.0008217843509538379
+brier,LogReg,main_breast_cancer_wdbc,0.0033572622722741023
+brier,LogReg,main_pima,-0.004944683056902516
+brier,LogReg,mushroom,0.00017368793263957308
+brier,LogReg,openml_Bioresponse,-0.020965333209576248
+brier,LogReg,openml_Internet_Advertisements,-0.0020340265338791227
+brier,LogReg,openml_blood_transfusion_service_center,-0.0038533189701936144
+brier,LogReg,openml_breast_w,0.0006377614909070968
+brier,LogReg,openml_credit_approval,-0.003265209401916075
+brier,LogReg,openml_credit_g,-0.0026456093875472098
+brier,LogReg,openml_cylinder_bands,-0.0003327914270337684
+brier,LogReg,openml_dresses_sales,-0.005718910967388469
+brier,LogReg,openml_ilpd,0.0030855764214658687
+brier,LogReg,openml_kc1,-0.004006197558594535
+brier,LogReg,openml_ozone_level_8hr,-0.0013429316599390534
+brier,LogReg,openml_pc3,-0.007180580852646598
+brier,LogReg,openml_pc4,-0.00818631388234068
+brier,LogReg,openml_qsar_biodeg,-0.002108092050610244
+brier,LogReg,openml_sick,-0.017118349782304795
+brier,LogReg,openml_wilt,-0.012968078493919519
+brier,LogReg,phoneme,-0.079865722953409
+brier,LogReg,profb,-0.0038268167429968414
+brier,LogReg,spambase,-0.01693861142461712
+brier,LogReg,tic_tac_toe,0.06557478159812204
+brier,LogReg,tokyo1,-0.012327612296708375

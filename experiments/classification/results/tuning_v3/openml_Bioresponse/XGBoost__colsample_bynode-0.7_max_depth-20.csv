@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,colsample_bynode,max_depth
+openml_Bioresponse,XGBoost,colsample_bynode-0.7_max_depth-20,1,27.00996519999171,56.13112440000987,0.7,20
+openml_Bioresponse,XGBoost,colsample_bynode-0.7_max_depth-20,2,27.153271399991354,55.28176129999338,0.7,20
+openml_Bioresponse,XGBoost,colsample_bynode-0.7_max_depth-20,3,28.850038399992627,54.6550261000084,0.7,20
+openml_Bioresponse,XGBoost,colsample_bynode-0.7_max_depth-20,4,26.07122650000383,52.55692650000856,0.7,20
+openml_Bioresponse,XGBoost,colsample_bynode-0.7_max_depth-20,5,26.624370599995018,53.11068250000244,0.7,20

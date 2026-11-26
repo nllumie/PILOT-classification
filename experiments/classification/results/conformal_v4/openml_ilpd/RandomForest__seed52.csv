@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+openml_ilpd,RandomForest,52,standard,0.1,291,175,117,0.68781006378455,125,0.7185501128987971,50,0.7185501128987971,0.905982905982906,1.4957264957264957,0.0,0.49572649572649574,83,1.0,34,0.6764705882352942
+openml_ilpd,RandomForest,52,per_class,0.1,291,175,117,0.68781006378455,125,0.46978152403152407,50,0.817165890482067,0.8632478632478633,1.4444444444444444,0.0,0.4444444444444444,83,0.8674698795180723,34,0.8529411764705882

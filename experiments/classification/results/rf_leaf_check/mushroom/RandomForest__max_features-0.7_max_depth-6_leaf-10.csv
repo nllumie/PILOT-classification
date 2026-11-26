@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+mushroom,max_features-0.7_max_depth-6_leaf-10,1,0.6888289959999838,10,0.7,6
+mushroom,max_features-0.7_max_depth-6_leaf-10,2,0.6781249939999725,10,0.7,6
+mushroom,max_features-0.7_max_depth-6_leaf-10,3,0.6785463420000042,10,0.7,6
+mushroom,max_features-0.7_max_depth-6_leaf-10,4,0.6931861570000137,10,0.7,6
+mushroom,max_features-0.7_max_depth-6_leaf-10,5,0.667699878999997,10,0.7,6

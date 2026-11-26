@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+openml_credit_approval,max_features-sqrt_max_depth-None_leaf-10,1,0.10952863600005003,10,sqrt,
+openml_credit_approval,max_features-sqrt_max_depth-None_leaf-10,2,0.11400146300002234,10,sqrt,
+openml_credit_approval,max_features-sqrt_max_depth-None_leaf-10,3,0.1158810760000506,10,sqrt,
+openml_credit_approval,max_features-sqrt_max_depth-None_leaf-10,4,0.11134204700010741,10,sqrt,
+openml_credit_approval,max_features-sqrt_max_depth-None_leaf-10,5,0.1199039289999746,10,sqrt,

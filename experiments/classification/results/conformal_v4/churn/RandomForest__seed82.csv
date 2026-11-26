@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+churn,RandomForest,82,standard,0.1,2500,1500,1000,0.9343042792625434,1288,0.4384240296740295,212,0.4384240296740295,0.897,0.949,0.051,0.0,859,0.9871944121071012,141,0.3475177304964539
+churn,RandomForest,82,per_class,0.1,2500,1500,1000,0.9343042792625434,1288,0.1786723554223555,212,0.9361423853923854,0.905,1.325,0.0,0.325,859,0.8987194412107101,141,0.9432624113475178

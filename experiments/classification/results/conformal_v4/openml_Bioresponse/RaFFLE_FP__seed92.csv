@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+openml_Bioresponse,RaFFLE_FP,92,standard,0.1,1875,1125,751,0.8398305811096508,610,0.7218461183381941,515,0.7218461183381941,0.8974700399467377,1.3501997336884155,0.0,0.35019973368841545,407,0.9287469287469288,344,0.8604651162790697
+openml_Bioresponse,RaFFLE_FP,92,per_class,0.1,1875,1125,751,0.8398305811096508,610,0.6911413531963095,515,0.7445280949371427,0.8974700399467377,1.3435419440745673,0.0,0.34354194407456723,407,0.914004914004914,344,0.877906976744186

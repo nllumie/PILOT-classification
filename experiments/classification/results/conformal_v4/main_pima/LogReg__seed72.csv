@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+main_pima,LogReg,72,standard,0.1,383,231,154,0.8318518518518518,150,0.7879430176672267,81,0.7879430176672267,0.935064935064935,1.4350649350649352,0.0,0.43506493506493504,100,0.98,54,0.8518518518518519
+main_pima,LogReg,72,per_class,0.1,383,231,154,0.8318518518518518,150,0.6658097687483703,81,0.8289775553444934,0.9285714285714286,1.4090909090909092,0.0,0.4090909090909091,100,0.96,54,0.8703703703703703

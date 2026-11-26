@@ -1,0 +1,6 @@
+dataset,model,fold,accuracy,precision,recall,f1_positive,macro_f1,roc_auc,log_loss,balanced_accuracy,mcc,fit_seconds,threshold,nonconverged_candidates
+mushroom,RaFFLE_F_thr,1,1.0,1.0,1.0,1.0,1.0,1.0,0.01196422625358724,1.0,1.0,4.957262399999308,0.26,0
+mushroom,RaFFLE_F_thr,2,1.0,1.0,1.0,1.0,1.0,1.0,0.00904977706196069,1.0,1.0,4.95456290000584,0.31,0
+mushroom,RaFFLE_F_thr,3,1.0,1.0,1.0,1.0,1.0,1.0,0.013581011598110681,1.0,1.0,4.846317399991676,0.29,0
+mushroom,RaFFLE_F_thr,4,1.0,1.0,1.0,1.0,1.0,1.0,0.012184604635644955,1.0,1.0,4.737955499993404,0.3,0
+mushroom,RaFFLE_F_thr,5,1.0,1.0,1.0,1.0,1.0,1.0,0.00995328072959945,1.0,1.0,4.710313500007032,0.22,0

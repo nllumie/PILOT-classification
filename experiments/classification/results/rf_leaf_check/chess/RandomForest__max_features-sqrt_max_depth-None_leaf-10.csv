@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+chess,max_features-sqrt_max_depth-None_leaf-10,1,0.1701463409999917,10,sqrt,
+chess,max_features-sqrt_max_depth-None_leaf-10,2,0.17639771599999676,10,sqrt,
+chess,max_features-sqrt_max_depth-None_leaf-10,3,0.19744664699999248,10,sqrt,
+chess,max_features-sqrt_max_depth-None_leaf-10,4,0.18594127700001195,10,sqrt,
+chess,max_features-sqrt_max_depth-None_leaf-10,5,0.1884569989999818,10,sqrt,

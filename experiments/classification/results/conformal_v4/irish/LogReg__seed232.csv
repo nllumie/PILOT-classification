@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+irish,LogReg,232,standard,0.1,250,150,100,1.0,83,0.02046690976934251,67,0.02046690976934251,0.96,0.96,0.04,0.0,56,0.9642857142857143,44,0.9545454545454546
+irish,LogReg,232,per_class,0.1,250,150,100,1.0,83,0.020730188236425695,67,0.020949278763873758,0.97,0.97,0.03,0.0,56,0.9642857142857143,44,0.9772727272727273

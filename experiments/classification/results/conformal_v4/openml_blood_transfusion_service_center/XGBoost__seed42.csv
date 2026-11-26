@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+openml_blood_transfusion_service_center,XGBoost,42,standard,0.1,373,225,150,0.7538986354775828,172,0.9535169005393982,53,0.9535169005393982,0.9466666666666667,1.6066666666666667,0.0,0.6066666666666667,114,0.9649122807017544,36,0.8888888888888888
+openml_blood_transfusion_service_center,XGBoost,42,per_class,0.1,373,225,150,0.7538986354775828,172,0.6397653222084045,53,0.9961344574112445,0.8866666666666667,1.68,0.0,0.68,114,0.8859649122807017,36,0.8888888888888888

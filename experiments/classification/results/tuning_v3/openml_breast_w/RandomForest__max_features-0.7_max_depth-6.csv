@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,max_features,max_depth
+openml_breast_w,RandomForest,max_features-0.7_max_depth-6,1,0.1959318000008352,6.520000169984996e-05,0.7,6
+openml_breast_w,RandomForest,max_features-0.7_max_depth-6,2,0.20530210000288207,4.469999112188816e-05,0.7,6
+openml_breast_w,RandomForest,max_features-0.7_max_depth-6,3,0.23420520000217948,4.440000338945538e-05,0.7,6
+openml_breast_w,RandomForest,max_features-0.7_max_depth-6,4,0.21297510000295006,4.260000423528254e-05,0.7,6
+openml_breast_w,RandomForest,max_features-0.7_max_depth-6,5,0.21926080000412185,4.6299988753162324e-05,0.7,6

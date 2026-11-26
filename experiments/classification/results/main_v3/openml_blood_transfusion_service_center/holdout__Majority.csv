@@ -1,0 +1,4 @@
+dataset,model,seed,accuracy,precision,recall,f1_positive,macro_f1,roc_auc,log_loss,fit_seconds,nonconverged_candidates
+openml_blood_transfusion_service_center,Majority,42,0.76,0.0,0.0,0.0,0.4318181818181818,0.5,8.289306334778564,0.001103500006138347,0
+openml_blood_transfusion_service_center,Majority,52,0.76,0.0,0.0,0.0,0.4318181818181818,0.5,8.289306334778564,0.0017771999991964549,0
+openml_blood_transfusion_service_center,Majority,62,0.76,0.0,0.0,0.0,0.4318181818181818,0.5,8.289306334778564,0.001097999993362464,0

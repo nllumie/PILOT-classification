@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,alpha,node_frac
+spambase,RaFFLE,alpha-1.0_node_frac-1.0,1,23.263259499988635,0.0014708999951835722,1.0,1.0
+spambase,RaFFLE,alpha-1.0_node_frac-1.0,2,23.36051359999692,0.0018102000030921772,1.0,1.0
+spambase,RaFFLE,alpha-1.0_node_frac-1.0,3,22.515909299996565,0.0021733999892603606,1.0,1.0
+spambase,RaFFLE,alpha-1.0_node_frac-1.0,4,23.648675099990214,0.002141400007531047,1.0,1.0
+spambase,RaFFLE,alpha-1.0_node_frac-1.0,5,24.421875200001523,0.003159499989124015,1.0,1.0

@@ -1,0 +1,6 @@
+dataset,model,fold,accuracy,precision,recall,f1_positive,macro_f1,roc_auc,log_loss,fit_seconds,nonconverged_candidates
+openml_blood_transfusion_service_center,Majority,1,0.76,0.0,0.0,0.0,0.4318181818181818,0.5,8.289306334778564,0.0009404000011272728,0
+openml_blood_transfusion_service_center,Majority,2,0.76,0.0,0.0,0.0,0.4318181818181818,0.5,8.289306334778564,0.0013730000064242631,0
+openml_blood_transfusion_service_center,Majority,3,0.76,0.0,0.0,0.0,0.4318181818181818,0.5,8.289306334778564,0.0016389000084018335,0
+openml_blood_transfusion_service_center,Majority,4,0.7651006711409396,0.0,0.0,0.0,0.43346007604562736,0.5,8.113135394777677,0.001174200006062165,0
+openml_blood_transfusion_service_center,Majority,5,0.7651006711409396,0.0,0.0,0.0,0.43346007604562736,0.5,8.113135394777677,0.0013709000049857423,0

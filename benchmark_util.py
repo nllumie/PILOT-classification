@@ -1,4 +1,4 @@
-from __future__ import annotations
+﻿from __future__ import annotations
 import time
 import pathlib
 import joblib
@@ -15,8 +15,7 @@ from sklearn.linear_model import Ridge, Lasso
 from sklearn.metrics import r2_score, mean_squared_error, median_absolute_error
 from sklearn.preprocessing import PowerTransformer
 from ucimlrepo import fetch_ucirepo
-from pmlb import fetch_data
-
+from pmlb import fetch_data, regression_dataset_names, classification_dataset_names
 from pilot import CPILOT
 from pilot.c_ensemble import RandomForestCPilot
 
@@ -184,7 +183,7 @@ def _load_uci_data(
     ]
     cat_names = X.columns[cat_ids]
 
-    oh_encoder = OneHotEncoder(sparse_output=False).fit(X[cat_names])
+    oh_encoder = OneHotEncoder(sparse=False).fit(X[cat_names])
 
     X_oh_encoded = pd.concat(
         [
@@ -238,7 +237,14 @@ def _load_pmlb_data(
     ignore_feat: list[str] | None = None,
     logtransform_target: bool = False,
 ) -> Dataset:
-    data = fetch_data(repo_id)
+    matches = [
+        n
+        for n in regression_dataset_names
+        if n == str(repo_id) or n.split("_")[0] == str(repo_id)
+    ]
+    if not matches:
+        raise ValueError(f"PMLB dataset {repo_id} not found in regression names")
+    data = fetch_data(matches[0])
     X = data.drop(columns=["target"])
     date_cols = _get_date_columns(X)
     ignore_feat = ignore_feat + date_cols if ignore_feat is not None else date_cols
@@ -274,7 +280,7 @@ def _load_pmlb_data(
     ]
     cat_names = X.columns[cat_ids]
 
-    oh_encoder = OneHotEncoder(sparse_output=False).fit(X[cat_names])
+    oh_encoder = OneHotEncoder(sparse=False).fit(X[cat_names])
     X_oh_encoded = pd.concat(
         [
             X.drop(columns=cat_names),

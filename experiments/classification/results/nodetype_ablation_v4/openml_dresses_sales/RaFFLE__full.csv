@@ -1,0 +1,6 @@
+dataset,variant,fold,setting,tuning_source,fit_seconds,nodes_con,nodes_lin,nodes_pcon,nodes_plogit,nodes_terminal
+openml_dresses_sales,full,1,alpha-1.0_node_frac-1.0,tuning_v3,1.1657972120001432,0,694,655,0,755
+openml_dresses_sales,full,2,alpha-1.0_node_frac-1.0,tuning_v3,1.0901664779994462,0,695,660,0,760
+openml_dresses_sales,full,3,alpha-0.5_node_frac-1.0,tuning_v3,1.5741053609999653,0,1280,651,6,757
+openml_dresses_sales,full,4,alpha-1.0_node_frac-0.7,tuning_v3,0.9816344130003927,0,641,651,1,752
+openml_dresses_sales,full,5,alpha-1.0_node_frac-0.7,tuning_v3,0.9545690009999817,0,656,659,0,759

@@ -1,0 +1,6 @@
+dataset,variant,fold,setting,tuning_source,fit_seconds,nodes_con,nodes_lin,nodes_pcon,nodes_plogit,nodes_terminal
+openml_ozone_level_8hr,full,1,alpha-0.5_node_frac-1.0,tuning_v3,12.027783842000645,0,814,529,178,807
+openml_ozone_level_8hr,full,2,alpha-0.01_node_frac-1.0,tuning_v3,9.990756551999766,0,258,137,3043,3280
+openml_ozone_level_8hr,full,3,alpha-0.01_node_frac-1.0,tuning_v3,10.567217928999526,0,276,129,3034,3263
+openml_ozone_level_8hr,full,4,alpha-1.0_node_frac-1.0,tuning_v3,12.657276072000059,0,704,613,59,772
+openml_ozone_level_8hr,full,5,alpha-0.5_node_frac-1.0,tuning_v3,12.137064003999512,0,875,518,219,837

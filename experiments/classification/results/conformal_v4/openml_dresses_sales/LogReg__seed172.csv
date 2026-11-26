@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+openml_dresses_sales,LogReg,172,standard,0.1,250,150,100,0.6075533661740558,87,0.9876162664757099,63,0.9876162664757099,0.95,1.82,0.0,0.82,58,0.9655172413793104,42,0.9285714285714286
+openml_dresses_sales,LogReg,172,per_class,0.1,250,150,100,0.6075533661740558,87,0.9859824197195262,63,0.9885946109907822,0.95,1.81,0.0,0.81,58,0.9655172413793104,42,0.9285714285714286

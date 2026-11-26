@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,max_features,max_depth
+openml_dresses_sales,RandomForest,max_features-0.7_max_depth-6,1,0.331970100000035,0.0003077000001212582,0.7,6
+openml_dresses_sales,RandomForest,max_features-0.7_max_depth-6,2,0.244387500002631,0.0002764999953797087,0.7,6
+openml_dresses_sales,RandomForest,max_features-0.7_max_depth-6,3,0.24855350000143517,0.00021130000823177397,0.7,6
+openml_dresses_sales,RandomForest,max_features-0.7_max_depth-6,4,0.24747140001272783,0.00023890000011306256,0.7,6
+openml_dresses_sales,RandomForest,max_features-0.7_max_depth-6,5,0.2417834999941988,0.0004194999928586185,0.7,6

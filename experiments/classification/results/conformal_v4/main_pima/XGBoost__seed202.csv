@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+main_pima,XGBoost,202,standard,0.1,383,231,154,0.7851851851851852,150,0.8690747618675232,81,0.8690747618675232,0.8766233766233766,1.3246753246753247,0.0,0.3246753246753247,100,0.92,54,0.7962962962962963
+main_pima,XGBoost,202,per_class,0.1,383,231,154,0.7851851851851852,150,0.7088453769683838,81,0.9561681672930717,0.8571428571428571,1.3376623376623376,0.0,0.33766233766233766,100,0.87,54,0.8333333333333334

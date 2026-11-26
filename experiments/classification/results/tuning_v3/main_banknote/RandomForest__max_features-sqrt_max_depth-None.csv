@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,max_features,max_depth
+main_banknote,RandomForest,max_features-sqrt_max_depth-None,1,0.26540099999692757,6.0999998822808266e-05,sqrt,
+main_banknote,RandomForest,max_features-sqrt_max_depth-None,2,0.2297658000024967,4.939999780617654e-05,sqrt,
+main_banknote,RandomForest,max_features-sqrt_max_depth-None,3,0.2588639999885345,4.630000330507755e-05,sqrt,
+main_banknote,RandomForest,max_features-sqrt_max_depth-None,4,0.25250360000063665,9.760000102687627e-05,sqrt,
+main_banknote,RandomForest,max_features-sqrt_max_depth-None,5,0.24180110001179855,4.5599997974932194e-05,sqrt,

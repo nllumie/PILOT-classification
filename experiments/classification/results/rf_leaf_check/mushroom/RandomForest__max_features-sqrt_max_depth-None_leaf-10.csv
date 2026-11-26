@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+mushroom,max_features-sqrt_max_depth-None_leaf-10,1,0.35333443299998635,10,sqrt,
+mushroom,max_features-sqrt_max_depth-None_leaf-10,2,0.2987413740000875,10,sqrt,
+mushroom,max_features-sqrt_max_depth-None_leaf-10,3,0.31141251199994713,10,sqrt,
+mushroom,max_features-sqrt_max_depth-None_leaf-10,4,0.3260805979999759,10,sqrt,
+mushroom,max_features-sqrt_max_depth-None_leaf-10,5,0.33486660000005486,10,sqrt,

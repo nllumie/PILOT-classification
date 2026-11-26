@@ -1,0 +1,6 @@
+dataset,seed,model,fold,n_rows,n_features,accuracy,precision,recall,f1_positive,macro_f1,roc_auc,log_loss,fit_seconds
+analcatdata_creditscore,62,RandomForest,1,100,6,1.0,1.0,1.0,1.0,1.0,1.0,0.18073389748432728,0.05831241800001408
+analcatdata_creditscore,62,RandomForest,2,100,6,1.0,1.0,1.0,1.0,1.0,1.0,0.19136143360361715,0.05902322400004323
+analcatdata_creditscore,62,RandomForest,3,100,6,1.0,1.0,1.0,1.0,1.0,1.0,0.20421754339794163,0.05911107500003254
+analcatdata_creditscore,62,RandomForest,4,100,6,0.95,0.8571428571428571,1.0,0.9230769230769231,0.9430199430199431,0.9642857142857142,0.23706994942318013,0.05826321500001086
+analcatdata_creditscore,62,RandomForest,5,100,6,1.0,1.0,1.0,1.0,1.0,1.0,0.17968385029148223,0.057878802000004725

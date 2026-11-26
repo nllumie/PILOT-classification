@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+openml_ilpd,max_features-0.7_max_depth-20_leaf-20,1,0.13134740400005285,20,0.7,20
+openml_ilpd,max_features-0.7_max_depth-20_leaf-20,2,0.13652349499989214,20,0.7,20
+openml_ilpd,max_features-0.7_max_depth-20_leaf-20,3,0.1317196380000496,20,0.7,20
+openml_ilpd,max_features-0.7_max_depth-20_leaf-20,4,0.13981417099989812,20,0.7,20
+openml_ilpd,max_features-0.7_max_depth-20_leaf-20,5,0.13105567299999166,20,0.7,20

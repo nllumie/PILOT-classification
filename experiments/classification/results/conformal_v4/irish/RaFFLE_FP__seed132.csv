@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+irish,RaFFLE_FP,132,standard,0.1,250,150,100,1.0,83,0.030781302372281494,67,0.030781302372281494,0.89,0.89,0.11,0.0,56,0.9464285714285714,44,0.8181818181818182
+irish,RaFFLE_FP,132,per_class,0.1,250,150,100,1.0,83,0.017674682132898578,67,0.03443807691220768,0.87,0.87,0.13,0.0,56,0.8928571428571429,44,0.8409090909090909

@@ -1,0 +1,6 @@
+dataset,model,fold,accuracy,precision,recall,f1_positive,macro_f1,roc_auc,log_loss,balanced_accuracy,mcc,fit_seconds,threshold,nonconverged_candidates
+mushroom,RandomForest_thr,1,1.0,1.0,1.0,1.0,1.0,1.0,0.004051709507625141,1.0,1.0,0.38032309999107383,0.2,0
+mushroom,RandomForest_thr,2,1.0,1.0,1.0,1.0,1.0,0.9999999999999999,0.002885748686952962,1.0,1.0,0.3783835999929579,0.21,0
+mushroom,RandomForest_thr,3,1.0,1.0,1.0,1.0,1.0,1.0,0.004135976331025389,1.0,1.0,0.4665284999937285,0.26,0
+mushroom,RandomForest_thr,4,1.0,1.0,1.0,1.0,1.0,1.0,0.003131381968588895,1.0,1.0,0.6102838999941014,0.13,0
+mushroom,RandomForest_thr,5,1.0,1.0,1.0,1.0,1.0,1.0,0.004884525536701346,1.0,1.0,0.5064153999992413,0.23,0

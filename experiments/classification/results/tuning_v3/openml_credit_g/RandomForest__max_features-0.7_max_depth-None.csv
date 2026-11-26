@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,max_features,max_depth
+openml_credit_g,RandomForest,max_features-0.7_max_depth-None,1,0.38160269999934826,0.0003232000017305836,0.7,
+openml_credit_g,RandomForest,max_features-0.7_max_depth-None,2,0.4189673000073526,0.00026330001128371805,0.7,
+openml_credit_g,RandomForest,max_features-0.7_max_depth-None,3,0.42226839999784715,0.00015979999443516135,0.7,
+openml_credit_g,RandomForest,max_features-0.7_max_depth-None,4,0.35912459999963176,0.00020870000298600644,0.7,
+openml_credit_g,RandomForest,max_features-0.7_max_depth-None,5,0.3952123999915784,0.00020049999875482172,0.7,

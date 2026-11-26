@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,alpha,node_frac
+openml_qsar_biodeg,RaFFLE,alpha-0.01_node_frac-1.0,1,4.104004599998007,0.00018339999951422215,0.01,1.0
+openml_qsar_biodeg,RaFFLE,alpha-0.01_node_frac-1.0,2,4.276141100010136,0.0003037000133190304,0.01,1.0
+openml_qsar_biodeg,RaFFLE,alpha-0.01_node_frac-1.0,3,4.137788099993486,0.00016969999705906957,0.01,1.0
+openml_qsar_biodeg,RaFFLE,alpha-0.01_node_frac-1.0,4,4.135357099992689,0.0001545999984955415,0.01,1.0
+openml_qsar_biodeg,RaFFLE,alpha-0.01_node_frac-1.0,5,4.342948899997282,0.00015920000441838056,0.01,1.0

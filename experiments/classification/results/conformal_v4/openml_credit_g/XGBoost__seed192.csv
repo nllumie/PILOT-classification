@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+openml_credit_g,XGBoost,192,standard,0.1,500,300,200,0.791547619047619,210,0.9271246194839478,90,0.9271246194839478,0.93,1.415,0.0,0.415,140,1.0,60,0.7666666666666667
+openml_credit_g,XGBoost,192,per_class,0.1,500,300,200,0.791547619047619,210,0.6962544918060303,90,0.984365064650774,0.94,1.555,0.0,0.555,140,0.9357142857142857,60,0.95

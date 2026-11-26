@@ -1,0 +1,6 @@
+dataset,model,fold,accuracy,precision,recall,f1_positive,macro_f1,roc_auc,log_loss,fit_seconds,nonconverged_candidates
+irish,DecisionTree,1,1.0,1.0,1.0,1.0,1.0,1.0,9.992007221626413e-16,0.008161800011293963,0
+irish,DecisionTree,2,1.0,1.0,1.0,1.0,1.0,1.0,9.992007221626413e-16,0.00221649999730289,0
+irish,DecisionTree,3,1.0,1.0,1.0,1.0,1.0,1.0,9.992007221626413e-16,0.005488900002092123,0
+irish,DecisionTree,4,1.0,1.0,1.0,1.0,1.0,1.0,9.992007221626413e-16,0.002748099999735132,0
+irish,DecisionTree,5,1.0,1.0,1.0,1.0,1.0,1.0,9.992007221626413e-16,0.001589599996805191,0

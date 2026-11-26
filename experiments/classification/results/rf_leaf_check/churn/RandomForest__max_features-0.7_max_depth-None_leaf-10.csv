@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+churn,max_features-0.7_max_depth-None_leaf-10,1,2.158599413000019,10,0.7,
+churn,max_features-0.7_max_depth-None_leaf-10,2,2.2321349449999843,10,0.7,
+churn,max_features-0.7_max_depth-None_leaf-10,3,2.2267577100000153,10,0.7,
+churn,max_features-0.7_max_depth-None_leaf-10,4,2.167626159000008,10,0.7,
+churn,max_features-0.7_max_depth-None_leaf-10,5,2.209673753000004,10,0.7,

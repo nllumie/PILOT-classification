@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,colsample_bynode,max_depth
+openml_ozone_level_8hr,XGBoost,colsample_bynode-1.0_max_depth-20,1,1.3782214000093518,2.8498054999945452,1.0,20
+openml_ozone_level_8hr,XGBoost,colsample_bynode-1.0_max_depth-20,2,1.368482399993809,2.935333700006595,1.0,20
+openml_ozone_level_8hr,XGBoost,colsample_bynode-1.0_max_depth-20,3,1.2993273000029149,2.8286594999954104,1.0,20
+openml_ozone_level_8hr,XGBoost,colsample_bynode-1.0_max_depth-20,4,1.2356733000051463,2.6231996999995317,1.0,20
+openml_ozone_level_8hr,XGBoost,colsample_bynode-1.0_max_depth-20,5,1.367875500000082,2.7651889999979176,1.0,20

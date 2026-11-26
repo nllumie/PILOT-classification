@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+hypothyroid,RaFFLE_FP,232,standard,0.1,1581,949,633,0.987396351575456,904,0.09433140498114834,45,0.09433140498114834,0.9004739336492891,0.9020537124802528,0.09794628751974724,0.0,603,0.9436152570480929,30,0.03333333333333333
+hypothyroid,RaFFLE_FP,232,per_class,0.1,1581,949,633,0.987396351575456,904,0.04756007035544185,45,0.8323018594692548,0.8957345971563981,0.9241706161137441,0.07582938388625593,0.0,603,0.8938640132669984,30,0.9333333333333333

@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,n_features,alpha,node_frac
+chess,RaFFLE,alpha-0.5_node_frac-1.0,1,12.607407413000146,0.00021326599971871474,38,0.5,1.0
+chess,RaFFLE,alpha-0.5_node_frac-1.0,2,13.454495113000121,0.00018758299984256155,38,0.5,1.0
+chess,RaFFLE,alpha-0.5_node_frac-1.0,3,13.521898758000134,0.00020670200001404737,38,0.5,1.0
+chess,RaFFLE,alpha-0.5_node_frac-1.0,4,13.922318461000032,0.00019971500023530098,38,0.5,1.0
+chess,RaFFLE,alpha-0.5_node_frac-1.0,5,13.598082924999744,0.00017986600005315267,38,0.5,1.0

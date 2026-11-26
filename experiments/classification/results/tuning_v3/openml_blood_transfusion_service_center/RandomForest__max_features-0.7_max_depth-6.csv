@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,max_features,max_depth
+openml_blood_transfusion_service_center,RandomForest,max_features-0.7_max_depth-6,1,0.19307439999829512,3.979999746661633e-05,0.7,6
+openml_blood_transfusion_service_center,RandomForest,max_features-0.7_max_depth-6,2,0.17650430000503547,3.890000516548753e-05,0.7,6
+openml_blood_transfusion_service_center,RandomForest,max_features-0.7_max_depth-6,3,0.17703749999054708,5.059999239165336e-05,0.7,6
+openml_blood_transfusion_service_center,RandomForest,max_features-0.7_max_depth-6,4,0.18094759999075904,3.710000601131469e-05,0.7,6
+openml_blood_transfusion_service_center,RandomForest,max_features-0.7_max_depth-6,5,0.22159760000067763,3.849998756777495e-05,0.7,6

@@ -1,0 +1,32 @@
+dataset,rows,features_v3,features,minority_rows,minority_share,missing_values,source,nominal,reviewed,encoding_v3,encoding_v4
+irish,500,5,17,222,0.444,0,PMLB,2,True,"integer codes, used as numbers","one-hot (nominal), rest unchanged"
+openml_dresses_sales,500,165,165,210,0.42,0,OpenML 23381,11,True,one-hot at download,unchanged
+openml_cylinder_bands,540,172,172,228,0.422,521,OpenML 6332,19,True,one-hot at download,unchanged
+main_breast_cancer_wdbc,569,30,30,212,0.373,0,scikit-learn,0,True,numeric,unchanged
+openml_ilpd,583,10,10,167,0.286,0,OpenML 1480,1,True,one-hot at download,unchanged
+profb,672,9,14,224,0.333,0,PMLB,2,False,"integer codes, used as numbers","one-hot (nominal), rest unchanged"
+openml_credit_approval,690,48,48,307,0.445,25,OpenML 29,9,True,one-hot at download,unchanged
+openml_breast_w,699,9,9,241,0.345,16,OpenML 15,0,True,numeric,unchanged
+openml_blood_transfusion_service_center,748,4,4,178,0.238,0,OpenML 1464,0,True,numeric,unchanged
+main_pima,768,8,8,268,0.349,652,OpenML 37,0,True,numeric,unchanged
+tic_tac_toe,958,9,27,332,0.347,0,PMLB,9,False,"integer codes, used as numbers","one-hot (nominal), rest unchanged"
+tokyo1,959,44,44,346,0.361,0,PMLB,0,False,numeric,unchanged
+openml_credit_g,1000,59,59,300,0.3,0,OpenML 31,13,True,one-hot at download,unchanged
+openml_qsar_biodeg,1055,41,41,356,0.337,0,OpenML 1494,0,True,numeric,unchanged
+main_banknote,1372,4,4,610,0.445,0,UCI 267,0,True,numeric,unchanged
+openml_pc4,1458,37,37,178,0.122,0,OpenML 1049,0,True,numeric,unchanged
+openml_pc3,1563,37,37,160,0.102,0,OpenML 1050,0,True,numeric,unchanged
+openml_kc1,2109,21,21,326,0.155,0,OpenML 1067,0,True,numeric,unchanged
+openml_ozone_level_8hr,2534,72,72,160,0.063,0,OpenML 1487,0,True,numeric,unchanged
+hypothyroid,3163,25,27,151,0.048,0,PMLB,1,False,"integer codes, used as numbers","one-hot (nominal), rest unchanged"
+chess,3196,36,38,1527,0.478,0,PMLB,1,True,"integer codes, used as numbers","one-hot (nominal), rest unchanged"
+openml_Internet_Advertisements,3279,1558,1558,459,0.14,0,OpenML 40978,1555,True,one-hot at download,unchanged
+openml_Bioresponse,3751,1776,1776,1717,0.458,0,OpenML 4134,0,True,numeric,unchanged
+openml_sick,3772,34,34,231,0.061,5914,OpenML 38,22,True,one-hot at download,unchanged
+spambase,4601,57,57,1813,0.394,0,PMLB,0,False,numeric,unchanged
+openml_wilt,4839,5,5,261,0.054,0,OpenML 40983,0,True,numeric,unchanged
+churn,5000,20,31,707,0.141,0,PMLB,2,False,"integer codes, used as numbers","one-hot (nominal), rest unchanged"
+phoneme,5404,5,5,1586,0.293,0,PMLB,0,False,numeric,unchanged
+clean2,6598,168,168,1017,0.154,0,PMLB,0,False,numeric,unchanged
+mushroom,8124,22,111,3916,0.482,0,PMLB,16,True,"integer codes, used as numbers","one-hot (nominal), rest unchanged"
+coil2000,9822,85,606,586,0.06,0,PMLB,79,False,"integer codes, used as numbers","one-hot (nominal), rest unchanged"

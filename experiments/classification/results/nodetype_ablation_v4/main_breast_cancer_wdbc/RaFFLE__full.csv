@@ -1,0 +1,6 @@
+dataset,variant,fold,setting,tuning_source,fit_seconds,nodes_con,nodes_lin,nodes_pcon,nodes_plogit,nodes_terminal
+main_breast_cancer_wdbc,full,1,alpha-1.0_node_frac-1.0,tuning_v3,1.8343242079999982,0,375,631,3,734
+main_breast_cancer_wdbc,full,2,alpha-0.5_node_frac-0.7,tuning_v3,1.2977751219996208,0,349,551,40,691
+main_breast_cancer_wdbc,full,3,alpha-1.0_node_frac-0.7,tuning_v3,1.1498009779998029,0,342,633,3,736
+main_breast_cancer_wdbc,full,4,alpha-1.0_node_frac-1.0,tuning_v3,1.8365893939999296,0,368,627,2,729
+main_breast_cancer_wdbc,full,5,alpha-1.0_node_frac-0.7,tuning_v3,1.4703714930001297,0,387,635,3,738

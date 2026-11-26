@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,colsample_bynode,max_depth
+openml_Internet_Advertisements,XGBoost,colsample_bynode-1.0_max_depth-6,1,4.04537629999686,8.857963200003724,1.0,6
+openml_Internet_Advertisements,XGBoost,colsample_bynode-1.0_max_depth-6,2,3.793621400007396,8.781213199996273,1.0,6
+openml_Internet_Advertisements,XGBoost,colsample_bynode-1.0_max_depth-6,3,3.5815694999910193,8.52326709999761,1.0,6
+openml_Internet_Advertisements,XGBoost,colsample_bynode-1.0_max_depth-6,4,4.9478521999990335,9.225514699995983,1.0,6
+openml_Internet_Advertisements,XGBoost,colsample_bynode-1.0_max_depth-6,5,3.6517351000074996,8.404453800001647,1.0,6

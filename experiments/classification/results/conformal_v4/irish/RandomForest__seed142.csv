@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+irish,RandomForest,142,standard,0.1,250,150,100,0.9983766233766234,83,0.2800170643502109,67,0.2800170643502109,0.9,0.9,0.1,0.0,56,0.9285714285714286,44,0.8636363636363636
+irish,RandomForest,142,per_class,0.1,250,150,100,0.9983766233766234,83,0.32685376066654614,67,0.25503303945041156,0.92,0.92,0.08,0.0,56,0.9642857142857143,44,0.8636363636363636

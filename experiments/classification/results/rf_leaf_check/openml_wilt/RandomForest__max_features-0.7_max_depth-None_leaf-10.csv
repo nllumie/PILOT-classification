@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+openml_wilt,max_features-0.7_max_depth-None_leaf-10,1,0.45092590500007645,10,0.7,
+openml_wilt,max_features-0.7_max_depth-None_leaf-10,2,0.48751004199993986,10,0.7,
+openml_wilt,max_features-0.7_max_depth-None_leaf-10,3,0.4918296599998939,10,0.7,
+openml_wilt,max_features-0.7_max_depth-None_leaf-10,4,0.4941493599999376,10,0.7,
+openml_wilt,max_features-0.7_max_depth-None_leaf-10,5,0.4783659090001038,10,0.7,

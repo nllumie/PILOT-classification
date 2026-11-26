@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+tic_tac_toe,RandomForest,212,standard,0.1,478,288,192,0.9496119402985075,188,0.5656313665205651,100,0.5656313665205651,0.875,1.1145833333333333,0.0,0.11458333333333333,125,1.0,67,0.6417910447761194
+tic_tac_toe,RandomForest,212,per_class,0.1,478,288,192,0.9496119402985075,188,0.37449579219519646,100,0.6663818272370905,0.8802083333333334,1.046875,0.0,0.046875,125,0.896,67,0.8507462686567164

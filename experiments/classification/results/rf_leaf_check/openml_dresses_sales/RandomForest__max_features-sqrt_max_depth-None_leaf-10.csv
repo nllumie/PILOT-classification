@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+openml_dresses_sales,max_features-sqrt_max_depth-None_leaf-10,1,0.11525947199993425,10,sqrt,
+openml_dresses_sales,max_features-sqrt_max_depth-None_leaf-10,2,0.1165085210000143,10,sqrt,
+openml_dresses_sales,max_features-sqrt_max_depth-None_leaf-10,3,0.11540202800006227,10,sqrt,
+openml_dresses_sales,max_features-sqrt_max_depth-None_leaf-10,4,0.1273407500000303,10,sqrt,
+openml_dresses_sales,max_features-sqrt_max_depth-None_leaf-10,5,0.11758261500017397,10,sqrt,

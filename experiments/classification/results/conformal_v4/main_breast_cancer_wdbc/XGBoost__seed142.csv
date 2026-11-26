@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+main_breast_cancer_wdbc,XGBoost,142,standard,0.1,284,171,114,0.9828042328042327,107,0.21976840496063232,64,0.21976840496063232,0.9210526315789473,0.9385964912280702,0.06140350877192982,0.0,72,0.9166666666666666,42,0.9285714285714286
+main_breast_cancer_wdbc,XGBoost,142,per_class,0.1,284,171,114,0.9828042328042327,107,0.21976840496063232,64,0.46680063009262085,0.9210526315789473,0.9649122807017544,0.03508771929824561,0.0,72,0.9166666666666666,42,0.9285714285714286

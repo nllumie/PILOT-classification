@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,n_rounds,inner_rounds,feature_fraction_bynode,num_leaves,learning_rate,min_child_samples
+openml_ilpd,LightGBM,feature_fraction_bynode-0.7_num_leaves-31_learning_rate-0.1_min_child_samples-20,1,0.008128399997076485,0.046961299995018635,14,18 13 10,0.7,31,0.1,20
+openml_ilpd,LightGBM,feature_fraction_bynode-0.7_num_leaves-31_learning_rate-0.1_min_child_samples-20,2,0.009161900001345202,0.04376770000089891,16,19 10 20,0.7,31,0.1,20
+openml_ilpd,LightGBM,feature_fraction_bynode-0.7_num_leaves-31_learning_rate-0.1_min_child_samples-20,3,0.010086000002047513,0.045877299999119714,21,19 25 18,0.7,31,0.1,20
+openml_ilpd,LightGBM,feature_fraction_bynode-0.7_num_leaves-31_learning_rate-0.1_min_child_samples-20,4,0.008722600003238767,0.043798600003356114,17,31 10 11,0.7,31,0.1,20
+openml_ilpd,LightGBM,feature_fraction_bynode-0.7_num_leaves-31_learning_rate-0.1_min_child_samples-20,5,0.008581299996876623,0.04469769999559503,18,12 18 25,0.7,31,0.1,20

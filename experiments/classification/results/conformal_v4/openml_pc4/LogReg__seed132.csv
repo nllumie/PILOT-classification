@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+openml_pc4,LogReg,132,standard,0.1,728,438,292,0.9122178819444444,385,0.532961809331237,53,0.532961809331237,0.9178082191780822,1.0102739726027397,0.0,0.010273972602739725,256,0.98828125,36,0.4166666666666667
+openml_pc4,LogReg,132,per_class,0.1,728,438,292,0.9122178819444444,385,0.27082931928762954,53,0.9491507158389748,0.9315068493150684,1.2671232876712328,0.0,0.2671232876712329,256,0.9296875,36,0.9444444444444444

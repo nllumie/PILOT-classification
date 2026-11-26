@@ -1,0 +1,6 @@
+dataset,model,fold,accuracy,precision,recall,f1_positive,macro_f1,roc_auc,log_loss,balanced_accuracy,mcc,fit_seconds,threshold,nonconverged_candidates
+mushroom,XGBoost_thr,1,1.0,1.0,1.0,1.0,1.0,1.0,0.0004965416908458932,1.0,1.0,0.8795048000029055,0.05,0
+mushroom,XGBoost_thr,2,1.0,1.0,1.0,1.0,1.0,1.0,0.000495411026853477,1.0,1.0,0.9452404999901773,0.05,0
+mushroom,XGBoost_thr,3,1.0,1.0,1.0,1.0,1.0,1.0,0.0005635723382393525,1.0,1.0,0.8070453999971505,0.05,0
+mushroom,XGBoost_thr,4,1.0,1.0,1.0,1.0,1.0,1.0,0.0005545692964392052,1.0,1.0,0.7383093000098597,0.05,0
+mushroom,XGBoost_thr,5,1.0,1.0,1.0,1.0,1.0,1.0,0.000568747527173902,1.0,1.0,0.7481132999964757,0.05,0

@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,alpha,node_frac
+openml_ozone_level_8hr,RaFFLE,alpha-0.5_node_frac-1.0,1,19.34136099999887,0.0010130000009667128,0.5,1.0
+openml_ozone_level_8hr,RaFFLE,alpha-0.5_node_frac-1.0,2,17.615101599993068,0.0009015999967232347,0.5,1.0
+openml_ozone_level_8hr,RaFFLE,alpha-0.5_node_frac-1.0,3,17.87998389999848,0.001153699995484203,0.5,1.0
+openml_ozone_level_8hr,RaFFLE,alpha-0.5_node_frac-1.0,4,17.710934099988663,0.0013601999962702394,0.5,1.0
+openml_ozone_level_8hr,RaFFLE,alpha-0.5_node_frac-1.0,5,19.117098499991698,0.0012398999970173463,0.5,1.0

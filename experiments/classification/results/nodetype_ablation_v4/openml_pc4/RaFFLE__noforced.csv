@@ -1,0 +1,6 @@
+dataset,variant,fold,setting,tuning_source,fit_seconds,nodes_con,nodes_lin,nodes_pcon,nodes_plogit,nodes_terminal
+openml_pc4,noforced,1,alpha-0.01_node_frac-0.7,tuning_v3,1.8849450309999156,0,289,50,2694,2844
+openml_pc4,noforced,2,alpha-0.01_node_frac-1.0,tuning_v3,2.420206101000076,0,292,77,2587,2764
+openml_pc4,noforced,3,alpha-0.01_node_frac-0.7,tuning_v3,1.8383709009995073,0,315,62,2568,2730
+openml_pc4,noforced,4,alpha-0.5_node_frac-0.7,tuning_v3,1.4310865489997013,0,409,139,195,434
+openml_pc4,noforced,5,alpha-0.01_node_frac-1.0,tuning_v3,1.951540178999494,0,293,54,2612,2766

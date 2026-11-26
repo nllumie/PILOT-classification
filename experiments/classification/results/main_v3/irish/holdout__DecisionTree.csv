@@ -1,0 +1,4 @@
+dataset,model,seed,accuracy,precision,recall,f1_positive,macro_f1,roc_auc,log_loss,fit_seconds,nonconverged_candidates
+irish,DecisionTree,42,1.0,1.0,1.0,1.0,1.0,1.0,9.992007221626413e-16,0.004034800003864802,0
+irish,DecisionTree,52,1.0,1.0,1.0,1.0,1.0,1.0,9.992007221626413e-16,0.002205500000854954,0
+irish,DecisionTree,62,1.0,1.0,1.0,1.0,1.0,1.0,9.992007221626413e-16,0.0016903000068850815,0

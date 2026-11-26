@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+openml_ozone_level_8hr,RaFFLE_FP,152,standard,0.1,1266,761,507,0.9119736842105264,713,0.2519548679153061,48,0.2519548679153061,0.8816568047337278,0.9230769230769231,0.07692307692307693,0.0,475,0.9410526315789474,32,0.0
+openml_ozone_level_8hr,RaFFLE_FP,152,per_class,0.1,1266,761,507,0.9119736842105264,713,0.13297483807286126,48,0.9554287865868573,0.8777120315581854,1.1637080867850098,0.0,0.16370808678500987,475,0.871578947368421,32,0.96875

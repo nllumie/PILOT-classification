@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,n_features,alpha,node_frac
+mushroom,RaFFLE,alpha-1.0_node_frac-1.0,1,27.379992978000246,0.001371845999983634,111,1.0,1.0
+mushroom,RaFFLE,alpha-1.0_node_frac-1.0,2,25.651043220000247,0.0014919069999450585,111,1.0,1.0
+mushroom,RaFFLE,alpha-1.0_node_frac-1.0,3,27.987427133999972,0.001154964999841468,111,1.0,1.0
+mushroom,RaFFLE,alpha-1.0_node_frac-1.0,4,28.708074796000346,0.0011019150001629896,111,1.0,1.0
+mushroom,RaFFLE,alpha-1.0_node_frac-1.0,5,24.278728537000006,0.0012429079997673398,111,1.0,1.0

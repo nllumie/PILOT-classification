@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,alpha,node_frac
+openml_breast_w,RaFFLE,alpha-1.0_node_frac-1.0,1,1.6452798999962397,3.819999983534217e-05,1.0,1.0
+openml_breast_w,RaFFLE,alpha-1.0_node_frac-1.0,2,1.743358099993202,4.189999890513718e-05,1.0,1.0
+openml_breast_w,RaFFLE,alpha-1.0_node_frac-1.0,3,1.6339286000002176,4.9299997044727206e-05,1.0,1.0
+openml_breast_w,RaFFLE,alpha-1.0_node_frac-1.0,4,1.8002282000088599,4.400000034365803e-05,1.0,1.0
+openml_breast_w,RaFFLE,alpha-1.0_node_frac-1.0,5,1.683770599993295,5.9999991208314896e-05,1.0,1.0

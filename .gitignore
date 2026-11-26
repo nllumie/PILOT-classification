@@ -22,7 +22,35 @@ Data_smoke/
 *.pyd
 *.dll
 *.so
-experiments/classification/results/
+# CSCI447P013 submission: keep only the saved results that CSCI447P013.ipynb reads
+experiments/classification/results/*
+!experiments/classification/results/benchmark_v2/
+!experiments/classification/results/benchmark_v2_cpp/
+!experiments/classification/results/conformal_v4/
+!experiments/classification/results/main_v3/
+!experiments/classification/results/nodetype_ablation_v4/
+!experiments/classification/results/rf_leaf_check/
+!experiments/classification/results/tuning_v3/
+!experiments/classification/results/tuning_v4/
+!experiments/classification/results/xgb_es_v4/
+!experiments/classification/results/lgbm_es/
+!experiments/classification/results/pmlb_v2/
 experiments/classification/outputs/
 step7_interpretability/models.joblib
 step7_interpretability/models.joblib
+
+# CSCI447P013 submission: keep the cached arrays of the 31 classification datasets
+!Data/main_cache/
+!Data/openml_cache/
+!Data/pmlb_classification/
+
+# CSCI447P013 submission: local files not needed in the repository
+.claude/
+*.tgz
+*.md5
+*.pdb
+*.lib
+*.bak_before_submission
+submission/
+CSCI447P013_review2_before.ipynb
+CSCI447P013_saved_23nov.ipynb

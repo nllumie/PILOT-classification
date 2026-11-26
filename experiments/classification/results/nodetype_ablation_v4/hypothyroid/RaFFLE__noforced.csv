@@ -1,0 +1,6 @@
+dataset,variant,fold,setting,tuning_source,fit_seconds,nodes_con,nodes_lin,nodes_pcon,nodes_plogit,nodes_terminal
+hypothyroid,noforced,1,alpha-0.01_node_frac-1.0,tuning_v4,2.652585632999944,0,378,21,1710,1831
+hypothyroid,noforced,2,alpha-0.01_node_frac-1.0,tuning_v4,2.7373795690000406,1,325,16,1585,1700
+hypothyroid,noforced,3,alpha-0.01_node_frac-1.0,tuning_v4,2.5931664520003324,4,343,31,1694,1821
+hypothyroid,noforced,4,alpha-0.01_node_frac-1.0,tuning_v4,2.6741070459993352,0,263,27,1654,1781
+hypothyroid,noforced,5,alpha-0.01_node_frac-0.7,tuning_v4,2.3864509810000527,2,396,36,1638,1772

@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,max_features,max_depth
+main_pima,RandomForest,max_features-1.0_max_depth-None,1,0.2518142000044463,4.259998968336731e-05,1.0,
+main_pima,RandomForest,max_features-1.0_max_depth-None,2,0.2722102999978233,4.460000491235405e-05,1.0,
+main_pima,RandomForest,max_features-1.0_max_depth-None,3,0.252074599993648,4.0799990529194474e-05,1.0,
+main_pima,RandomForest,max_features-1.0_max_depth-None,4,0.2736220999940997,3.949999518226832e-05,1.0,
+main_pima,RandomForest,max_features-1.0_max_depth-None,5,0.29427169999689795,4.230000195093453e-05,1.0,

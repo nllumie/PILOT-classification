@@ -1,0 +1,6 @@
+dataset,variant,fold,setting,tuning_source,fit_seconds,nodes_con,nodes_lin,nodes_pcon,nodes_plogit,nodes_terminal
+main_banknote,full,1,alpha-0.5_node_frac-1.0,tuning_v3,1.3430837470004917,0,595,381,172,653
+main_banknote,full,2,alpha-1.0_node_frac-0.7,tuning_v3,1.1527434489998996,0,626,464,142,706
+main_banknote,full,3,alpha-0.01_node_frac-1.0,tuning_v3,0.8964600799999971,0,63,7,1093,1200
+main_banknote,full,4,alpha-0.5_node_frac-1.0,tuning_v3,1.2463415259999238,0,614,288,203,591
+main_banknote,full,5,alpha-0.5_node_frac-1.0,tuning_v3,1.3512987869999051,0,572,371,189,660

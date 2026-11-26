@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+tic_tac_toe,RaFFLE_FP,112,standard,0.1,478,288,192,0.9188059701492537,188,0.5387446331406183,100,0.5387446331406183,0.8489583333333334,1.0833333333333333,0.0,0.08333333333333333,125,0.984,67,0.5970149253731343
+tic_tac_toe,RaFFLE_FP,112,per_class,0.1,478,288,192,0.9188059701492537,188,0.4383145524246488,100,0.610172108451092,0.875,1.09375,0.0,0.09375,125,0.896,67,0.835820895522388

@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,n_rounds,inner_rounds,feature_fraction_bynode,num_leaves,learning_rate,min_child_samples
+hypothyroid,LightGBM,feature_fraction_bynode-1.0_num_leaves-31_learning_rate-0.03_min_child_samples-5,1,0.10177380000095582,0.4092898000017158,96,71 71 146,1.0,31,0.03,5
+hypothyroid,LightGBM,feature_fraction_bynode-1.0_num_leaves-31_learning_rate-0.03_min_child_samples-5,2,0.08797839999897406,0.34975710000435356,99,60 110 126,1.0,31,0.03,5
+hypothyroid,LightGBM,feature_fraction_bynode-1.0_num_leaves-31_learning_rate-0.03_min_child_samples-5,3,0.07004710000182968,0.2832622999994783,78,99 49 86,1.0,31,0.03,5
+hypothyroid,LightGBM,feature_fraction_bynode-1.0_num_leaves-31_learning_rate-0.03_min_child_samples-5,4,0.06633730000612559,0.32844699999986915,78,67 68 99,1.0,31,0.03,5
+hypothyroid,LightGBM,feature_fraction_bynode-1.0_num_leaves-31_learning_rate-0.03_min_child_samples-5,5,0.058646600002248306,0.25836229999549687,68,78 59 67,1.0,31,0.03,5

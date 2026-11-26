@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+openml_qsar_biodeg,max_features-1.0_max_depth-20_leaf-10,1,0.4859057109999867,10,1.0,20
+openml_qsar_biodeg,max_features-1.0_max_depth-20_leaf-10,2,0.48450660799994694,10,1.0,20
+openml_qsar_biodeg,max_features-1.0_max_depth-20_leaf-10,3,0.5547948410001027,10,1.0,20
+openml_qsar_biodeg,max_features-1.0_max_depth-20_leaf-10,4,0.46303834600007576,10,1.0,20
+openml_qsar_biodeg,max_features-1.0_max_depth-20_leaf-10,5,0.46881723199999215,10,1.0,20

@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+openml_ozone_level_8hr,max_features-1.0_max_depth-20_leaf-10,1,2.9811405400000694,10,1.0,20
+openml_ozone_level_8hr,max_features-1.0_max_depth-20_leaf-10,2,2.98078864099989,10,1.0,20
+openml_ozone_level_8hr,max_features-1.0_max_depth-20_leaf-10,3,3.293484797000019,10,1.0,20
+openml_ozone_level_8hr,max_features-1.0_max_depth-20_leaf-10,4,3.0390793639999174,10,1.0,20
+openml_ozone_level_8hr,max_features-1.0_max_depth-20_leaf-10,5,3.262722296999982,10,1.0,20

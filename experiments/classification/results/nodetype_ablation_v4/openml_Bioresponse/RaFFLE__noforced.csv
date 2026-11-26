@@ -1,0 +1,6 @@
+dataset,variant,fold,setting,tuning_source,fit_seconds,nodes_con,nodes_lin,nodes_pcon,nodes_plogit,nodes_terminal
+openml_Bioresponse,noforced,1,alpha-0.01_node_frac-0.7,tuning_v3,179.04976534399975,0,5627,263,11626,11989
+openml_Bioresponse,noforced,2,alpha-0.01_node_frac-0.7,tuning_v3,177.03310285899988,0,5534,338,11262,11700
+openml_Bioresponse,noforced,3,alpha-0.01_node_frac-1.0,tuning_v3,214.49390071900052,1,5550,365,11386,11850
+openml_Bioresponse,noforced,4,alpha-0.01_node_frac-1.0,tuning_v3,210.00439647700023,1,5424,264,11383,11746
+openml_Bioresponse,noforced,5,alpha-0.01_node_frac-1.0,tuning_v3,217.1320699830003,0,5465,358,11362,11820

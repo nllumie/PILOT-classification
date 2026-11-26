@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,colsample_bynode,max_depth
+openml_breast_w,XGBoost,colsample_bynode-1.0_max_depth-6,1,0.07385610000346787,0.19203590000688564,1.0,6
+openml_breast_w,XGBoost,colsample_bynode-1.0_max_depth-6,2,0.06699780000781175,0.1887939999869559,1.0,6
+openml_breast_w,XGBoost,colsample_bynode-1.0_max_depth-6,3,0.0582657999912044,0.21235869999509305,1.0,6
+openml_breast_w,XGBoost,colsample_bynode-1.0_max_depth-6,4,0.06344280000485014,0.1739722000056645,1.0,6
+openml_breast_w,XGBoost,colsample_bynode-1.0_max_depth-6,5,0.0644293000077596,0.1932362999941688,1.0,6

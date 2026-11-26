@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+openml_sick,max_features-1.0_max_depth-6_leaf-20,1,0.34821702799990817,20,1.0,6
+openml_sick,max_features-1.0_max_depth-6_leaf-20,2,0.36308432300006643,20,1.0,6
+openml_sick,max_features-1.0_max_depth-6_leaf-20,3,0.3589533730000767,20,1.0,6
+openml_sick,max_features-1.0_max_depth-6_leaf-20,4,0.34834035899984883,20,1.0,6
+openml_sick,max_features-1.0_max_depth-6_leaf-20,5,0.3683665189998919,20,1.0,6

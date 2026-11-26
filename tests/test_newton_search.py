@@ -68,6 +68,21 @@ class NewtonSearchTests(unittest.TestCase):
                     expected = brute_force_delta(model, D, scores, y, pen, kind)
                     self.assertAlmostEqual(delta, expected, delta=1e-8)
 
+    def test_linear_closed_form_matches_explicit_matrices(self):
+        for seed in range(5):
+            model, X, y, scores = self.fitted_state(seed)
+            p = expit(scores)
+            for feature in range(X.shape[1]):
+                _, _, z = model._standardize(X[:, feature])
+                delta, kind, feat, _ = model._approx_linear_candidate(
+                    z, p - y, p * (1 - p), feature
+                )
+                D = np.column_stack((np.ones(y.size), z))
+                pen = np.array([model.lambda_0, model.lambda_1])
+                expected = brute_force_delta(model, D, scores, y, pen, "lin")
+                self.assertEqual((kind, feat), ("lin", feature))
+                self.assertAlmostEqual(delta, expected, delta=1e-8)
+
     def test_thresholds_respect_min_samples_leaf(self):
         model, X, y, scores = self.fitted_state(1)
         p = expit(scores)

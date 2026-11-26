@@ -1,0 +1,401 @@
+dataset,model,part,n_trees,log_loss,accuracy
+openml_qsar_biodeg,RaFFLE (default),train (OOB),1,0.44523455058409556,0.819078947368421
+openml_qsar_biodeg,RaFFLE (default),train (OOB),2,0.44463271207540406,0.8275154004106776
+openml_qsar_biodeg,RaFFLE (default),train (OOB),3,0.4111436627233313,0.8493589743589743
+openml_qsar_biodeg,RaFFLE (default),train (OOB),4,0.40190079828162434,0.8577524893314367
+openml_qsar_biodeg,RaFFLE (default),train (OOB),5,0.3862013679752388,0.8639365918097754
+openml_qsar_biodeg,RaFFLE (default),train (OOB),6,0.3662554899199897,0.8663303909205549
+openml_qsar_biodeg,RaFFLE (default),train (OOB),7,0.3613887866253484,0.8650306748466258
+openml_qsar_biodeg,RaFFLE (default),train (OOB),8,0.3588251176777142,0.864406779661017
+openml_qsar_biodeg,RaFFLE (default),train (OOB),9,0.35335492249284967,0.8645083932853717
+openml_qsar_biodeg,RaFFLE (default),train (OOB),10,0.34489053902196837,0.8680142687277052
+openml_qsar_biodeg,RaFFLE (default),train (OOB),11,0.3429939184166389,0.8668252080856124
+openml_qsar_biodeg,RaFFLE (default),train (OOB),12,0.33709144924468076,0.8669833729216152
+openml_qsar_biodeg,RaFFLE (default),train (OOB),13,0.33839020909960077,0.867141162514828
+openml_qsar_biodeg,RaFFLE (default),train (OOB),14,0.3430853025972124,0.8661137440758294
+openml_qsar_biodeg,RaFFLE (default),train (OOB),15,0.34382432606392704,0.8672985781990521
+openml_qsar_biodeg,RaFFLE (default),train (OOB),16,0.3433977801048066,0.8649289099526066
+openml_qsar_biodeg,RaFFLE (default),train (OOB),17,0.3426140118890758,0.8696682464454977
+openml_qsar_biodeg,RaFFLE (default),train (OOB),18,0.3403259926138354,0.8684834123222749
+openml_qsar_biodeg,RaFFLE (default),train (OOB),19,0.33678237007491546,0.8649289099526066
+openml_qsar_biodeg,RaFFLE (default),train (OOB),20,0.33281564183735224,0.8661137440758294
+openml_qsar_biodeg,RaFFLE (default),train (OOB),21,0.33229611793690317,0.8672985781990521
+openml_qsar_biodeg,RaFFLE (default),train (OOB),22,0.3308947704134491,0.8708530805687204
+openml_qsar_biodeg,RaFFLE (default),train (OOB),23,0.33259894935716194,0.8720379146919431
+openml_qsar_biodeg,RaFFLE (default),train (OOB),24,0.33393642044174177,0.8720379146919431
+openml_qsar_biodeg,RaFFLE (default),train (OOB),25,0.33303765017430315,0.8708530805687204
+openml_qsar_biodeg,RaFFLE (default),train (OOB),26,0.3339202229632378,0.8696682464454977
+openml_qsar_biodeg,RaFFLE (default),train (OOB),27,0.33413476819526255,0.8696682464454977
+openml_qsar_biodeg,RaFFLE (default),train (OOB),28,0.3344837161215057,0.8696682464454977
+openml_qsar_biodeg,RaFFLE (default),train (OOB),29,0.33415456438860003,0.8696682464454977
+openml_qsar_biodeg,RaFFLE (default),train (OOB),30,0.3358483798943849,0.8696682464454977
+openml_qsar_biodeg,RaFFLE (default),train (OOB),31,0.33640520945432756,0.8661137440758294
+openml_qsar_biodeg,RaFFLE (default),train (OOB),32,0.33746621535676674,0.8672985781990521
+openml_qsar_biodeg,RaFFLE (default),train (OOB),33,0.3385772209720253,0.8672985781990521
+openml_qsar_biodeg,RaFFLE (default),train (OOB),34,0.3373167245713337,0.8684834123222749
+openml_qsar_biodeg,RaFFLE (default),train (OOB),35,0.3373287722484742,0.8661137440758294
+openml_qsar_biodeg,RaFFLE (default),train (OOB),36,0.33661824529560286,0.8672985781990521
+openml_qsar_biodeg,RaFFLE (default),train (OOB),37,0.3368166585819124,0.8672985781990521
+openml_qsar_biodeg,RaFFLE (default),train (OOB),38,0.3368540856505989,0.8649289099526066
+openml_qsar_biodeg,RaFFLE (default),train (OOB),39,0.3374585647881755,0.8649289099526066
+openml_qsar_biodeg,RaFFLE (default),train (OOB),40,0.33630588703683256,0.8661137440758294
+openml_qsar_biodeg,RaFFLE (default),train (OOB),41,0.33631259469393526,0.8637440758293838
+openml_qsar_biodeg,RaFFLE (default),train (OOB),42,0.3362579307269214,0.8637440758293838
+openml_qsar_biodeg,RaFFLE (default),train (OOB),43,0.33576577055201723,0.8649289099526066
+openml_qsar_biodeg,RaFFLE (default),train (OOB),44,0.33555488613330436,0.8637440758293838
+openml_qsar_biodeg,RaFFLE (default),train (OOB),45,0.3354877087011285,0.8637440758293838
+openml_qsar_biodeg,RaFFLE (default),train (OOB),46,0.3355838917225226,0.8625592417061612
+openml_qsar_biodeg,RaFFLE (default),train (OOB),47,0.33604115822702146,0.8625592417061612
+openml_qsar_biodeg,RaFFLE (default),train (OOB),48,0.33507253021052047,0.8625592417061612
+openml_qsar_biodeg,RaFFLE (default),train (OOB),49,0.3356526559656897,0.8637440758293838
+openml_qsar_biodeg,RaFFLE (default),train (OOB),50,0.3361133175940636,0.8649289099526066
+openml_qsar_biodeg,RaFFLE (default),train (OOB),51,0.3360030573210268,0.8649289099526066
+openml_qsar_biodeg,RaFFLE (default),train (OOB),52,0.3359669308880458,0.8684834123222749
+openml_qsar_biodeg,RaFFLE (default),train (OOB),53,0.33581990237713877,0.8684834123222749
+openml_qsar_biodeg,RaFFLE (default),train (OOB),54,0.3356698815372684,0.8684834123222749
+openml_qsar_biodeg,RaFFLE (default),train (OOB),55,0.33596229553137325,0.8672985781990521
+openml_qsar_biodeg,RaFFLE (default),train (OOB),56,0.3357423958058783,0.8672985781990521
+openml_qsar_biodeg,RaFFLE (default),train (OOB),57,0.3353232055214197,0.8661137440758294
+openml_qsar_biodeg,RaFFLE (default),train (OOB),58,0.33531633330578475,0.8672985781990521
+openml_qsar_biodeg,RaFFLE (default),train (OOB),59,0.3358774809508632,0.8661137440758294
+openml_qsar_biodeg,RaFFLE (default),train (OOB),60,0.33621858549572925,0.8649289099526066
+openml_qsar_biodeg,RaFFLE (default),train (OOB),61,0.33660928408207624,0.8637440758293838
+openml_qsar_biodeg,RaFFLE (default),train (OOB),62,0.33643796713268626,0.8637440758293838
+openml_qsar_biodeg,RaFFLE (default),train (OOB),63,0.3368360140637553,0.8649289099526066
+openml_qsar_biodeg,RaFFLE (default),train (OOB),64,0.3366506293715171,0.8649289099526066
+openml_qsar_biodeg,RaFFLE (default),train (OOB),65,0.3366486813889464,0.8637440758293838
+openml_qsar_biodeg,RaFFLE (default),train (OOB),66,0.3366019831971988,0.8649289099526066
+openml_qsar_biodeg,RaFFLE (default),train (OOB),67,0.3359694406536689,0.8637440758293838
+openml_qsar_biodeg,RaFFLE (default),train (OOB),68,0.33614363024515226,0.8625592417061612
+openml_qsar_biodeg,RaFFLE (default),train (OOB),69,0.33601424300562077,0.8625592417061612
+openml_qsar_biodeg,RaFFLE (default),train (OOB),70,0.3367358763005466,0.8625592417061612
+openml_qsar_biodeg,RaFFLE (default),train (OOB),71,0.3368631649097482,0.8625592417061612
+openml_qsar_biodeg,RaFFLE (default),train (OOB),72,0.3365336483880934,0.8637440758293838
+openml_qsar_biodeg,RaFFLE (default),train (OOB),73,0.3363449381551581,0.8637440758293838
+openml_qsar_biodeg,RaFFLE (default),train (OOB),74,0.3359997361070417,0.8637440758293838
+openml_qsar_biodeg,RaFFLE (default),train (OOB),75,0.3365064028400033,0.8637440758293838
+openml_qsar_biodeg,RaFFLE (default),train (OOB),76,0.33635939827148315,0.8637440758293838
+openml_qsar_biodeg,RaFFLE (default),train (OOB),77,0.336171377746121,0.8637440758293838
+openml_qsar_biodeg,RaFFLE (default),train (OOB),78,0.3356936650431935,0.8649289099526066
+openml_qsar_biodeg,RaFFLE (default),train (OOB),79,0.3357983429934577,0.8649289099526066
+openml_qsar_biodeg,RaFFLE (default),train (OOB),80,0.335831251978493,0.8649289099526066
+openml_qsar_biodeg,RaFFLE (default),train (OOB),81,0.335830168278697,0.8649289099526066
+openml_qsar_biodeg,RaFFLE (default),train (OOB),82,0.3355707647246574,0.8649289099526066
+openml_qsar_biodeg,RaFFLE (default),train (OOB),83,0.3350398492824582,0.8637440758293838
+openml_qsar_biodeg,RaFFLE (default),train (OOB),84,0.33473479724206445,0.8637440758293838
+openml_qsar_biodeg,RaFFLE (default),train (OOB),85,0.33458731210200293,0.8649289099526066
+openml_qsar_biodeg,RaFFLE (default),train (OOB),86,0.3351182463272715,0.8661137440758294
+openml_qsar_biodeg,RaFFLE (default),train (OOB),87,0.3350627140117839,0.8649289099526066
+openml_qsar_biodeg,RaFFLE (default),train (OOB),88,0.33464685888512385,0.8649289099526066
+openml_qsar_biodeg,RaFFLE (default),train (OOB),89,0.33504344363163935,0.8661137440758294
+openml_qsar_biodeg,RaFFLE (default),train (OOB),90,0.3346571550378555,0.8672985781990521
+openml_qsar_biodeg,RaFFLE (default),train (OOB),91,0.3347332897005124,0.8672985781990521
+openml_qsar_biodeg,RaFFLE (default),train (OOB),92,0.33452634735916503,0.8661137440758294
+openml_qsar_biodeg,RaFFLE (default),train (OOB),93,0.33451689571797694,0.8661137440758294
+openml_qsar_biodeg,RaFFLE (default),train (OOB),94,0.33453452576034276,0.8672985781990521
+openml_qsar_biodeg,RaFFLE (default),train (OOB),95,0.33471950097912856,0.8672985781990521
+openml_qsar_biodeg,RaFFLE (default),train (OOB),96,0.3345680642886884,0.8672985781990521
+openml_qsar_biodeg,RaFFLE (default),train (OOB),97,0.33434126581423573,0.8672985781990521
+openml_qsar_biodeg,RaFFLE (default),train (OOB),98,0.33466191117689026,0.8649289099526066
+openml_qsar_biodeg,RaFFLE (default),train (OOB),99,0.33475384459068025,0.8649289099526066
+openml_qsar_biodeg,RaFFLE (default),train (OOB),100,0.33475438334822055,0.8649289099526066
+openml_qsar_biodeg,RaFFLE (default),test,1,0.5587979179191841,0.8009478672985783
+openml_qsar_biodeg,RaFFLE (default),test,2,0.39292453272713357,0.8293838862559242
+openml_qsar_biodeg,RaFFLE (default),test,3,0.3666925010310746,0.8246445497630331
+openml_qsar_biodeg,RaFFLE (default),test,4,0.3443916105605596,0.8483412322274881
+openml_qsar_biodeg,RaFFLE (default),test,5,0.34923670222057107,0.8436018957345972
+openml_qsar_biodeg,RaFFLE (default),test,6,0.3513646425209584,0.8341232227488151
+openml_qsar_biodeg,RaFFLE (default),test,7,0.3412138422368338,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,8,0.3373122945966378,0.8672985781990521
+openml_qsar_biodeg,RaFFLE (default),test,9,0.33473026365924585,0.8767772511848341
+openml_qsar_biodeg,RaFFLE (default),test,10,0.33138572582830494,0.8672985781990521
+openml_qsar_biodeg,RaFFLE (default),test,11,0.32973857076896274,0.8578199052132701
+openml_qsar_biodeg,RaFFLE (default),test,12,0.33354509770785334,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,13,0.3301295515969472,0.8625592417061612
+openml_qsar_biodeg,RaFFLE (default),test,14,0.3319988317693944,0.8483412322274881
+openml_qsar_biodeg,RaFFLE (default),test,15,0.33257833353171307,0.8483412322274881
+openml_qsar_biodeg,RaFFLE (default),test,16,0.32731237413022457,0.8625592417061612
+openml_qsar_biodeg,RaFFLE (default),test,17,0.32751067236923653,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,18,0.328572015639045,0.8483412322274881
+openml_qsar_biodeg,RaFFLE (default),test,19,0.3271897827194923,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,20,0.3277255948973471,0.8578199052132701
+openml_qsar_biodeg,RaFFLE (default),test,21,0.32780169308536067,0.8578199052132701
+openml_qsar_biodeg,RaFFLE (default),test,22,0.3280737787731846,0.8578199052132701
+openml_qsar_biodeg,RaFFLE (default),test,23,0.3293424275872824,0.8578199052132701
+openml_qsar_biodeg,RaFFLE (default),test,24,0.33020574464485086,0.8578199052132701
+openml_qsar_biodeg,RaFFLE (default),test,25,0.3312910727949937,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,26,0.33047792323194225,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,27,0.32796695391639324,0.8578199052132701
+openml_qsar_biodeg,RaFFLE (default),test,28,0.3272965450288883,0.8578199052132701
+openml_qsar_biodeg,RaFFLE (default),test,29,0.32827819258911956,0.8578199052132701
+openml_qsar_biodeg,RaFFLE (default),test,30,0.327444893532085,0.8625592417061612
+openml_qsar_biodeg,RaFFLE (default),test,31,0.32703318713198803,0.8578199052132701
+openml_qsar_biodeg,RaFFLE (default),test,32,0.32674279739807827,0.8625592417061612
+openml_qsar_biodeg,RaFFLE (default),test,33,0.3271559680590084,0.8625592417061612
+openml_qsar_biodeg,RaFFLE (default),test,34,0.3288509923924141,0.8625592417061612
+openml_qsar_biodeg,RaFFLE (default),test,35,0.3290939822425788,0.8625592417061612
+openml_qsar_biodeg,RaFFLE (default),test,36,0.32873014168408216,0.8625592417061612
+openml_qsar_biodeg,RaFFLE (default),test,37,0.3279578937333581,0.8625592417061612
+openml_qsar_biodeg,RaFFLE (default),test,38,0.3290493537502486,0.8625592417061612
+openml_qsar_biodeg,RaFFLE (default),test,39,0.329270540306723,0.8625592417061612
+openml_qsar_biodeg,RaFFLE (default),test,40,0.3285878640174657,0.8625592417061612
+openml_qsar_biodeg,RaFFLE (default),test,41,0.32819190647554136,0.8578199052132701
+openml_qsar_biodeg,RaFFLE (default),test,42,0.3290975705450752,0.8578199052132701
+openml_qsar_biodeg,RaFFLE (default),test,43,0.32909281410381663,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,44,0.32860344049582746,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,45,0.3292371183590098,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,46,0.33018943258111993,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,47,0.33144777763130906,0.8483412322274881
+openml_qsar_biodeg,RaFFLE (default),test,48,0.3315990973805236,0.8483412322274881
+openml_qsar_biodeg,RaFFLE (default),test,49,0.3319794513458419,0.8483412322274881
+openml_qsar_biodeg,RaFFLE (default),test,50,0.33064916873702355,0.8483412322274881
+openml_qsar_biodeg,RaFFLE (default),test,51,0.33034909019716174,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,52,0.32994640593102165,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,53,0.3305511476953524,0.8483412322274881
+openml_qsar_biodeg,RaFFLE (default),test,54,0.33046914410923817,0.8483412322274881
+openml_qsar_biodeg,RaFFLE (default),test,55,0.3308878467880066,0.8483412322274881
+openml_qsar_biodeg,RaFFLE (default),test,56,0.33040182423526604,0.8483412322274881
+openml_qsar_biodeg,RaFFLE (default),test,57,0.3302132407788226,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,58,0.3294555122357364,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,59,0.329572182427333,0.8578199052132701
+openml_qsar_biodeg,RaFFLE (default),test,60,0.32909726237041775,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,61,0.3290690627263587,0.8578199052132701
+openml_qsar_biodeg,RaFFLE (default),test,62,0.32961863277797626,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,63,0.3296559050543753,0.8483412322274881
+openml_qsar_biodeg,RaFFLE (default),test,64,0.329280482039974,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,65,0.32959312222685133,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,66,0.32940380761315846,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,67,0.32940690750913476,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,68,0.3297711878281419,0.8578199052132701
+openml_qsar_biodeg,RaFFLE (default),test,69,0.33018328478924897,0.8578199052132701
+openml_qsar_biodeg,RaFFLE (default),test,70,0.3297787613076277,0.8578199052132701
+openml_qsar_biodeg,RaFFLE (default),test,71,0.33017218238938034,0.8578199052132701
+openml_qsar_biodeg,RaFFLE (default),test,72,0.32926470617430287,0.8578199052132701
+openml_qsar_biodeg,RaFFLE (default),test,73,0.32928414333373324,0.8578199052132701
+openml_qsar_biodeg,RaFFLE (default),test,74,0.32936637096095434,0.8578199052132701
+openml_qsar_biodeg,RaFFLE (default),test,75,0.32978286713181776,0.8625592417061612
+openml_qsar_biodeg,RaFFLE (default),test,76,0.32971364993180347,0.8625592417061612
+openml_qsar_biodeg,RaFFLE (default),test,77,0.3292941259781271,0.8625592417061612
+openml_qsar_biodeg,RaFFLE (default),test,78,0.3292907942677485,0.8625592417061612
+openml_qsar_biodeg,RaFFLE (default),test,79,0.32967201581271766,0.8625592417061612
+openml_qsar_biodeg,RaFFLE (default),test,80,0.3293956889960254,0.8625592417061612
+openml_qsar_biodeg,RaFFLE (default),test,81,0.3291221137472311,0.8625592417061612
+openml_qsar_biodeg,RaFFLE (default),test,82,0.32956091099248336,0.8578199052132701
+openml_qsar_biodeg,RaFFLE (default),test,83,0.32902860747704715,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,84,0.3291188077171835,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,85,0.32953683563316477,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,86,0.32917751280873425,0.8578199052132701
+openml_qsar_biodeg,RaFFLE (default),test,87,0.32897730395984465,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,88,0.32856874455571683,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,89,0.32868552773488463,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,90,0.327778849598634,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,91,0.3276037207042507,0.8578199052132701
+openml_qsar_biodeg,RaFFLE (default),test,92,0.32741080910691717,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,93,0.3277524364604241,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,94,0.32803956307743054,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,95,0.3283337769928617,0.8578199052132701
+openml_qsar_biodeg,RaFFLE (default),test,96,0.3288677149917856,0.8530805687203792
+openml_qsar_biodeg,RaFFLE (default),test,97,0.32876760074713973,0.8578199052132701
+openml_qsar_biodeg,RaFFLE (default),test,98,0.3290073453267594,0.8578199052132701
+openml_qsar_biodeg,RaFFLE (default),test,99,0.32883603541413375,0.8578199052132701
+openml_qsar_biodeg,RaFFLE (default),test,100,0.32884713922118874,0.8578199052132701
+openml_qsar_biodeg,Random Forest (default),train (OOB),1,1.4500143052232282,0.7556270096463023
+openml_qsar_biodeg,Random Forest (default),train (OOB),2,1.4442666380188813,0.7607361963190185
+openml_qsar_biodeg,Random Forest (default),train (OOB),3,1.2327394801090765,0.7647058823529411
+openml_qsar_biodeg,Random Forest (default),train (OOB),4,1.0410165835079745,0.8025210084033614
+openml_qsar_biodeg,Random Forest (default),train (OOB),5,0.8561799265428626,0.8125
+openml_qsar_biodeg,Random Forest (default),train (OOB),6,0.7481641278159317,0.8166877370417194
+openml_qsar_biodeg,Random Forest (default),train (OOB),7,0.7041596328517951,0.8223039215686274
+openml_qsar_biodeg,Random Forest (default),train (OOB),8,0.6359180155385442,0.8260340632603407
+openml_qsar_biodeg,Random Forest (default),train (OOB),9,0.6277057908553647,0.8271308523409364
+openml_qsar_biodeg,Random Forest (default),train (OOB),10,0.6432594727891714,0.8373205741626795
+openml_qsar_biodeg,Random Forest (default),train (OOB),11,0.6124322541412563,0.834326579261025
+openml_qsar_biodeg,Random Forest (default),train (OOB),12,0.5726269619480809,0.833729216152019
+openml_qsar_biodeg,Random Forest (default),train (OOB),13,0.5358072676864823,0.8386714116251482
+openml_qsar_biodeg,Random Forest (default),train (OOB),14,0.5023885617143479,0.8374851720047449
+openml_qsar_biodeg,Random Forest (default),train (OOB),15,0.47288658171540476,0.8374851720047449
+openml_qsar_biodeg,Random Forest (default),train (OOB),16,0.4601565990218039,0.8447867298578199
+openml_qsar_biodeg,Random Forest (default),train (OOB),17,0.44382552724524676,0.8436018957345972
+openml_qsar_biodeg,Random Forest (default),train (OOB),18,0.4422302303812096,0.8412322274881516
+openml_qsar_biodeg,Random Forest (default),train (OOB),19,0.43928912845645957,0.8436018957345972
+openml_qsar_biodeg,Random Forest (default),train (OOB),20,0.4373303607013836,0.840047393364929
+openml_qsar_biodeg,Random Forest (default),train (OOB),21,0.4224422107051199,0.8424170616113744
+openml_qsar_biodeg,Random Forest (default),train (OOB),22,0.41101161246470214,0.8459715639810427
+openml_qsar_biodeg,Random Forest (default),train (OOB),23,0.40026277401391536,0.8447867298578199
+openml_qsar_biodeg,Random Forest (default),train (OOB),24,0.3993955350381492,0.8495260663507109
+openml_qsar_biodeg,Random Forest (default),train (OOB),25,0.39874337909523444,0.8471563981042654
+openml_qsar_biodeg,Random Forest (default),train (OOB),26,0.40038826295992236,0.8507109004739336
+openml_qsar_biodeg,Random Forest (default),train (OOB),27,0.3892984705901329,0.8495260663507109
+openml_qsar_biodeg,Random Forest (default),train (OOB),28,0.38532837316016205,0.8495260663507109
+openml_qsar_biodeg,Random Forest (default),train (OOB),29,0.3843706610137097,0.8495260663507109
+openml_qsar_biodeg,Random Forest (default),train (OOB),30,0.38278154730187347,0.8471563981042654
+openml_qsar_biodeg,Random Forest (default),train (OOB),31,0.3817137301779525,0.8483412322274881
+openml_qsar_biodeg,Random Forest (default),train (OOB),32,0.3678428286242039,0.8495260663507109
+openml_qsar_biodeg,Random Forest (default),train (OOB),33,0.36539208595826994,0.8471563981042654
+openml_qsar_biodeg,Random Forest (default),train (OOB),34,0.3651399477095544,0.8507109004739336
+openml_qsar_biodeg,Random Forest (default),train (OOB),35,0.3639595801281499,0.8471563981042654
+openml_qsar_biodeg,Random Forest (default),train (OOB),36,0.36348041408311543,0.8507109004739336
+openml_qsar_biodeg,Random Forest (default),train (OOB),37,0.3646744556205831,0.8483412322274881
+openml_qsar_biodeg,Random Forest (default),train (OOB),38,0.3649330996962158,0.8518957345971564
+openml_qsar_biodeg,Random Forest (default),train (OOB),39,0.3641334975737484,0.8518957345971564
+openml_qsar_biodeg,Random Forest (default),train (OOB),40,0.3637986040861256,0.8518957345971564
+openml_qsar_biodeg,Random Forest (default),train (OOB),41,0.36189047577802336,0.8578199052132701
+openml_qsar_biodeg,Random Forest (default),train (OOB),42,0.3610390612583918,0.8530805687203792
+openml_qsar_biodeg,Random Forest (default),train (OOB),43,0.3626346966172832,0.8554502369668247
+openml_qsar_biodeg,Random Forest (default),train (OOB),44,0.36087328787729933,0.8542654028436019
+openml_qsar_biodeg,Random Forest (default),train (OOB),45,0.36146633146425944,0.8542654028436019
+openml_qsar_biodeg,Random Forest (default),train (OOB),46,0.36081674691901816,0.8530805687203792
+openml_qsar_biodeg,Random Forest (default),train (OOB),47,0.36114534714480306,0.8530805687203792
+openml_qsar_biodeg,Random Forest (default),train (OOB),48,0.35986752307951225,0.8530805687203792
+openml_qsar_biodeg,Random Forest (default),train (OOB),49,0.3597077924403717,0.8518957345971564
+openml_qsar_biodeg,Random Forest (default),train (OOB),50,0.3603783754795623,0.8483412322274881
+openml_qsar_biodeg,Random Forest (default),train (OOB),51,0.3600327013018724,0.8483412322274881
+openml_qsar_biodeg,Random Forest (default),train (OOB),52,0.3595584521458478,0.8507109004739336
+openml_qsar_biodeg,Random Forest (default),train (OOB),53,0.3601188243783143,0.8483412322274881
+openml_qsar_biodeg,Random Forest (default),train (OOB),54,0.36098896600731417,0.8507109004739336
+openml_qsar_biodeg,Random Forest (default),train (OOB),55,0.3606501700251704,0.8471563981042654
+openml_qsar_biodeg,Random Forest (default),train (OOB),56,0.3609225774814042,0.8483412322274881
+openml_qsar_biodeg,Random Forest (default),train (OOB),57,0.3606421498767676,0.8471563981042654
+openml_qsar_biodeg,Random Forest (default),train (OOB),58,0.36020940609789415,0.8507109004739336
+openml_qsar_biodeg,Random Forest (default),train (OOB),59,0.360444392771828,0.8495260663507109
+openml_qsar_biodeg,Random Forest (default),train (OOB),60,0.3610043706819147,0.8459715639810427
+openml_qsar_biodeg,Random Forest (default),train (OOB),61,0.3612800379646877,0.8459715639810427
+openml_qsar_biodeg,Random Forest (default),train (OOB),62,0.36197030481489045,0.8459715639810427
+openml_qsar_biodeg,Random Forest (default),train (OOB),63,0.36215193244530475,0.8483412322274881
+openml_qsar_biodeg,Random Forest (default),train (OOB),64,0.361748765854253,0.8483412322274881
+openml_qsar_biodeg,Random Forest (default),train (OOB),65,0.36252973186202025,0.8483412322274881
+openml_qsar_biodeg,Random Forest (default),train (OOB),66,0.3627087332277961,0.8507109004739336
+openml_qsar_biodeg,Random Forest (default),train (OOB),67,0.3619326788854229,0.8518957345971564
+openml_qsar_biodeg,Random Forest (default),train (OOB),68,0.36147357213748127,0.8518957345971564
+openml_qsar_biodeg,Random Forest (default),train (OOB),69,0.36160313134383837,0.8518957345971564
+openml_qsar_biodeg,Random Forest (default),train (OOB),70,0.3616319533421817,0.8518957345971564
+openml_qsar_biodeg,Random Forest (default),train (OOB),71,0.36201267894996736,0.8542654028436019
+openml_qsar_biodeg,Random Forest (default),train (OOB),72,0.3629763595660119,0.8495260663507109
+openml_qsar_biodeg,Random Forest (default),train (OOB),73,0.3637611069782386,0.8518957345971564
+openml_qsar_biodeg,Random Forest (default),train (OOB),74,0.3631146727607409,0.8518957345971564
+openml_qsar_biodeg,Random Forest (default),train (OOB),75,0.3631589160311301,0.8530805687203792
+openml_qsar_biodeg,Random Forest (default),train (OOB),76,0.36322816746518455,0.8542654028436019
+openml_qsar_biodeg,Random Forest (default),train (OOB),77,0.3627613073563385,0.8530805687203792
+openml_qsar_biodeg,Random Forest (default),train (OOB),78,0.3625462835108639,0.8530805687203792
+openml_qsar_biodeg,Random Forest (default),train (OOB),79,0.3623354396738759,0.8542654028436019
+openml_qsar_biodeg,Random Forest (default),train (OOB),80,0.36255305244606606,0.8530805687203792
+openml_qsar_biodeg,Random Forest (default),train (OOB),81,0.36261326287555345,0.8542654028436019
+openml_qsar_biodeg,Random Forest (default),train (OOB),82,0.36192238533560106,0.8566350710900474
+openml_qsar_biodeg,Random Forest (default),train (OOB),83,0.36174307693550667,0.8566350710900474
+openml_qsar_biodeg,Random Forest (default),train (OOB),84,0.360964680977987,0.8578199052132701
+openml_qsar_biodeg,Random Forest (default),train (OOB),85,0.3597112503224806,0.8601895734597157
+openml_qsar_biodeg,Random Forest (default),train (OOB),86,0.35956493717047194,0.8590047393364929
+openml_qsar_biodeg,Random Forest (default),train (OOB),87,0.35924123358870486,0.8601895734597157
+openml_qsar_biodeg,Random Forest (default),train (OOB),88,0.3587487467732424,0.8590047393364929
+openml_qsar_biodeg,Random Forest (default),train (OOB),89,0.3585167338496254,0.8566350710900474
+openml_qsar_biodeg,Random Forest (default),train (OOB),90,0.3584609841829892,0.8578199052132701
+openml_qsar_biodeg,Random Forest (default),train (OOB),91,0.3582521493802178,0.8578199052132701
+openml_qsar_biodeg,Random Forest (default),train (OOB),92,0.3585859008865481,0.8590047393364929
+openml_qsar_biodeg,Random Forest (default),train (OOB),93,0.3590739531983285,0.8601895734597157
+openml_qsar_biodeg,Random Forest (default),train (OOB),94,0.35908700204915145,0.8578199052132701
+openml_qsar_biodeg,Random Forest (default),train (OOB),95,0.359649508451582,0.8578199052132701
+openml_qsar_biodeg,Random Forest (default),train (OOB),96,0.3590553824172531,0.8566350710900474
+openml_qsar_biodeg,Random Forest (default),train (OOB),97,0.3585813518405349,0.8590047393364929
+openml_qsar_biodeg,Random Forest (default),train (OOB),98,0.3579458854884825,0.8590047393364929
+openml_qsar_biodeg,Random Forest (default),train (OOB),99,0.35770368161341265,0.8590047393364929
+openml_qsar_biodeg,Random Forest (default),train (OOB),100,0.35741390092203557,0.8590047393364929
+openml_qsar_biodeg,Random Forest (default),test,1,1.3645005908475896,0.8009478672985783
+openml_qsar_biodeg,Random Forest (default),test,2,0.482973616145198,0.8104265402843602
+openml_qsar_biodeg,Random Forest (default),test,3,0.42042499377277237,0.8293838862559242
+openml_qsar_biodeg,Random Forest (default),test,4,0.362666268129779,0.8341232227488151
+openml_qsar_biodeg,Random Forest (default),test,5,0.3670715684929955,0.8341232227488151
+openml_qsar_biodeg,Random Forest (default),test,6,0.3586527183008506,0.8483412322274881
+openml_qsar_biodeg,Random Forest (default),test,7,0.3548315924177638,0.8483412322274881
+openml_qsar_biodeg,Random Forest (default),test,8,0.3521930887716256,0.8578199052132701
+openml_qsar_biodeg,Random Forest (default),test,9,0.3562834926039856,0.8436018957345972
+openml_qsar_biodeg,Random Forest (default),test,10,0.350317784594912,0.8530805687203792
+openml_qsar_biodeg,Random Forest (default),test,11,0.3477079934914819,0.8530805687203792
+openml_qsar_biodeg,Random Forest (default),test,12,0.34994584093375025,0.8530805687203792
+openml_qsar_biodeg,Random Forest (default),test,13,0.3534092984178717,0.8530805687203792
+openml_qsar_biodeg,Random Forest (default),test,14,0.35215451516694407,0.8578199052132701
+openml_qsar_biodeg,Random Forest (default),test,15,0.35258909995528764,0.8483412322274881
+openml_qsar_biodeg,Random Forest (default),test,16,0.3477351022141907,0.8436018957345972
+openml_qsar_biodeg,Random Forest (default),test,17,0.34677800161143946,0.8388625592417062
+openml_qsar_biodeg,Random Forest (default),test,18,0.3483058917747978,0.8341232227488151
+openml_qsar_biodeg,Random Forest (default),test,19,0.3453958301917533,0.8436018957345972
+openml_qsar_biodeg,Random Forest (default),test,20,0.34511380446739554,0.8388625592417062
+openml_qsar_biodeg,Random Forest (default),test,21,0.34771334451757613,0.8388625592417062
+openml_qsar_biodeg,Random Forest (default),test,22,0.34998675145321806,0.8341232227488151
+openml_qsar_biodeg,Random Forest (default),test,23,0.3515797430610275,0.8388625592417062
+openml_qsar_biodeg,Random Forest (default),test,24,0.3515839617542602,0.8388625592417062
+openml_qsar_biodeg,Random Forest (default),test,25,0.3532319944449115,0.8341232227488151
+openml_qsar_biodeg,Random Forest (default),test,26,0.3546941031723815,0.8341232227488151
+openml_qsar_biodeg,Random Forest (default),test,27,0.356079567462414,0.8246445497630331
+openml_qsar_biodeg,Random Forest (default),test,28,0.3522326374108717,0.8246445497630331
+openml_qsar_biodeg,Random Forest (default),test,29,0.35307616102444406,0.8246445497630331
+openml_qsar_biodeg,Random Forest (default),test,30,0.35132031761336036,0.8246445497630331
+openml_qsar_biodeg,Random Forest (default),test,31,0.350542095260643,0.8341232227488151
+openml_qsar_biodeg,Random Forest (default),test,32,0.34905573461665895,0.8293838862559242
+openml_qsar_biodeg,Random Forest (default),test,33,0.34305120903010594,0.8436018957345972
+openml_qsar_biodeg,Random Forest (default),test,34,0.3397647559532939,0.8341232227488151
+openml_qsar_biodeg,Random Forest (default),test,35,0.3398683451963554,0.8436018957345972
+openml_qsar_biodeg,Random Forest (default),test,36,0.34081127724055044,0.8388625592417062
+openml_qsar_biodeg,Random Forest (default),test,37,0.3408631103177088,0.8341232227488151
+openml_qsar_biodeg,Random Forest (default),test,38,0.34116106054664813,0.8341232227488151
+openml_qsar_biodeg,Random Forest (default),test,39,0.3381059338800677,0.8341232227488151
+openml_qsar_biodeg,Random Forest (default),test,40,0.3369671189865111,0.8341232227488151
+openml_qsar_biodeg,Random Forest (default),test,41,0.33562342113265703,0.8246445497630331
+openml_qsar_biodeg,Random Forest (default),test,42,0.33374206693078307,0.8246445497630331
+openml_qsar_biodeg,Random Forest (default),test,43,0.3345929391282122,0.8246445497630331
+openml_qsar_biodeg,Random Forest (default),test,44,0.3345679881450526,0.8293838862559242
+openml_qsar_biodeg,Random Forest (default),test,45,0.33566120073724576,0.8293838862559242
+openml_qsar_biodeg,Random Forest (default),test,46,0.33657741071909847,0.8341232227488151
+openml_qsar_biodeg,Random Forest (default),test,47,0.33748682595838486,0.8388625592417062
+openml_qsar_biodeg,Random Forest (default),test,48,0.3397586078436288,0.8341232227488151
+openml_qsar_biodeg,Random Forest (default),test,49,0.33881602516381154,0.8341232227488151
+openml_qsar_biodeg,Random Forest (default),test,50,0.33831614963897017,0.8341232227488151
+openml_qsar_biodeg,Random Forest (default),test,51,0.33754699884608946,0.8388625592417062
+openml_qsar_biodeg,Random Forest (default),test,52,0.3377064631931362,0.8388625592417062
+openml_qsar_biodeg,Random Forest (default),test,53,0.3373700630983584,0.8341232227488151
+openml_qsar_biodeg,Random Forest (default),test,54,0.33760391719129557,0.8341232227488151
+openml_qsar_biodeg,Random Forest (default),test,55,0.3375150697937218,0.8388625592417062
+openml_qsar_biodeg,Random Forest (default),test,56,0.33872909288350034,0.8436018957345972
+openml_qsar_biodeg,Random Forest (default),test,57,0.3365100608321794,0.8341232227488151
+openml_qsar_biodeg,Random Forest (default),test,58,0.3359879439230824,0.8436018957345972
+openml_qsar_biodeg,Random Forest (default),test,59,0.33600291160888685,0.8388625592417062
+openml_qsar_biodeg,Random Forest (default),test,60,0.33549788469738745,0.8388625592417062
+openml_qsar_biodeg,Random Forest (default),test,61,0.3355134168205528,0.8436018957345972
+openml_qsar_biodeg,Random Forest (default),test,62,0.3355293963098175,0.8388625592417062
+openml_qsar_biodeg,Random Forest (default),test,63,0.3347936335845314,0.8388625592417062
+openml_qsar_biodeg,Random Forest (default),test,64,0.3345933430961715,0.8388625592417062
+openml_qsar_biodeg,Random Forest (default),test,65,0.3341163096432577,0.8388625592417062
+openml_qsar_biodeg,Random Forest (default),test,66,0.33374341249824635,0.8388625592417062
+openml_qsar_biodeg,Random Forest (default),test,67,0.33398848002105563,0.8483412322274881
+openml_qsar_biodeg,Random Forest (default),test,68,0.3328736906558909,0.8436018957345972
+openml_qsar_biodeg,Random Forest (default),test,69,0.3333028961857966,0.8436018957345972
+openml_qsar_biodeg,Random Forest (default),test,70,0.33378715038723644,0.8436018957345972
+openml_qsar_biodeg,Random Forest (default),test,71,0.3345120793164609,0.8483412322274881
+openml_qsar_biodeg,Random Forest (default),test,72,0.33404928589155086,0.8341232227488151
+openml_qsar_biodeg,Random Forest (default),test,73,0.33416680797736487,0.8341232227488151
+openml_qsar_biodeg,Random Forest (default),test,74,0.3341232950789452,0.8388625592417062
+openml_qsar_biodeg,Random Forest (default),test,75,0.33410914027475297,0.8388625592417062
+openml_qsar_biodeg,Random Forest (default),test,76,0.3336961568433154,0.8388625592417062
+openml_qsar_biodeg,Random Forest (default),test,77,0.3342789455423551,0.8341232227488151
+openml_qsar_biodeg,Random Forest (default),test,78,0.33447820239627346,0.8436018957345972
+openml_qsar_biodeg,Random Forest (default),test,79,0.33469238570346244,0.8388625592417062
+openml_qsar_biodeg,Random Forest (default),test,80,0.33482023794745086,0.8388625592417062
+openml_qsar_biodeg,Random Forest (default),test,81,0.33480972333214803,0.8436018957345972
+openml_qsar_biodeg,Random Forest (default),test,82,0.33447501009378733,0.8341232227488151
+openml_qsar_biodeg,Random Forest (default),test,83,0.3345227408577891,0.8293838862559242
+openml_qsar_biodeg,Random Forest (default),test,84,0.3345852146710467,0.8341232227488151
+openml_qsar_biodeg,Random Forest (default),test,85,0.334923507238008,0.8341232227488151
+openml_qsar_biodeg,Random Forest (default),test,86,0.335318515238205,0.8341232227488151
+openml_qsar_biodeg,Random Forest (default),test,87,0.3353734516560363,0.8341232227488151
+openml_qsar_biodeg,Random Forest (default),test,88,0.3350355826791042,0.8436018957345972
+openml_qsar_biodeg,Random Forest (default),test,89,0.33517186824534273,0.8341232227488151
+openml_qsar_biodeg,Random Forest (default),test,90,0.33495229483420175,0.8388625592417062
+openml_qsar_biodeg,Random Forest (default),test,91,0.33491704318210885,0.8388625592417062
+openml_qsar_biodeg,Random Forest (default),test,92,0.3350049692979691,0.8341232227488151
+openml_qsar_biodeg,Random Forest (default),test,93,0.33506322634702285,0.8341232227488151
+openml_qsar_biodeg,Random Forest (default),test,94,0.33530665475353777,0.8436018957345972
+openml_qsar_biodeg,Random Forest (default),test,95,0.33562446086372416,0.8483412322274881
+openml_qsar_biodeg,Random Forest (default),test,96,0.3352996128457367,0.8388625592417062
+openml_qsar_biodeg,Random Forest (default),test,97,0.3352592065008729,0.8483412322274881
+openml_qsar_biodeg,Random Forest (default),test,98,0.3358526180719483,0.8483412322274881
+openml_qsar_biodeg,Random Forest (default),test,99,0.3356769975188708,0.8388625592417062
+openml_qsar_biodeg,Random Forest (default),test,100,0.3359865999218312,0.8388625592417062

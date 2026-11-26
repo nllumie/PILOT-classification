@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,alpha,node_frac
+main_banknote,RaFFLE,alpha-0.5_node_frac-1.0,1,2.943505000002915,4.630000330507755e-05,0.5,1.0
+main_banknote,RaFFLE,alpha-0.5_node_frac-1.0,2,2.8222866999858525,9.940000018104911e-05,0.5,1.0
+main_banknote,RaFFLE,alpha-0.5_node_frac-1.0,3,2.842613800006802,4.549999721348286e-05,0.5,1.0
+main_banknote,RaFFLE,alpha-0.5_node_frac-1.0,4,2.9645250999892596,5.570000212173909e-05,0.5,1.0
+main_banknote,RaFFLE,alpha-0.5_node_frac-1.0,5,2.763601499987999,5.020000389777124e-05,0.5,1.0

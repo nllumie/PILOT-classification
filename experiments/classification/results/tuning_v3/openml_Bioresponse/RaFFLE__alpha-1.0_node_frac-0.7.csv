@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,alpha,node_frac
+openml_Bioresponse,RaFFLE,alpha-1.0_node_frac-0.7,1,410.9217936999921,0.04327999999804888,1.0,0.7
+openml_Bioresponse,RaFFLE,alpha-1.0_node_frac-0.7,2,427.9655330999958,0.03756430000066757,1.0,0.7
+openml_Bioresponse,RaFFLE,alpha-1.0_node_frac-0.7,3,424.05691600000137,0.05106820000219159,1.0,0.7
+openml_Bioresponse,RaFFLE,alpha-1.0_node_frac-0.7,4,418.62059199999203,0.034762199997203425,1.0,0.7
+openml_Bioresponse,RaFFLE,alpha-1.0_node_frac-0.7,5,390.3325987999997,0.042162700003245845,1.0,0.7

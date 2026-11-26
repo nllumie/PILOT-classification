@@ -1,0 +1,6 @@
+dataset,config,fold,fit_seconds,min_samples_leaf,max_features,max_depth
+tokyo1,max_features-1.0_max_depth-6_leaf-10,1,0.5225703890000659,10,1.0,6
+tokyo1,max_features-1.0_max_depth-6_leaf-10,2,0.5756668869998975,10,1.0,6
+tokyo1,max_features-1.0_max_depth-6_leaf-10,3,0.5465111199998773,10,1.0,6
+tokyo1,max_features-1.0_max_depth-6_leaf-10,4,0.5278354370000216,10,1.0,6
+tokyo1,max_features-1.0_max_depth-6_leaf-10,5,0.5852094470001248,10,1.0,6

@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+churn,LogReg,222,standard,0.1,2500,1500,1000,0.8738761053179105,1288,0.6713128110987856,212,0.6713128110987856,0.926,1.101,0.0,0.101,859,0.989522700814901,141,0.5390070921985816
+churn,LogReg,222,per_class,0.1,2500,1500,1000,0.8738761053179105,1288,0.2111377895543135,212,0.9420015877319908,0.9,1.359,0.0,0.359,859,0.8928987194412107,141,0.9432624113475178

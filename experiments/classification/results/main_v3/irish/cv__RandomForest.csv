@@ -1,0 +1,6 @@
+dataset,model,fold,accuracy,precision,recall,f1_positive,macro_f1,roc_auc,log_loss,fit_seconds,nonconverged_candidates
+irish,RandomForest,1,1.0,1.0,1.0,1.0,1.0,1.0,0.05637251348748221,0.15674929998931475,0
+irish,RandomForest,2,1.0,1.0,1.0,1.0,1.0,1.0,0.0843007957901423,0.1518413000012515,0
+irish,RandomForest,3,1.0,1.0,1.0,1.0,1.0,1.0,0.06278490793526306,0.1343884999951115,0
+irish,RandomForest,4,1.0,1.0,1.0,1.0,1.0,1.0,0.0582026027673309,0.1267191999941133,0
+irish,RandomForest,5,1.0,1.0,1.0,1.0,1.0,1.0,0.06377057140407671,0.136385000005248,0

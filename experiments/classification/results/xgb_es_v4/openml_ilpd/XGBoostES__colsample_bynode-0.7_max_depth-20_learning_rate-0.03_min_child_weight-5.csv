@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,n_rounds,inner_rounds,colsample_bynode,max_depth,learning_rate,min_child_weight
+openml_ilpd,XGBoostES,colsample_bynode-0.7_max_depth-20_learning_rate-0.03_min_child_weight-5,1,0.050311799997871276,0.2561887999981991,70,88 52 70,0.7,20,0.03,5
+openml_ilpd,XGBoostES,colsample_bynode-0.7_max_depth-20_learning_rate-0.03_min_child_weight-5,2,0.04736589999811258,0.21559370000250055,63,79 44 66,0.7,20,0.03,5
+openml_ilpd,XGBoostES,colsample_bynode-0.7_max_depth-20_learning_rate-0.03_min_child_weight-5,3,0.06707250000181375,0.2990586000014446,106,111 155 53,0.7,20,0.03,5
+openml_ilpd,XGBoostES,colsample_bynode-0.7_max_depth-20_learning_rate-0.03_min_child_weight-5,4,0.06403239999781363,0.25524489999952493,84,137 40 74,0.7,20,0.03,5
+openml_ilpd,XGBoostES,colsample_bynode-0.7_max_depth-20_learning_rate-0.03_min_child_weight-5,5,0.059334199999284465,0.31024539999998524,77,55 93 82,0.7,20,0.03,5

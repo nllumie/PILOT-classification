@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+clean2,XGBoost,192,standard,0.1,3298,1980,1320,1.0,1675,0.0019126534461975098,305,0.0019126534461975098,0.9515151515151515,0.9515151515151515,0.048484848484848485,0.0,1117,1.0,203,0.6847290640394089
+clean2,XGBoost,192,per_class,0.1,3298,1980,1320,1.0,1675,0.0003713369369506836,305,0.0020639896392822266,0.9643939393939394,0.9643939393939394,0.035606060606060606,0.0,1117,0.9579230080572964,203,1.0

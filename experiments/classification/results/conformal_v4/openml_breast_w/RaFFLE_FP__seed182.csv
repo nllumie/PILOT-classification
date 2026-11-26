@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+openml_breast_w,RaFFLE_FP,182,standard,0.1,349,210,140,0.995018115942029,137,0.18072552691679278,73,0.18072552691679278,0.8857142857142857,0.8857142857142857,0.11428571428571428,0.0,92,0.9565217391304348,48,0.75
+openml_breast_w,RaFFLE_FP,182,per_class,0.1,349,210,140,0.995018115942029,137,0.04686060335191944,73,0.5425373124733784,0.95,0.9642857142857143,0.03571428571428571,0.0,92,0.9347826086956522,48,0.9791666666666666

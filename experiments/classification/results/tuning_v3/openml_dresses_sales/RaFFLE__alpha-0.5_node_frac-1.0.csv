@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,alpha,node_frac
+openml_dresses_sales,RaFFLE,alpha-0.5_node_frac-1.0,1,2.7286425000056624,0.0003034000110346824,0.5,1.0
+openml_dresses_sales,RaFFLE,alpha-0.5_node_frac-1.0,2,2.9238354999979492,0.0003578000032575801,0.5,1.0
+openml_dresses_sales,RaFFLE,alpha-0.5_node_frac-1.0,3,2.92661589999625,0.00036249999538995326,0.5,1.0
+openml_dresses_sales,RaFFLE,alpha-0.5_node_frac-1.0,4,2.57963499998732,0.00031970000418368727,0.5,1.0
+openml_dresses_sales,RaFFLE,alpha-0.5_node_frac-1.0,5,2.922075499998755,0.0003597000031732023,0.5,1.0

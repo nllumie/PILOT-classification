@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,n_features,colsample_bynode,max_depth
+hypothyroid,XGBoost,colsample_bynode-0.7_max_depth-6,1,0.22135159999925236,0.5054205000014917,27,0.7,6
+hypothyroid,XGBoost,colsample_bynode-0.7_max_depth-6,2,0.20145900000170514,0.5156993000000512,27,0.7,6
+hypothyroid,XGBoost,colsample_bynode-0.7_max_depth-6,3,0.19500389999848267,0.5200894999998127,27,0.7,6
+hypothyroid,XGBoost,colsample_bynode-0.7_max_depth-6,4,0.21728769999936048,0.5902014999992389,27,0.7,6
+hypothyroid,XGBoost,colsample_bynode-0.7_max_depth-6,5,0.19282959999873128,0.5175505000006524,27,0.7,6

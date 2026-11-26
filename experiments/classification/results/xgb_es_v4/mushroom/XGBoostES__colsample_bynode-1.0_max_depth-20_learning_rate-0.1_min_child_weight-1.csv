@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,n_rounds,inner_rounds,colsample_bynode,max_depth,learning_rate,min_child_weight
+mushroom,XGBoostES,colsample_bynode-1.0_max_depth-20_learning_rate-0.1_min_child_weight-1,1,1.3142212999991898,12.240682199997536,659,998 563 416,1.0,20,0.1,1
+mushroom,XGBoostES,colsample_bynode-1.0_max_depth-20_learning_rate-0.1_min_child_weight-1,2,1.0980667999974685,10.868233000001055,587,381 997 382,1.0,20,0.1,1
+mushroom,XGBoostES,colsample_bynode-1.0_max_depth-20_learning_rate-0.1_min_child_weight-1,3,1.4979908999994223,14.932039700001042,859,1000 578 1000,1.0,20,0.1,1
+mushroom,XGBoostES,colsample_bynode-1.0_max_depth-20_learning_rate-0.1_min_child_weight-1,4,1.3491076999998768,13.27258459999939,715,475 680 989,1.0,20,0.1,1
+mushroom,XGBoostES,colsample_bynode-1.0_max_depth-20_learning_rate-0.1_min_child_weight-1,5,1.7257275999982085,16.084463400002278,907,997 1000 724,1.0,20,0.1,1

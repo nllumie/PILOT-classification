@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,C
+openml_Bioresponse,LogReg,C-10.0,1,9.729676400005701,14.57932499999879,10.0
+openml_Bioresponse,LogReg,C-10.0,2,8.786291299998993,16.706981800001813,10.0
+openml_Bioresponse,LogReg,C-10.0,3,9.434041899992735,15.963085499999579,10.0
+openml_Bioresponse,LogReg,C-10.0,4,10.065942400004133,15.397098999994341,10.0
+openml_Bioresponse,LogReg,C-10.0,5,10.435253200004809,17.29166709999845,10.0

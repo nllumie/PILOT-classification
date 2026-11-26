@@ -1,0 +1,4 @@
+dataset,model,seed,accuracy,precision,recall,f1_positive,macro_f1,roc_auc,log_loss,balanced_accuracy,mcc,fit_seconds,threshold,nonconverged_candidates
+clean2,RaFFLE_FP,42,1.0,1.0,1.0,1.0,1.0,1.0,0.001323996663186896,1.0,1.0,13.419064100002288,0.5,0
+clean2,RaFFLE_FP,52,1.0,1.0,1.0,1.0,1.0,1.0,0.0014911663262949643,1.0,1.0,13.697130300002755,0.5,0
+clean2,RaFFLE_FP,62,1.0,1.0,1.0,1.0,1.0,1.0,0.0015264852342917127,1.0,1.0,13.774395400003414,0.5,0

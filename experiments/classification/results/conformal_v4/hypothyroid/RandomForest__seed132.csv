@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+hypothyroid,RandomForest,132,standard,0.1,1581,949,633,0.9823106688778331,904,0.11474579785410388,45,0.11474579785410388,0.8973143759873617,0.9004739336492891,0.0995260663507109,0.0,603,0.9419568822553898,30,0.0
+hypothyroid,RandomForest,132,per_class,0.1,1581,949,633,0.9823106688778331,904,0.07532839247812773,45,0.8482769592428783,0.9067930489731437,0.9462875197472354,0.053712480252764615,0.0,603,0.9071310116086235,30,0.9

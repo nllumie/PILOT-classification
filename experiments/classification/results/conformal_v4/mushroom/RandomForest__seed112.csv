@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+mushroom,RandomForest,112,standard,0.1,4061,2438,1625,1.0,1263,0.022575692708179274,1175,0.022575692708179274,0.9163076923076923,0.9163076923076923,0.08369230769230769,0.0,842,0.9156769596199525,783,0.9169859514687101
+mushroom,RandomForest,112,per_class,0.1,4061,2438,1625,1.0,1263,0.019369023915400185,1175,0.028872003714478178,0.9206153846153846,0.9206153846153846,0.07938461538461539,0.0,842,0.9049881235154394,783,0.9374201787994891

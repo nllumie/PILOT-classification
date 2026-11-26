@@ -112,3 +112,8 @@ The plots from the paper are created with the [paperplots.py](paperplots.py) scr
 python paperplots.py --all
 ```
 
+design,md -> to open and add
+Positive class
+
+Use y_pos = (y == 0) for Breast Cancer, since 0 is malignant. Record it in design.md: “Positive class = malignant (label 0 in sklearn’s breast cancer data). Probability column 1 is P(malignant).” Note that classes_ from the classifier will be [0, 1], so predict_proba[:, 1] corresponds to label 1, which is benign. For the positive-class probability you must use predict_proba[:, 0], or relabel the target so malignant is 1 before fitting. Relabeling is cleaner and avoids mistakes late
+

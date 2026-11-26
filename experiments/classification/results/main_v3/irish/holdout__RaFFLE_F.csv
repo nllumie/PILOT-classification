@@ -1,0 +1,4 @@
+dataset,model,seed,accuracy,precision,recall,f1_positive,macro_f1,roc_auc,log_loss,fit_seconds,nonconverged_candidates
+irish,RaFFLE_F,42,1.0,1.0,1.0,1.0,1.0,1.0,0.011847684045964734,0.11398259999987204,0
+irish,RaFFLE_F,52,1.0,1.0,1.0,1.0,1.0,1.0,0.013896402107293997,0.12015869999595452,0
+irish,RaFFLE_F,62,1.0,1.0,1.0,1.0,1.0,1.0,0.012371177634759424,0.11306440000771545,0

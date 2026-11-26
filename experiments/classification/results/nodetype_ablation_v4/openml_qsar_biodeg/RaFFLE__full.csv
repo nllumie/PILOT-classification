@@ -1,0 +1,6 @@
+dataset,variant,fold,setting,tuning_source,fit_seconds,nodes_con,nodes_lin,nodes_pcon,nodes_plogit,nodes_terminal
+openml_qsar_biodeg,full,1,alpha-0.01_node_frac-0.7,tuning_v3,1.7988366600002337,0,617,61,3162,3323
+openml_qsar_biodeg,full,2,alpha-0.01_node_frac-0.7,tuning_v3,1.8695413180003015,0,559,85,3127,3312
+openml_qsar_biodeg,full,3,alpha-0.01_node_frac-0.7,tuning_v3,2.418815497999276,0,608,69,3182,3351
+openml_qsar_biodeg,full,4,alpha-0.01_node_frac-0.7,tuning_v3,2.1907011749999583,0,568,57,3080,3237
+openml_qsar_biodeg,full,5,alpha-0.01_node_frac-0.7,tuning_v3,2.1847413909999887,0,660,59,3119,3278

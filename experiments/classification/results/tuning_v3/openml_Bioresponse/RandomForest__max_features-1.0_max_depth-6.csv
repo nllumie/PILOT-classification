@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,max_features,max_depth
+openml_Bioresponse,RandomForest,max_features-1.0_max_depth-6,1,39.01746590000403,0.04147519999241922,1.0,6
+openml_Bioresponse,RandomForest,max_features-1.0_max_depth-6,2,39.11339310000767,0.04191240000363905,1.0,6
+openml_Bioresponse,RandomForest,max_features-1.0_max_depth-6,3,38.62372649999452,0.043102999989059754,1.0,6
+openml_Bioresponse,RandomForest,max_features-1.0_max_depth-6,4,39.063323900001706,0.04551609999907669,1.0,6
+openml_Bioresponse,RandomForest,max_features-1.0_max_depth-6,5,38.623678899995866,0.07796740000776481,1.0,6

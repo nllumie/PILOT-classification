@@ -1,0 +1,6 @@
+dataset,family,config,fold,fit_seconds,validation_seconds,n_rounds,inner_rounds,colsample_bynode,max_depth,learning_rate,min_child_weight
+openml_dresses_sales,XGBoostES,colsample_bynode-1.0_max_depth-20_learning_rate-0.1_min_child_weight-5,1,0.037556499999482185,0.3226360999979079,18,29 13 11,1.0,20,0.1,5
+openml_dresses_sales,XGBoostES,colsample_bynode-1.0_max_depth-20_learning_rate-0.1_min_child_weight-5,2,0.03844010000102571,0.27719380000053206,13,11 18 10,1.0,20,0.1,5
+openml_dresses_sales,XGBoostES,colsample_bynode-1.0_max_depth-20_learning_rate-0.1_min_child_weight-5,3,0.05997369999749935,0.43853149999995367,8,13 4 6,1.0,20,0.1,5
+openml_dresses_sales,XGBoostES,colsample_bynode-1.0_max_depth-20_learning_rate-0.1_min_child_weight-5,4,0.03771469999992405,0.3026124999996682,17,1 23 27,1.0,20,0.1,5
+openml_dresses_sales,XGBoostES,colsample_bynode-1.0_max_depth-20_learning_rate-0.1_min_child_weight-5,5,0.03797689999919385,0.31704399999944144,18,28 8 19,1.0,20,0.1,5

@@ -1,0 +1,3 @@
+dataset,model,seed,method,epsilon,n_train,n_calibration,n_test,test_auc,calibration_count_class_0,threshold_class_0,calibration_count_class_1,threshold_class_1,overall_coverage,average_set_size,empty_set_rate,both_label_rate,test_count_class_0,coverage_class_0,test_count_class_1,coverage_class_1
+openml_ozone_level_8hr,XGBoost,182,standard,0.1,1266,761,507,0.8578289473684211,713,0.06689858436584473,48,0.06689858436584473,0.873767258382643,0.903353057199211,0.09664694280078895,0.0,475,0.9242105263157895,32,0.125
+openml_ozone_level_8hr,XGBoost,182,per_class,0.1,1266,761,507,0.8578289473684211,713,0.019509851932525635,48,0.9958129152655602,0.883629191321499,1.1203155818540433,0.0,0.1203155818540434,475,0.8926315789473684,32,0.75
